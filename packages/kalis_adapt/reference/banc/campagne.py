@@ -59,6 +59,9 @@ from banc import extensions_koach as ek  # noqa: E402
 from banc import planification_banc as pb  # noqa: E402
 from banc import politique_koach as pk  # noqa: E402
 from banc import securite_banc as sb  # noqa: E402
+from banc import acceleration  # noqa: E402
+
+acceleration.activer()
 
 SCHEMA = 'kalis_adapt/criteres_km1/1'
 DOSSIER_TRAVAIL = '/tmp/km1-campagne'
@@ -1497,6 +1500,7 @@ def options_de(argv=None):
 
 def main(argv=None):
     opts = options_de(argv)
+    print('accélérateur C du banc : %s' % acceleration.ETAT, flush=True)
     if opts['semaines'] is not None:
         # La troncature change le résultat : elle entre dans la configuration.
         opts['travail'] = os.path.join(opts['travail'], 'semaines%d' % opts['semaines'])
