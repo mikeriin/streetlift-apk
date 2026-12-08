@@ -5087,7 +5087,14 @@ class Seances {
     _formes(parEx);
     _fermerVolume(sets);
     _fermerEndurance(sets);
-    joursSeances.add(jour);
+    // 1.0.10 (KM8) : liste gardée dans l'ordre des jours (une séance saisie
+    // hors ordre ne crée pas de fausse coupure) ; identique à l'ajout en fin
+    // sur un journal monotone (insertion après les jours égaux, `insort`).
+    var i = joursSeances.length;
+    while (i > 0 && joursSeances[i - 1] > jour) {
+      i--;
+    }
+    joursSeances.insert(i, jour);
     if (joursSeances.length > 20) {
       joursSeances = joursSeances.sublist(joursSeances.length - 20);
     }

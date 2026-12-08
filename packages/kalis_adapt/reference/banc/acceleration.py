@@ -12,6 +12,7 @@ sources Python remplacées sont exactement celles qui ont été vérifiées
 import hashlib
 import inspect
 import os
+import struct
 
 # SHA-256 des sources de erfc, norm_cdf, norm_ppf et Mulberry32 (Koach 1.0.9,
 # moteurs 266f9626). À recalculer seulement après une nouvelle vérification.
@@ -39,6 +40,42 @@ def empreinte_sources():
     return hashlib.sha256(src.encode()).hexdigest()
 
 
+def _bits(x):
+    return struct.pack('<d', x)
+
+
+def autotest(K):
+    """Le module compilé rend-il, au bit près, les valeurs de Python ?
+    erfc sur [−32 ; 32] au pas de 1/64 et dans les queues, norm_ppf sur
+    ]0 ; 1[ au pas de 1/4096 et dans les queues, Mulberry32 (next et gauss,
+    2 000 tirages) pour six graines. Couvre les drapeaux de compilation
+    (contraction en FMA, `-ffast-math`, autre architecture) et les
+    constantes du module, que l'empreinte des sources ne voit pas."""
+    from koach import numerique as nu
+    xs = [i / 64.0 for i in range(-2048, 2049)] + [-40.0, -27.9, 26.6, 27.2, 38.5, 1e-300, -1e-300, 5e-324]
+    for x in xs:
+        if _bits(K.erfc(x)) != _bits(nu.erfc(x)):
+            return 'erfc(%r)' % x
+    ps = [k / 4096.0 for k in range(1, 4096)] + [1e-300, 1e-100, 1e-20, 1e-12, 1e-6, 0.02425, 0.97575,
+                                                1 - 1e-6, 1 - 1e-12, 1 - 2.0 ** -53]
+    for p in ps:
+        if _bits(K.norm_ppf(p)) != _bits(nu.norm_ppf(p)):
+            return 'norm_ppf(%r)' % p
+    for graine in (0, 1, 7, 12345, 2 ** 31 - 1, 2 ** 32 - 1):
+        r = nu.Mulberry32(graine)
+        etat = r.state
+        for i in range(2000):
+            if i % 2:
+                attendu = r.gauss()
+                etat, v = K.gauss(etat)
+            else:
+                attendu = r.next()
+                etat, v = K.next(etat)
+            if etat != r.state or _bits(v) != _bits(attendu):
+                return 'Mulberry32(%d), tirage %d' % (graine, i)
+    return None
+
+
 def activer():
     """Branche l'accélérateur si possible ; renvoie True s'il est actif."""
     global ETAT
@@ -52,6 +89,11 @@ def activer():
         return False
     if empreinte_sources() != EMPREINTE:
         ETAT = "inactif (koach/numerique.py a changé : refaire la vérification, puis l'empreinte)"
+        return False
+    ecart = autotest(K)
+    if ecart is not None:
+        ETAT = 'inactif (module compilé différent de Python au bit près : %s ; recompiler avec ' \
+               '-O2 -fno-fast-math -ffp-contract=off)' % ecart
         return False
     from koach import numerique as nu
     import koach.modele

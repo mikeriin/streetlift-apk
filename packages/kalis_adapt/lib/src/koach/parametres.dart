@@ -27,7 +27,7 @@ const int koachParametresSchema = 1;
 const String koachParametresSha256 =
     '4430580d251a1e3b5f55a1d9dc520e8730ca709d3a68dc0e5464eeb9ae2c8175';
 
-/// Nombre de clés du fichier de paramètres : 6 à la racine, 338 dans les
+/// Nombre de clés du fichier de paramètres : 6 à la racine, 339 dans les
 /// onze sections (contrat § 7.4 ; 1.0.5 : 345 ; 1.0.6 : 347, trois clés de
 /// `securite` ajoutées, `rupture.elargissement_rien_de_special` retirée ;
 /// 1.0.7 : les trois clés de `securite` de 1.0.6 retirées, sans objet ;

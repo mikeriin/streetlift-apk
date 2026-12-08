@@ -157,11 +157,25 @@ def scenarios():
         seance(s, reprise + 3)
         s.posterior()
         out.append(s)
-    # 3 : reculs successifs cumulés.
+    # 3 : reculs successifs cumulés (fins de semaine versées en avance deux
+    # fois).
     s = Scenario('reculs_successifs')
     avant_coupure(s, 30)
     s.noter = True
-    for j in (25, 27, 20):
+    for w in (5, 6):
+        s.observe({'type': 'semaine_fin', 'jour': 7 * w, 'semaine': w - 1})
+    seance(s, 31)
+    s.posterior()
+    s.observe({'type': 'semaine_fin', 'jour': 49, 'semaine': 6})
+    for j in (33, 36):
+        seance(s, j)
+        s.posterior()
+    out.append(s)
+    # 3 bis : séance oubliée saisie après coup (hors ordre), puis la suite.
+    s = Scenario('hors_ordre')
+    avant_coupure(s, 108, 84)
+    s.noter = True
+    for j in (88, 110):
         seance(s, j)
         s.posterior()
     out.append(s)
@@ -211,6 +225,12 @@ def scenarios():
                    'raison': {'code': 'pas_de_materiel', 'materiel': ['ceinture de lest']}})
     s.remplacants({'exerciseId': 'sw-traction-pronation', 'item': items()[1], 'role': 'accessory',
                    'niveau': 2, 'raison': {'code': 'trop_dur'}, 'par_etiquette': 40, 'limite': 200})
+    # Ligne servie d'un négatif jamais mesuré à la place d'une traction 8-10.
+    s.noter = True
+    s.observe({'type': 'seance_debut', 'jour': 0, 'bilan': None, 'contexte': {'semaine': 0}})
+    tr = dict(items()[1], repsLow=8, repsHigh=10, exerciseId='sw-traction-negative',
+              remplace={'exerciseId': TR, 'raison': 'trop_dur'})
+    s.plan({'horizon': 'seance', 'items': [items()[0], tr], 'grilles': GRILLES, 'zones': {}, 'roles': ROLES})
     out.append(s)
     return [x.json() for x in out]
 

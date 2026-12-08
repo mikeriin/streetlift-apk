@@ -31,7 +31,14 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
    (b) ; séries à 1,5 en réserve ou moins 9,9 % → 7,3 % (a), couverture 80,6 % → 87,1 %. Notes au poids du corps :
    écart des notes fermées −6,1 → −5,2 répétitions ; notes ouvertes des séries chargées prévues 32 % → 26 %
    (observées 7 %).
-5. **Mesure, banc** : (à compléter : run a, graines 0-9 ; campagne complète).
+5. **Mesure, banc** (run 48076380337, graines 0-9, 9 060 saisons appariées, même code avec les paramètres de 1.0.9
+   puis de 1.0.10 ; bruit des critères mesuré en KR1 entre parenthèses) : e1RM rang 6 3,78 % → 3,78 % (0,15 pt) ;
+   mauvais jour 0,86 % → 0,87 % ; convergence 4,580 → 4,592 (0,30) ; couverture 92,94 % → 93,01 % (0,8 pt) ;
+   calibration (indicateur) 21,1 → 22,8 pts ; jour J 0,9313 → 0,9323 (0,005) ; sécurité 0 → 0 ; 0 saison
+   plantée. Secondaires : erreur des répétitions à six séances 9,49 % → 9,80 %, écart d'effort 3,955 → 3,899,
+   alertes de rupture 2,96 → 3,02 pour 100 séances. Briques 6-7 (`banc.validation_koach`, 34 profils × 3 vérités ×
+   graines 0-2) : saisons « maladie » où l'alerte mène à la semaine allégée 152 → 157 sur 306 ; fausses alertes sur
+   la référence 1,14 → 1,19 pour 100 séances. Campagne complète : `docs/CRITERES_KM8.md`.
 6. **Écartés (mesurés sur J2, sans gain ou pire)** : biais proportionnel et bruit des notes appris des seules séries
    chargées (5,7 %, et l'écart au poids du corps s'aggrave) ; projection du biais proportionnel dans ses bornes
    (7,1 % : l'information des notes passe dans la capacité) ; écart-type a priori de l'échelle de courbe par
@@ -40,11 +47,19 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
 
 ## B. Garde du temps du journal (écart 1 de KJ1, part du moteur)
 
-7. **`Koach.horloge`** `{decalage, reculs, dernier_recul}` et `Koach.jour_max` (Dart `horloge`, `jourMax`) ; jour interne
-   d'un événement daté = jour versé + `decalage` (`Koach._jour_monotone`). Un `seance_debut` antérieur au jour le
-   plus avancé déjà vu (séance ou `semaine_fin`) est posé à ce jour : recul compté, décalage accru d'autant, et
-   gardé pour la suite (les écarts du journal après le recul sont conservés). Une `semaine_fin` en retard ne recule
-   jamais l'horloge (`Modele.avancer` l'ignorait déjà). Dit par `posterior()['horloge']`.
+7. **`Koach.horloge`** `{decalage, reculs, dernier_recul, hors_ordre}`, `Koach.jour_max`, `Koach.jour_seance` (Dart
+   `horloge`, `jourMax`, `jourSeance`) ; jour interne d'un événement daté = jour versé + `decalage`
+   (`Koach._jour_monotone`). Un `seance_debut` postérieur ou égal à la dernière séance mais antérieur au jour le plus
+   avancé déjà vu (une `semaine_fin` versée en avance : cadre du journal décalé) est posé à ce jour : recul compté,
+   décalage accru d'autant, et gardé pour la suite (les écarts du journal après le recul sont conservés). Un
+   `seance_debut` antérieur à la dernière séance (séance oubliée saisie après coup) garde son jour, sans décalage
+   (lecture de 1.0.9, `hors_ordre` compté) : une saisie hors ordre ne déplace pas toute la suite du journal (relecture
+   N1). `Seances.jours_seances` gardée dans l'ordre des jours (insertion triée) : la séance suivante ne voit plus de
+   fausse coupure (défaut de 1.0.9). Une `semaine_fin` en retard ne recule jamais l'horloge (`Modele.avancer`
+   l'ignorait déjà). Dit par `posterior()['horloge']`. Sur le journal de l'application (J1), les 9 séances antérieures
+   à une fin de semaine déjà versée suivent toutes la dernière séance (cadre décalé) : la règle y fait 1 recul de 27
+   jours, aucune séance hors ordre. Façade Dart (`_proposition`) : les refus récents de l'adhérence se comptent au jour
+   versé (`jour − decalage`), comme les jours des événements `decision` (relecture B1).
 8. **Effet** : sur la reprise du journal réel (fins de semaine versées jusqu'au jour 140, reprise datée du jour
    113), le moteur 1.0.9 restait figé au jour 140 et la règle de coupure ne voyait pas les 28 jours : la séance de
    retour était servie entière, mesures et tests permis. 1.0.10 pose la reprise au jour 140 : coupure de 28 jours
@@ -59,11 +74,15 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
 
 ## C. Cible de départ a priori des exercices excentriques (C17.56.4)
 
-11. `koach/remplacants.py` `EXCENTRIQUE_REPS_MAX` = 5, `excentrique(id)` (Dart `koachExcentriqueRepsMax`,
-   `koachExcentrique`) : sans historique, la cible de départ en répétitions d'un exercice de descente seule est
-   bornée à 5 (plage 4-5 ; dips négatifs : 24-30 avant). Règle lue sur l'identifiant (« negati », « excentrique ») :
-   elle rend les 21 exercices `contractionMode: eccentric` du catalogue sauf le depth drop, et aucun autre
-   (testé). Choix raisonné : une descente lente se prescrit par séries de 3 à 5.
+11. `koach/remplacants.py` `EXCENTRIQUE_REPS_MAX` = 5, `excentrique(id)`, `borne_excentrique` (Dart
+   `koachExcentriqueRepsMax`, `koachExcentrique`, `koachBorneExcentrique`) : la plage de départ en répétitions d'un
+   remplaçant de descente seule jamais mesuré, d'un exercice écrit qui ne l'est pas, est bornée à 4-5 au-delà de 5,
+   quelle que soit son origine : a priori (dips négatifs : 24-30 avant), plage écrite gardée en même unité (traction
+   8-10 → traction négative 4-5 ; relecture N5), défaut 6-8 d'un négatif lesté supramaximal ; dans la proposition
+   (`depart`) et dans la ligne servie (`item_remplace`). Un exercice excentrique écrit remplacé par un autre garde sa
+   plage ; un remplaçant déjà mesuré suit son historique. Règle lue sur l'identifiant (« negati », « excentrique ») :
+   elle rend les 21 exercices `contractionMode: eccentric` du catalogue sauf le depth drop, et aucun autre (testé).
+   Choix raisonné : une descente lente se prescrit par séries de 3 à 5. Les isométriques (C17.56.4) : voir § F.
 
 ## D. Banc (référence Python) et outils
 
@@ -72,14 +91,43 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
    celle qui a été vérifiée ; sinon inactif), 4 lignes de `banc/campagne.py` (la campagne écrit
    `accélérateur C du banc : actif|inactif`), `.gitignore` (`_kt_num*.so`), `tests/test_acceleration.py`
    (≥ 1 000 000 valeurs au bit près, queues comprises ; 200 graines × 5 000 tirages ; trois saisons identiques avec
-   et sans, hors `duree_s` ; empreinte fausse : inactif). `koach/` n'est pas modifié par l'accélérateur.
+   et sans, hors `duree_s` ; empreinte fausse : inactif). `koach/` n'est pas modifié par l'accélérateur. Relecture N6 :
+   à l'activation, autotest bit à bit du module compilé contre Python (`acceleration.autotest` : erfc, norm_ppf,
+   Mulberry32, 0,07 s) ; un module compilé avec contraction en FMA (`-march=native -ffp-contract=fast`) est refusé
+   (vérifié : écart dès `erfc(−1,984375)`) ; l'empreinte des sources est lue dans une copie neuve de
+   `koach/numerique.py` (juste quand l'accélérateur est déjà branché).
 13. `banc/mesures.py` : `first_under` dans l'ordre d'insertion (dict, comme le `<String>{}` de Dart) ; les critères
    qui le lisent n'en dépendent pas (moyenne entière, médiane triée) ; `kalis_bench/tool/km2c3_comparer.py` le
    compare strictement (`--first-under-trie` pour les campagnes d'avant KM8).
 
 ## E. Tests
 
-14. `tests/test_km8.py` (11 tests), `test/koach_km8_test.dart` (parité une à une avec `test/fixtures/km8/km8.json`,
+14. `tests/test_briques_6_7_banc.py` : `test_maladie_alerte_et_semaine_allegee` passe sur la graine 0 (vérité a)
+   au lieu de 1 : sur les 12 saisons « maladie » du profil (vérités a-c, graines 0-3), la chaîne alerte → « fatigue »
+   → semaine allégée passe dans 11 avec 1.0.10, 10 avec la lecture de 1.0.9 ; la graine 1 a désormais une alerte
+   avant la maladie (« rien de spécial », élargissement) et plus d'alerte pendant. `banc/acceleration.py` :
+   empreinte lue dans une copie neuve de `koach/numerique.py` (juste quand l'accélérateur est déjà branché).
+   `kalis_bench` `test/km2_adversaire_test.dart` : sortie Python de la saison adverse recalculée (Koach 1.0.10).
+15. `tests/test_km8.py` (11 tests), `test/koach_km8_test.dart` (parité une à une avec `test/fixtures/km8/km8.json`,
    produite par `fixtures/generer_km8.py` : 11 scénarios ; rejeu du journal ; journal réparé ; règle des
    excentriques sur tout le catalogue). Fixtures de parité régénérées (`generer.py`, `generer_km7.py`,
    `test/fixtures/km2c2/generer_km2c2.py`).
+
+## F. Limites (relecture indépendante et mesure)
+
+16. **Semaines tirées des jours après un recul** (relecture N3) : `seance.py` (`ep[0] // 7`, `expo_jour // 7`) et
+   `securite.py` (`leve // 7`) comparent des jours internes à `contexte.semaine` ; après un recul (journal non réparé),
+   l'écart vaut le décalage (27 jours : environ 4 semaines). Sens prudent dans les cas relus (rampe de zone sous
+   douleur plus courte). Rien ne change sur un journal monotone ; KB7 répare le journal.
+17. **Note pré-remplie** (relecture N4) : l'application pré-remplit la note cible d'une série non notée ; la fatigue
+   de séance suit alors la cible (note fermée). C'est le cas mesuré sur J2 ; la paresse de notation et les notes
+   aberrantes n'entrent pas dans cette lecture (elles entrent dans l'observation, comme avant).
+18. **Semaine allégée du banc Python** (relecture N7) : `banc/extensions_koach.py` passe le jour brut du banc, la
+   fenêtre est posée au jour interne ; sans effet tant que le banc est monotone (0 recul, 0 hors ordre sur la
+   campagne).
+19. **Isométriques sans historique** (C17.56.4) : revues, inchangées. Pour un profil synthétique de niveau 2, les
+   134 tenues du banc reçoivent a priori de 5-7 s (planches) à 93-117 s (gainage latéral sur les genoux), L-sit groupé
+   69-87 s : rien d'aussi invraisemblable que les 24-30 répétitions des dips négatifs ; à revoir sur relevé.
+20. **Notes chargées et arrêt informatif** (écart 5 de KJ1), squat lourd (n = 6) et tests réels (B, aucun depuis
+   S15) : non ajustés, à re-mesurer sur le prochain export.
+

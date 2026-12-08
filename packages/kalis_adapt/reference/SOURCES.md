@@ -613,12 +613,12 @@ Ces constantes ne sont pas dans le fichier de paramètres. Elles sont citées pa
 | `borne_lambda_max` : 4 carrés (`dual`) | majorant ≤ 1,11·λmax pour J = 5 | choix raisonné | Calcul du code. |
 | `RAISONS_GARDEES` 50 ; plancher de log-poids −745 (`dual`) | — | choix raisonné | Numérique. |
 
-### 2.6 bis `koach/remplacants.py` (1.0.9) et `koach/moteur.py`
+### 2.6 bis `koach/remplacants.py` et `koach/moteur.py` (constantes de 1.0.10)
 
 | Constante | Valeur | Catégorie | Raison |
 | --- | --- | --- | --- |
-| `EXCENTRIQUE_REPS_MAX` (cible de départ a priori d'un exercice excentrique sans mesure) | 5 répétitions | choix raisonné | 1.0.10 (KM8, C17.56.4) : une descente lente se prescrit par séries de 3 à 5 ; l'a priori par les qualités servait 24-30 répétitions aux dips négatifs. Règle de l'identifiant (« negati », « excentrique ») = `contractionMode: eccentric` du catalogue sauf le depth drop (testé). |
-| Garde du temps du journal (`Koach._jour_monotone`) | aucune valeur | — | 1.0.10 (KM8) : règle de cohérence (l'horloge du modèle ne recule pas, une séance antérieure au jour le plus avancé y est posée). |
+| `EXCENTRIQUE_REPS_MAX` (plage de départ d'un remplaçant excentrique jamais mesuré, `borne_excentrique`) | 5 répétitions (plage 4-5) | choix raisonné | 1.0.10 (KM8, C17.56.4) : une descente lente se prescrit par séries de 3 à 5 ; l'a priori par les qualités servait 24-30 répétitions aux dips négatifs. Règle de l'identifiant (« negati », « excentrique ») = `contractionMode: eccentric` du catalogue sauf le depth drop (testé). |
+| Garde du temps du journal (`Koach._jour_monotone`) | aucune valeur | — | 1.0.10 (KM8) : règle de cohérence (l'horloge du modèle ne recule pas ; une séance qui suit la dernière séance mais précède une fin de semaine versée en avance est posée au jour le plus avancé ; une séance saisie hors ordre garde son jour). |
 
 ### 2.7 `qualites/regles.py` (vecteurs de qualités)
 
