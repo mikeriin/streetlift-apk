@@ -837,14 +837,21 @@ Koach n'en a pas (contrat § 10.2) : c'est un état de l'application, hors du jo
   `4430580d251a1e3b5f55a1d9dc520e8730ca709d3a68dc0e5464eeb9ae2c8175`) ; fiches `vecteurs_qualites_v1.json` 1.0.1
   inchangées ; tests d'empreinte (SHA, 345 clés, version `1.0.10-ref.1`).
 - **Fatigue de séance lue sur la note** : rien à changer à l'appel. Effet attendu : dans une séance, les séries
-  tardives d'un exercice au poids du corps sont prévues plus dures (cibles plus basses, notes ouvertes moins souvent
-  prévues). Le journal existant se rejoue tel quel avec la nouvelle lecture (pas de migration).
-- **Garde du temps du journal** : le moteur ne recule plus son horloge. Un `seance_debut` daté avant le jour le plus
-  avancé déjà vu (fins de semaine versées en avance pendant une coupure, puis reprise au jour civil) est posé à ce
-  jour ; le décalage est gardé pour la suite (`posterior()['horloge']` : `{decalage, reculs, dernier_recul}`). La
-  réparation du journal reste à faire par l'application (jours civils pour `seance_debut`, `semaine_fin` et
-  `seance_manquee`, KJ1 constats 1-2) : avec un journal monotone, `horloge` reste `{0, 0, 0}` ; `reculs > 0` signale un
-  journal à réparer (utile en mode développeur). Aucune raison nouvelle : la reprise après la coupure est dite par
-  `koach.reprise_coupure`.
-- **Excentriques** : la cible de départ d'un remplaçant excentrique jamais mesuré (dips négatifs…) est bornée à 5
-  répétitions (`remplacants`, `depart`) ; rien à changer à l'appel.
+  tardives d'un exercice au poids du corps sont en général prévues plus dures (notes ouvertes moins souvent prévues) ;
+  la cible suit la note donnée (une série notée très dure, puis plus de repos, peut aussi la relever). Le journal
+  existant se rejoue tel quel avec la nouvelle lecture (pas de migration). La note pré-remplie d'une série non notée
+  (note cible) est lue comme une note : la fatigue suit alors la cible.
+- **Garde du temps du journal** : le moteur ne recule plus son horloge. Un `seance_debut` daté après la dernière
+  séance mais avant une fin de semaine déjà versée (fins de semaine versées en avance pendant une coupure, puis
+  reprise au jour civil) est posé au jour le plus avancé ; le décalage est gardé pour la suite. Une séance saisie hors
+  ordre (avant la dernière séance) garde son jour, comme en 1.0.9, et ne crée plus de fausse coupure.
+  `posterior()['horloge']` : `{decalage, reculs, dernier_recul, hors_ordre}`. La réparation du journal reste à faire
+  par l'application (jours civils pour `seance_debut`, `semaine_fin` et `seance_manquee`, KJ1 constats 1-2) : avec un
+  journal monotone, `horloge` reste à zéro ; `reculs > 0` signale un journal à réparer (utile en mode développeur).
+  Après un recul, les semaines que le moteur tire de ses jours (rampe de zone sous douleur, reprise d'une zone)
+  sont décalées par rapport à `contexte.semaine` (sens prudent) : une raison de plus de réparer le journal. Les jours
+  des événements `decision` restent les jours versés. Aucune raison nouvelle : la reprise après la coupure est dite
+  par `koach.reprise_coupure`.
+- **Excentriques** : la plage de départ d'un remplaçant excentrique jamais mesuré (dips négatifs, tractions négatives,
+  négatifs lestés…) est bornée à 4-5 répétitions quand l'exercice écrit ne l'est pas, dans `remplacants` (`depart`)
+  et dans la ligne servie (`remplace`) ; rien à changer à l'appel.

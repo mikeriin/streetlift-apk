@@ -48,7 +48,15 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
 
 ## En cours
 
-- Relecture indépendante (sous-agent) du diff du lot, avant de commiter et de lancer la campagne complète.
+- Relecture indépendante faite : 1 bloquant (B1, refus récents au jour interne, Dart) et 10 non bloquants ; corrigés
+  dans l'arbre : B1 ; N1 (garde affinée : décalage seulement pour une séance >= dernière séance et < jour_max ;
+  hors ordre = jour gardé, `horloge.hors_ordre` ; `jours_seances` triée) ; N5 (`borne_excentrique` sur tous les
+  chemins sans historique, ligne servie comprise) ; N6 (autotest bit à bit de l'accélérateur) ; N8, N9 (docs) ;
+  N3, N4, N7 en limites (`CHANGEMENTS_1_0_10.md` § F). Isométriques revus : plausibles, inchangés.
+  Tests locaux : Python 333 verts (KT_BANC_C=1), Dart kalis_adapt 442 et kalis_bench 296 verts.
+- Run de régénération **48094001674** (claude/ci-cp-b) : fixtures après la relecture. Contre-relecture des
+  corrections par le même relecteur (sous-agent) en cours.
+- `ci_final/DEV_km8_reculs.py` : plante aussi sur une séance hors ordre (preuve d'un banc monotone).
 
 ## Reste à faire
 

@@ -206,3 +206,34 @@ def test_empreinte_a_jour():
     reportée dans _kt_num.c, revérifiée, puis seulement l'empreinte."""
     from banc import acceleration
     assert acceleration.empreinte_sources() == acceleration.EMPREINTE
+
+
+def test_autotest_au_bit():
+    """Le module compilé passe l'autotest d'activation ; un module dont une
+    fonction diffère d'un ulp (contraction en FMA, autre architecture) est
+    refusé et l'accélérateur reste inactif sans rien toucher."""
+    import types
+    from banc import acceleration
+    from koach import numerique as nu
+    assert acceleration.autotest(K) is None
+    faux = types.SimpleNamespace(erfc=lambda x: math.nextafter(K.erfc(x), 1.0) if x == 0.5 else K.erfc(x),
+                                 norm_ppf=K.norm_ppf, next=K.next, gauss=K.gauss)
+    assert acceleration.autotest(faux) == 'erfc(0.5)'
+    faux2 = types.SimpleNamespace(erfc=K.erfc, norm_ppf=K.norm_ppf, next=K.next,
+                                  gauss=lambda s: (lambda r: (r[0], r[1] + 1e-12))(K.gauss(s)))
+    assert acceleration.autotest(faux2).startswith('Mulberry32(0)')
+    avant = (nu.erfc, nu.norm_ppf, nu.Mulberry32.next, nu.Mulberry32.gauss)
+    etat = acceleration.ETAT
+    import banc
+    try:
+        import pytest as _p
+        mp = _p.MonkeyPatch()
+        mp.setenv('KT_BANC_C', '1')
+        mp.setattr(banc, '_kt_num', faux, raising=False)
+        mp.setitem(sys.modules, 'banc._kt_num', faux)
+        assert acceleration.activer() is False
+        assert 'bit près' in acceleration.ETAT
+        assert (nu.erfc, nu.norm_ppf, nu.Mulberry32.next, nu.Mulberry32.gauss) == avant
+    finally:
+        mp.undo()
+        acceleration.ETAT = etat

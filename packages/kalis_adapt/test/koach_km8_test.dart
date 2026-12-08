@@ -129,8 +129,18 @@ void main() {
     test('reprise dans le passé = journal réparé', () {
       final (k1, p1) = _rejouerScenario(_scenario(fx, 'recul_reprise'), []);
       final (k2, p2) = _rejouerScenario(_scenario(fx, 'journal_repare'), []);
-      expect(k1.horloge, {'decalage': 27, 'reculs': 1, 'dernier_recul': 27});
-      expect(k2.horloge, {'decalage': 0, 'reculs': 0, 'dernier_recul': 0});
+      expect(k1.horloge, {
+        'decalage': 27,
+        'reculs': 1,
+        'dernier_recul': 27,
+        'hors_ordre': 0,
+      });
+      expect(k2.horloge, {
+        'decalage': 0,
+        'reculs': 0,
+        'dernier_recul': 0,
+        'hors_ordre': 0,
+      });
       expect(k1.jour, 143);
       expect(jsonEncode(p1), jsonEncode(p2));
       expect([for (final x in jl(p1.first['items'])) jm(x)['sets']], [3, 2]);
@@ -142,8 +152,31 @@ void main() {
 
     test('reculs successifs cumulés', () {
       final (k, _) = _rejouerScenario(_scenario(fx, 'reculs_successifs'), []);
-      expect(k.horloge, {'decalage': 12, 'reculs': 2, 'dernier_recul': 7});
+      expect(k.horloge, {
+        'decalage': 27,
+        'reculs': 2,
+        'dernier_recul': 16,
+        'hors_ordre': 0,
+      });
       expect(jm(k.posterior()['horloge'])['reculs'], 2);
+      expect(k.jour, 63);
+    });
+
+    test('séance saisie hors ordre : lecture de 1.0.9, sans décalage', () {
+      final (k, plans) = _rejouerScenario(_scenario(fx, 'hors_ordre'), []);
+      expect(k.horloge, {
+        'decalage': 0,
+        'reculs': 0,
+        'dernier_recul': 0,
+        'hors_ordre': 1,
+      });
+      expect(k.jour, 110);
+      expect(k.modele.jour, 110);
+      expect(k.seances.joursSeances, [...k.seances.joursSeances]..sort());
+      final raisons = [
+        for (final x in jl(plans.last['raisons'] ?? <Object?>[])) jm(x)['code'],
+      ];
+      expect(raisons, isNot(contains('koach.reprise_coupure')));
     });
 
     test('fin de semaine en retard : pas de recul', () {
@@ -175,8 +208,13 @@ void main() {
         'bilan': null,
         'contexte': {'semaine': 2},
       });
-      expect(k.horloge, {'decalage': 1, 'reculs': 1, 'dernier_recul': 1});
-      expect(k.jour, 20);
+      expect(k.horloge, {
+        'decalage': 0,
+        'reculs': 0,
+        'dernier_recul': 0,
+        'hors_ordre': 1,
+      });
+      expect(k.jour, 19);
     });
   });
 
@@ -203,6 +241,41 @@ void main() {
       };
       expect(dep['sw-dips-negatifs']!['repsLow'], 4);
       expect(dep['sw-dips-negatifs']!['repsHigh'], 5);
+    });
+
+    test('même unité : négatif jamais mesuré borné, ligne servie comprise', () {
+      final et = jl(_scenario(fx, 'negatifs')['etapes']);
+      final r2 = jm(jm(et[1])['sortie']);
+      for (final x in jl(r2['remplacants'])) {
+        final c = jm(x);
+        if (koachExcentrique(c['exerciseId'] as String)) {
+          expect(dbl(jm(c['depart'])['repsHigh']), lessThanOrEqualTo(5));
+        }
+      }
+      final plan = jm(jm(et.last)['sortie']);
+      final neg = jm(jl(plan['items'])[1]);
+      expect(neg['exerciseId'], 'sw-traction-negative');
+      expect([neg['repsLow'], neg['repsHigh']], [4, 5]);
+      expect(
+        koachBorneExcentrique(
+          'sl-dips-leste',
+          'sl-dips-negatif-leste-supramaximal',
+          6,
+          8,
+          false,
+        ),
+        (4, 5),
+      );
+      expect(
+        koachBorneExcentrique(
+          'sw-traction-negative',
+          'cd-traction-archer-excentrique-lente',
+          6,
+          8,
+          false,
+        ),
+        (6, 8),
+      );
     });
   });
 }

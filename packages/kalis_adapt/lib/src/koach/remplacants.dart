@@ -69,6 +69,32 @@ const double koachExcentriqueRepsMax = 5.0;
 /// sauf le depth drop (réception de saut), et aucun autre (testé).
 bool koachExcentrique(String exId) =>
     exId.contains('negati') || exId.contains('excentrique');
+
+/// Plage de répétitions de départ d'un remplaçant excentrique [cId] jamais
+/// mesuré ([mesure] faux) d'un exercice qui ne l'est pas [oId] : au-delà de
+/// [koachExcentriqueRepsMax], la plage convertie de 5 (4-5), quelle que soit
+/// son origine (plage écrite gardée en même unité, défaut 6-8 d'un négatif
+/// lesté, a priori). Sinon ([lo], [hi]) inchangés (`borne_excentrique`).
+(Object?, Object?) koachBorneExcentrique(
+  String? oId,
+  String cId,
+  Object? lo,
+  Object? hi,
+  bool mesure,
+) {
+  final v = hi ?? lo;
+  if (v == null ||
+      mesure ||
+      !koachExcentrique(cId) ||
+      (oId != null && koachExcentrique(oId))) {
+    return (lo, hi);
+  }
+  if (dbl(v) <= koachExcentriqueRepsMax) {
+    return (lo, hi);
+  }
+  return koachPlageConvertie(koachExcentriqueRepsMax);
+}
+
 const int _nomsMaterielMax = 3;
 
 String _qualiteR(Json i) {
@@ -438,6 +464,7 @@ Json koachDepart(
 
   if (koach == null) {
     if (meme) {
+      (lo, hi) = koachBorneExcentrique(oId, cId, lo, hi, false);
       ecrit();
     }
     return out;
@@ -445,6 +472,13 @@ Json koachDepart(
   final s = koach.seances;
   final m = koach.modele;
   final t = m.piste(cId);
+  (lo, hi) = koachBorneExcentrique(
+    oId,
+    cId,
+    lo,
+    hi,
+    t != null && t.mesures > 0,
+  );
   final f = item['targetFlames'];
   final rir = f == null ? 2.5 : rirDeFlammes(f)!;
   if (t == null) {
@@ -460,6 +494,7 @@ Json koachDepart(
     }
     lo ??= hi;
     hi ??= lo;
+    (lo, hi) = koachBorneExcentrique(oId, cId, lo, hi, t.mesures > 0);
     out['repsLow'] = lo;
     out['repsHigh'] = hi;
     final reps = dbl(hi) == dbl(lo) ? dbl(hi) : (dbl(lo) + dbl(hi)) / 2.0;
@@ -739,6 +774,21 @@ Json koachItemRemplace(Koach koach, Json item, [Grille? grille]) {
       out['secondsHigh'] = d['secondsHigh'];
       out['repsLow'] = null;
       out['repsHigh'] = null;
+    }
+  }
+  if (uC != 'secondes') {
+    // 1.0.10 (KM8) : plage écrite gardée d'un remplaçant excentrique jamais
+    // mesuré, bornée comme sa cible de départ (`koachBorneExcentrique`).
+    final (lo, hi) = koachBorneExcentrique(
+      oId,
+      cId,
+      out['repsLow'],
+      out['repsHigh'],
+      d['source'] == 'historique',
+    );
+    if (lo != out['repsLow'] || hi != out['repsHigh']) {
+      out['repsLow'] = lo;
+      out['repsHigh'] = hi;
     }
   }
   return out;
