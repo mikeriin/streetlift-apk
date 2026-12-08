@@ -1,0 +1,4832 @@
+{
+ "J1_journal_de_l_application": {
+  "conversion": {
+   "bilans_non_appliques": 7,
+   "debuts_sans_serie_ni_fin": 30,
+   "evenements": 1553,
+   "evenements_decision": 6,
+   "evenements_plan": 268,
+   "evenements_reference": 14,
+   "evenements_seance_debut": 82,
+   "evenements_seance_fin": 51,
+   "evenements_seance_manquee": 24,
+   "evenements_semaine_fin": 20,
+   "evenements_serie": 1088,
+   "seances_fermees": 51,
+   "seances_versees_retrouvees": 51,
+   "segments_series_sans_fin": 1,
+   "series_des_seances_fermees": 1084,
+   "series_hors_seance_fermee": 4,
+   "series_sans_ligne_du_programme": 414
+  },
+  "description": "koachEngine.journal rejoué tel quel (1553 événements, dont plan, reference, decision, seance_manquee) ; profil = instantané de la prise de main ; séance = séries entre le dernier seance_debut et le seance_fin ; prévision juste avant la première série ; semaine de l'application = semaine interne + 1",
+  "fenetres": {
+   "a_depuis_S12": {
+    "A_series_fiables_1_5_en_reserve_ou_moins": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 11 exercices)": {
+       "biais_signe_median": -0.0035,
+       "biais_signe_moyen": -0.009,
+       "couverture_90": 0.905,
+       "demi_largeur_mediane_pct": 14.48,
+       "erreur_mediane": 0.0457,
+       "erreur_moyenne": 0.0473,
+       "n": 21,
+       "sd_jour_median": 0.0812
+      },
+      "mu-elevation-laterale-halteres": {
+       "biais_signe_median": 0.0648,
+       "biais_signe_moyen": 0.054,
+       "couverture_90": 0.5,
+       "demi_largeur_mediane_pct": 17.44,
+       "erreur_mediane": 0.1653,
+       "erreur_moyenne": 0.1447,
+       "n": 8,
+       "sd_jour_median": 0.0965
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": -0.0171,
+       "biais_signe_moyen": 0.0031,
+       "couverture_90": 0.773,
+       "demi_largeur_mediane_pct": 16.66,
+       "erreur_mediane": 0.0635,
+       "erreur_moyenne": 0.0889,
+       "n": 22,
+       "sd_jour_median": 0.0929
+      },
+      "principal": {
+       "biais_signe_median": 0.0114,
+       "biais_signe_moyen": 0.025,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 10.09,
+       "erreur_mediane": 0.0114,
+       "erreur_moyenne": 0.028,
+       "n": 7,
+       "sd_jour_median": 0.0563
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": -0.0171,
+       "biais_signe_moyen": 0.0031,
+       "couverture_90": 0.773,
+       "demi_largeur_mediane_pct": 16.66,
+       "erreur_mediane": 0.0635,
+       "erreur_moyenne": 0.0889,
+       "n": 22,
+       "sd_jour_median": 0.0929
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0114,
+       "biais_signe_moyen": 0.025,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 10.09,
+       "erreur_mediane": 0.0114,
+       "erreur_moyenne": 0.028,
+       "n": 7,
+       "sd_jour_median": 0.0563
+      }
+     },
+     "par_note": {
+      "10 (0 en réserve)": {
+       "n": 1
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": -0.0036,
+       "biais_signe_moyen": 0.0051,
+       "couverture_90": 0.821,
+       "demi_largeur_mediane_pct": 16.24,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.0733,
+       "n": 28,
+       "sd_jour_median": 0.0904
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": -0.0035,
+       "biais_signe_moyen": 0.0084,
+       "couverture_90": 0.793,
+       "demi_largeur_mediane_pct": 16.1,
+       "erreur_mediane": 0.0586,
+       "erreur_moyenne": 0.0742,
+       "n": 29,
+       "sd_jour_median": 0.0894
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0114,
+       "biais_signe_moyen": 0.0158,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.09,
+       "erreur_mediane": 0.0114,
+       "erreur_moyenne": 0.0185,
+       "n": 5,
+       "sd_jour_median": 0.0563
+      },
+      "04-06": {
+       "n": 2
+      },
+      "07-10": {
+       "biais_signe_median": -0.0142,
+       "biais_signe_moyen": -0.0047,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 13.65,
+       "erreur_mediane": 0.0546,
+       "erreur_moyenne": 0.0481,
+       "n": 6,
+       "sd_jour_median": 0.0766
+      },
+      "11+": {
+       "biais_signe_median": -0.006,
+       "biais_signe_moyen": 0.0188,
+       "couverture_90": 0.625,
+       "demi_largeur_mediane_pct": 16.97,
+       "erreur_mediane": 0.0763,
+       "erreur_moyenne": 0.1039,
+       "n": 16,
+       "sd_jour_median": 0.0946
+      }
+     },
+     "par_role": {
+      "None": {
+       "biais_signe_median": -0.0036,
+       "biais_signe_moyen": 0.0051,
+       "couverture_90": 0.821,
+       "demi_largeur_mediane_pct": 16.24,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.0733,
+       "n": 28,
+       "sd_jour_median": 0.0904
+      },
+      "test": {
+       "n": 1
+      }
+     },
+     "par_valeur_declaree": {
+      "a priori de population": {
+       "n": 1
+      },
+      "declare": {
+       "biais_signe_median": -0.0011,
+       "biais_signe_moyen": 0.0124,
+       "couverture_90": 0.786,
+       "demi_largeur_mediane_pct": 16.08,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.0731,
+       "n": 28,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "total": {
+      "biais_signe_median": -0.0035,
+      "biais_signe_moyen": 0.0084,
+      "couverture_90": 0.793,
+      "demi_largeur_mediane_pct": 16.1,
+      "erreur_mediane": 0.0586,
+      "erreur_moyenne": 0.0742,
+      "n": 29,
+      "sd_jour_median": 0.0894
+     }
+    },
+    "A_une_seance_d_avance": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 6 exercices)": {
+       "biais_signe_median": 0.0377,
+       "biais_signe_moyen": 0.0397,
+       "couverture_90": 0.867,
+       "demi_largeur_mediane_pct": 17.75,
+       "erreur_mediane": 0.0565,
+       "erreur_moyenne": 0.0879,
+       "n": 15,
+       "sd_jour_median": 0.0977
+      },
+      "mu-curl-marteau-halteres": {
+       "biais_signe_median": 0.0863,
+       "biais_signe_moyen": 0.0988,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 16.34,
+       "erreur_mediane": 0.0863,
+       "erreur_moyenne": 0.1183,
+       "n": 6,
+       "sd_jour_median": 0.0899
+      },
+      "mu-developpe-militaire-barre-debout": {
+       "biais_signe_median": -0.0216,
+       "biais_signe_moyen": 0.0157,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 12.84,
+       "erreur_mediane": 0.0286,
+       "erreur_moyenne": 0.0522,
+       "n": 5,
+       "sd_jour_median": 0.0723
+      },
+      "mu-elevation-laterale-halteres": {
+       "biais_signe_median": 0.0648,
+       "biais_signe_moyen": 0.054,
+       "couverture_90": 0.5,
+       "demi_largeur_mediane_pct": 17.44,
+       "erreur_mediane": 0.1653,
+       "erreur_moyenne": 0.1447,
+       "n": 8,
+       "sd_jour_median": 0.0965
+      },
+      "mu-face-pull-corde": {
+       "biais_signe_median": -0.0324,
+       "biais_signe_moyen": -0.0265,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 17.63,
+       "erreur_mediane": 0.0653,
+       "erreur_moyenne": 0.0678,
+       "n": 9,
+       "sd_jour_median": 0.0954
+      },
+      "mu-leg-curl-couche": {
+       "biais_signe_median": -0.0038,
+       "biais_signe_moyen": -0.0037,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 14.48,
+       "erreur_mediane": 0.021,
+       "erreur_moyenne": 0.0166,
+       "n": 5,
+       "sd_jour_median": 0.0812
+      },
+      "mu-pushdown-corde": {
+       "biais_signe_median": -0.0726,
+       "biais_signe_moyen": -0.074,
+       "couverture_90": 0.6,
+       "demi_largeur_mediane_pct": 16.6,
+       "erreur_mediane": 0.0726,
+       "erreur_moyenne": 0.1085,
+       "n": 5,
+       "sd_jour_median": 0.0927
+      },
+      "mu-reverse-wrist-curl-haltere": {
+       "biais_signe_median": -0.0134,
+       "biais_signe_moyen": -0.0185,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 17.22,
+       "erreur_mediane": 0.0184,
+       "erreur_moyenne": 0.0255,
+       "n": 9,
+       "sd_jour_median": 0.0927
+      },
+      "mu-rowing-haltere-unilateral-banc": {
+       "biais_signe_median": -0.0132,
+       "biais_signe_moyen": -0.0086,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 14.13,
+       "erreur_mediane": 0.0238,
+       "erreur_moyenne": 0.0234,
+       "n": 5,
+       "sd_jour_median": 0.0792
+      },
+      "mu-souleve-de-terre-roumain-barre": {
+       "biais_signe_median": -0.0074,
+       "biais_signe_moyen": 0.0106,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 12.65,
+       "erreur_mediane": 0.0228,
+       "erreur_moyenne": 0.0316,
+       "n": 6,
+       "sd_jour_median": 0.0713
+      },
+      "sl-dips-leste": {
+       "biais_signe_median": 0.0002,
+       "biais_signe_moyen": -0.0051,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.21,
+       "erreur_mediane": 0.0109,
+       "erreur_moyenne": 0.0307,
+       "n": 8,
+       "sd_jour_median": 0.0566
+      },
+      "sl-muscle-up-leste": {
+       "biais_signe_median": 0.0274,
+       "biais_signe_moyen": 0.0199,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.66,
+       "erreur_mediane": 0.0442,
+       "erreur_moyenne": 0.0395,
+       "n": 7,
+       "sd_jour_median": 0.0564
+      },
+      "sl-pompe-lestee-gilet": {
+       "biais_signe_median": -0.0021,
+       "biais_signe_moyen": -0.0009,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 13.05,
+       "erreur_mediane": 0.0541,
+       "erreur_moyenne": 0.045,
+       "n": 5,
+       "sd_jour_median": 0.073
+      },
+      "sl-releve-jambes-suspendu-leste": {
+       "biais_signe_median": -0.0095,
+       "biais_signe_moyen": 0.0194,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 17.41,
+       "erreur_mediane": 0.0328,
+       "erreur_moyenne": 0.0504,
+       "n": 5,
+       "sd_jour_median": 0.0959
+      },
+      "sl-squat-competition": {
+       "biais_signe_median": 0.0286,
+       "biais_signe_moyen": 0.0559,
+       "couverture_90": 0.727,
+       "demi_largeur_mediane_pct": 10.49,
+       "erreur_mediane": 0.0377,
+       "erreur_moyenne": 0.0669,
+       "n": 11,
+       "sd_jour_median": 0.0547
+      },
+      "sl-traction-lestee": {
+       "biais_signe_median": -0.0003,
+       "biais_signe_moyen": -0.0038,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.02,
+       "erreur_mediane": 0.0239,
+       "erreur_moyenne": 0.0197,
+       "n": 9,
+       "sd_jour_median": 0.0539
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": -0.0027,
+       "biais_signe_moyen": 0.0123,
+       "couverture_90": 0.867,
+       "demi_largeur_mediane_pct": 16.9,
+       "erreur_mediane": 0.0411,
+       "erreur_moyenne": 0.0686,
+       "n": 83,
+       "sd_jour_median": 0.0927
+      },
+      "principal": {
+       "biais_signe_median": 0.0104,
+       "biais_signe_moyen": 0.0194,
+       "couverture_90": 0.914,
+       "demi_largeur_mediane_pct": 10.25,
+       "erreur_mediane": 0.0274,
+       "erreur_moyenne": 0.041,
+       "n": 35,
+       "sd_jour_median": 0.056
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": -0.0081,
+       "biais_signe_moyen": 0.0072,
+       "couverture_90": 0.87,
+       "demi_largeur_mediane_pct": 16.67,
+       "erreur_mediane": 0.0411,
+       "erreur_moyenne": 0.0673,
+       "n": 77,
+       "sd_jour_median": 0.092
+      },
+      "autre / suivante": {
+       "biais_signe_median": 0.0374,
+       "biais_signe_moyen": 0.0776,
+       "couverture_90": 0.833,
+       "demi_largeur_mediane_pct": 19.71,
+       "erreur_mediane": 0.0401,
+       "erreur_moyenne": 0.0855,
+       "n": 6,
+       "sd_jour_median": 0.1087
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0071,
+       "biais_signe_moyen": 0.0212,
+       "couverture_90": 0.9,
+       "demi_largeur_mediane_pct": 10.21,
+       "erreur_mediane": 0.0257,
+       "erreur_moyenne": 0.0427,
+       "n": 30,
+       "sd_jour_median": 0.0562
+      },
+      "principal / suivante": {
+       "biais_signe_median": 0.0256,
+       "biais_signe_moyen": 0.0086,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.47,
+       "erreur_mediane": 0.0286,
+       "erreur_moyenne": 0.0308,
+       "n": 5,
+       "sd_jour_median": 0.0541
+      }
+     },
+     "par_note": {
+      "10 (0 en réserve)": {
+       "n": 1
+      },
+      "5-7 (2 à 3)": {
+       "biais_signe_median": 0.0032,
+       "biais_signe_moyen": 0.0163,
+       "couverture_90": 0.91,
+       "demi_largeur_mediane_pct": 14.39,
+       "erreur_mediane": 0.0324,
+       "erreur_moyenne": 0.056,
+       "n": 89,
+       "sd_jour_median": 0.0799
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": -0.0036,
+       "biais_signe_moyen": 0.0051,
+       "couverture_90": 0.821,
+       "demi_largeur_mediane_pct": 16.24,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.0733,
+       "n": 28,
+       "sd_jour_median": 0.0904
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0013,
+       "biais_signe_moyen": 0.0111,
+       "couverture_90": 0.879,
+       "demi_largeur_mediane_pct": 15.0,
+       "erreur_mediane": 0.0361,
+       "erreur_moyenne": 0.0604,
+       "n": 107,
+       "sd_jour_median": 0.0837
+      },
+      "serie suivante": {
+       "biais_signe_median": 0.0256,
+       "biais_signe_moyen": 0.0462,
+       "couverture_90": 0.909,
+       "demi_largeur_mediane_pct": 18.07,
+       "erreur_mediane": 0.0286,
+       "erreur_moyenne": 0.0606,
+       "n": 11,
+       "sd_jour_median": 0.1003
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.01,
+       "biais_signe_moyen": 0.0133,
+       "couverture_90": 0.963,
+       "demi_largeur_mediane_pct": 10.36,
+       "erreur_mediane": 0.0333,
+       "erreur_moyenne": 0.038,
+       "n": 27,
+       "sd_jour_median": 0.0562
+      },
+      "04-06": {
+       "biais_signe_median": -0.0008,
+       "biais_signe_moyen": 0.0276,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 15.98,
+       "erreur_mediane": 0.0178,
+       "erreur_moyenne": 0.0639,
+       "n": 7,
+       "sd_jour_median": 0.0891
+      },
+      "07-10": {
+       "biais_signe_median": -0.0021,
+       "biais_signe_moyen": 0.0134,
+       "couverture_90": 0.96,
+       "demi_largeur_mediane_pct": 14.11,
+       "erreur_mediane": 0.0322,
+       "erreur_moyenne": 0.0444,
+       "n": 25,
+       "sd_jour_median": 0.0792
+      },
+      "11+": {
+       "biais_signe_median": -0.0027,
+       "biais_signe_moyen": 0.0137,
+       "couverture_90": 0.814,
+       "demi_largeur_mediane_pct": 17.21,
+       "erreur_mediane": 0.0442,
+       "erreur_moyenne": 0.0771,
+       "n": 59,
+       "sd_jour_median": 0.0942
+      }
+     },
+     "par_role": {
+      "None": {
+       "biais_signe_median": 0.0025,
+       "biais_signe_moyen": 0.0137,
+       "couverture_90": 0.889,
+       "demi_largeur_mediane_pct": 15.48,
+       "erreur_mediane": 0.0337,
+       "erreur_moyenne": 0.0601,
+       "n": 117,
+       "sd_jour_median": 0.0862
+      },
+      "test": {
+       "n": 1
+      }
+     },
+     "par_valeur_declaree": {
+      "a priori de population": {
+       "biais_signe_median": 0.0332,
+       "biais_signe_moyen": 0.065,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 35.75,
+       "erreur_mediane": 0.0644,
+       "erreur_moyenne": 0.1,
+       "n": 6,
+       "sd_jour_median": 0.1847
+      },
+      "declare": {
+       "biais_signe_median": 0.0014,
+       "biais_signe_moyen": 0.0117,
+       "couverture_90": 0.875,
+       "demi_largeur_mediane_pct": 15.24,
+       "erreur_mediane": 0.0335,
+       "erreur_moyenne": 0.0583,
+       "n": 112,
+       "sd_jour_median": 0.085
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0028,
+      "biais_signe_moyen": 0.0144,
+      "couverture_90": 0.881,
+      "demi_largeur_mediane_pct": 15.24,
+      "erreur_mediane": 0.0344,
+      "erreur_moyenne": 0.0604,
+      "n": 118,
+      "sd_jour_median": 0.085
+     }
+    },
+    "B_tests_reels": {
+     "enduranceTest": {
+      "biais_signe_median": -0.0269,
+      "biais_signe_moyen": 0.1713,
+      "couverture_90": 0.6,
+      "erreur_mediane": 0.0703,
+      "erreur_moyenne": 0.2237,
+      "meilleure_serie_sous_10_flammes": 1,
+      "n": 5,
+      "par_famille": {
+       "autre": {
+        "biais_signe_median": -0.0304,
+        "biais_signe_moyen": 0.1227,
+        "couverture_90": 0.75,
+        "erreur_mediane": 0.0521,
+        "erreur_moyenne": 0.1882,
+        "n": 4
+       },
+       "principal": {
+        "n": 1
+       }
+      }
+     },
+     "test1rm": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "total": {
+      "biais_signe_median": -0.0269,
+      "biais_signe_moyen": 0.1713,
+      "couverture_90": 0.6,
+      "erreur_mediane": 0.0703,
+      "erreur_moyenne": 0.2237,
+      "n": 5
+     }
+    },
+    "C_calibration_des_notes": {
+     "calibration_par_tranche_de_probabilite": {
+      "0.0-0.1": {
+       "n": 173,
+       "observee": 0.0,
+       "prevue": 0.03
+      },
+      "0.1-0.3": {
+       "n": 105,
+       "observee": 0.0,
+       "prevue": 0.19
+      },
+      "0.3-0.6": {
+       "n": 99,
+       "observee": 0.141,
+       "prevue": 0.458
+      },
+      "0.6-1.0": {
+       "n": 213,
+       "observee": 0.573,
+       "prevue": 0.887
+      }
+     },
+     "par_famille_et_type": {
+      "autre / charge": {
+       "ecart_absolu_moyen_notes_fermees": 2.221,
+       "ecart_moyen_note_moins_prevision": -0.993,
+       "ecart_moyen_notes_fermees": -0.754,
+       "n": 236,
+       "n_notes_fermees": 213,
+       "part_ouvertes_observee": 0.097,
+       "part_ouvertes_prevue": 0.338
+      },
+      "autre / reps": {
+       "ecart_absolu_moyen_notes_fermees": 6.631,
+       "ecart_moyen_note_moins_prevision": -9.127,
+       "ecart_moyen_notes_fermees": -6.241,
+       "n": 158,
+       "n_notes_fermees": 54,
+       "part_ouvertes_observee": 0.658,
+       "part_ouvertes_prevue": 0.872
+      },
+      "principal / charge": {
+       "ecart_absolu_moyen_notes_fermees": 0.838,
+       "ecart_moyen_note_moins_prevision": -0.475,
+       "ecart_moyen_notes_fermees": -0.434,
+       "n": 196,
+       "n_notes_fermees": 187,
+       "part_ouvertes_observee": 0.046,
+       "part_ouvertes_prevue": 0.213
+      }
+     },
+     "total": {
+      "ecart_absolu_moyen_notes_fermees": 2.176,
+      "ecart_moyen_note_moins_prevision": -2.999,
+      "ecart_moyen_notes_fermees": -1.275,
+      "n": 590,
+      "n_notes_fermees": 454,
+      "part_ouvertes_observee": 0.231,
+      "part_ouvertes_prevue": 0.44
+     }
+    },
+    "D_fiabilite_des_notes": {
+     "avant_periode_evaluee": {
+      "elargissement": 1.9676962432231369,
+      "ln_phi": -0.004633284416221959,
+      "notes": 15,
+      "p_phi_sup_2": 0.13068612875465466,
+      "par_schema": {
+       "leger": {
+        "notes": 6,
+        "part_non_notee": 0.8226143478041407,
+        "phi": 1.1194021943911279
+       },
+       "lourd": {
+        "notes": 9,
+        "part_non_notee": 0.7055859924238261,
+        "phi": 1.1276118768651322
+       }
+      },
+      "part_non_notee": 0.6892024551582612,
+      "phi": 1.1157352830404976
+     },
+     "elargissement_kappa": 1.0,
+     "fin_de_journal": {
+      "elargissement": 1.0,
+      "ln_phi": -0.37230212449553757,
+      "notes": 609,
+      "p_phi_sup_2": 0.009293659224975631,
+      "par_schema": {
+       "leger": {
+        "notes": 390,
+        "part_non_notee": 0.04722978540142963,
+        "phi": 0.9087956894175064
+       },
+       "lourd": {
+        "notes": 219,
+        "part_non_notee": 0.23896440935490862,
+        "phi": 0.47731025042303593
+       }
+      },
+      "part_non_notee": 0.17846774050509184,
+      "phi": 0.7461002029222578
+     },
+     "methode": "Indicateur `Fiabilite` du moteur (contrat § 5.13) après rejeu de tout le journal, avec oubli (les notes récentes pèsent plus) ; « avant » = à l'entrée de la première séance évaluée. Effet sur les prescriptions : mouvements principaux chargés, état de fin de journal ; palier = plafond d'ouverture d'une tentative que les barres réussies des 42 derniers jours autorisent, avec et sans la réserve de fiabilité ; série lourde = écart relatif de charge dû à l'élargissement (prudence_charge·σ·(κ − 1)) et à la prudence de fiabilité. Cellules de moins de 3 exercices : effectif seul.",
+     "principaux_charges": {
+      "ecart_type_elargi_moyen": 0.085,
+      "ecart_type_sans_kappa_moyen": 0.085,
+      "n": 5,
+      "palier_ouverture_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 4
+      },
+      "serie_lourde_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 5
+      }
+     }
+    },
+    "conversion": {
+     "bilans_non_appliques": 7,
+     "debuts_sans_serie_ni_fin": 30,
+     "evenements": 1553,
+     "evenements_decision": 6,
+     "evenements_plan": 268,
+     "evenements_reference": 14,
+     "evenements_seance_debut": 82,
+     "evenements_seance_fin": 51,
+     "evenements_seance_manquee": 24,
+     "evenements_semaine_fin": 20,
+     "evenements_serie": 1088,
+     "seances_fermees": 51,
+     "seances_versees_retrouvees": 51,
+     "segments_series_sans_fin": 1,
+     "series_des_seances_fermees": 1084,
+     "series_hors_seance_fermee": 4,
+     "series_sans_ligne_du_programme": 414
+    },
+    "description": "Rejeu walk-forward d'un journal réel par Koach 1.0 : agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance).",
+    "objectif_brique_8": {
+     "couverture_dans_88_92_pct": true,
+     "erreur_moyenne_sous_3_pct": false
+    },
+    "parametres": {
+     "depuis_semaine": 11,
+     "depuis_semaine_application": 12,
+     "depuis_semaine_interne_du_journal": 11,
+     "n_min_par_cellule": 3,
+     "n_min_par_exercice": 5,
+     "niveau_intervalle": 0.9,
+     "seuil_flammes_A": 5,
+     "seuil_flammes_fiables": 8
+    },
+    "rejeu": {
+     "causes": {
+      "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 11
+     },
+     "exercices_suivis_par_le_moteur": 45,
+     "seances_avant_evaluation": 16,
+     "seances_evaluees": 35,
+     "seances_rejouees": 51
+    },
+    "schema": "kalis_adapt/rejeu_journal_agregats/1"
+   },
+   "b_nouveau_programme_depuis_S15": {
+    "A_series_fiables_1_5_en_reserve_ou_moins": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 6 exercices)": {
+       "biais_signe_median": 0.0457,
+       "biais_signe_moyen": 0.058,
+       "couverture_90": 0.818,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0741,
+       "n": 11,
+       "sd_jour_median": 0.0913
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0388,
+       "biais_signe_moyen": 0.0593,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 16.48,
+       "erreur_mediane": 0.0546,
+       "erreur_moyenne": 0.0769,
+       "n": 10,
+       "sd_jour_median": 0.0915
+      },
+      "principal": {
+       "n": 1
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0388,
+       "biais_signe_moyen": 0.0593,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 16.48,
+       "erreur_mediane": 0.0546,
+       "erreur_moyenne": 0.0769,
+       "n": 10,
+       "sd_jour_median": 0.0915
+      },
+      "principal / premiere": {
+       "n": 1
+      }
+     },
+     "par_note": {
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": 0.0457,
+       "biais_signe_moyen": 0.058,
+       "couverture_90": 0.818,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0741,
+       "n": 11,
+       "sd_jour_median": 0.0913
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0457,
+       "biais_signe_moyen": 0.058,
+       "couverture_90": 0.818,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0741,
+       "n": 11,
+       "sd_jour_median": 0.0913
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "n": 1
+      },
+      "07-10": {
+       "biais_signe_median": 0.0316,
+       "biais_signe_moyen": 0.0179,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 15.68,
+       "erreur_mediane": 0.0546,
+       "erreur_moyenne": 0.0472,
+       "n": 4,
+       "sd_jour_median": 0.0875
+      },
+      "11+": {
+       "biais_signe_median": 0.0431,
+       "biais_signe_moyen": 0.0868,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 17.0,
+       "erreur_mediane": 0.0431,
+       "erreur_moyenne": 0.0968,
+       "n": 6,
+       "sd_jour_median": 0.095
+      }
+     },
+     "par_role": {
+      "None": {
+       "biais_signe_median": 0.0457,
+       "biais_signe_moyen": 0.058,
+       "couverture_90": 0.818,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0741,
+       "n": 11,
+       "sd_jour_median": 0.0913
+      }
+     },
+     "par_valeur_declaree": {
+      "declare": {
+       "biais_signe_median": 0.0457,
+       "biais_signe_moyen": 0.058,
+       "couverture_90": 0.818,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0741,
+       "n": 11,
+       "sd_jour_median": 0.0913
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0457,
+      "biais_signe_moyen": 0.058,
+      "couverture_90": 0.818,
+      "demi_largeur_mediane_pct": 16.37,
+      "erreur_mediane": 0.0507,
+      "erreur_moyenne": 0.0741,
+      "n": 11,
+      "sd_jour_median": 0.0913
+     }
+    },
+    "A_une_seance_d_avance": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 16 exercices)": {
+       "biais_signe_median": 0.0198,
+       "biais_signe_moyen": 0.0393,
+       "couverture_90": 0.861,
+       "demi_largeur_mediane_pct": 14.66,
+       "erreur_mediane": 0.0373,
+       "erreur_moyenne": 0.0675,
+       "n": 36,
+       "sd_jour_median": 0.0822
+      },
+      "mu-face-pull-corde": {
+       "biais_signe_median": -0.0946,
+       "biais_signe_moyen": -0.056,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 17.63,
+       "erreur_mediane": 0.1086,
+       "erreur_moyenne": 0.1009,
+       "n": 5,
+       "sd_jour_median": 0.0954
+      },
+      "sl-dips-leste": {
+       "biais_signe_median": 0.0032,
+       "biais_signe_moyen": -0.0047,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.25,
+       "erreur_mediane": 0.0337,
+       "erreur_moyenne": 0.0452,
+       "n": 5,
+       "sd_jour_median": 0.0562
+      },
+      "sl-squat-competition": {
+       "biais_signe_median": 0.0181,
+       "biais_signe_moyen": 0.0322,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 10.49,
+       "erreur_mediane": 0.0377,
+       "erreur_moyenne": 0.0473,
+       "n": 5,
+       "sd_jour_median": 0.056
+      },
+      "sl-traction-lestee": {
+       "biais_signe_median": -0.0164,
+       "biais_signe_moyen": -0.011,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 9.79,
+       "erreur_mediane": 0.029,
+       "erreur_moyenne": 0.023,
+       "n": 6,
+       "sd_jour_median": 0.0532
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0126,
+       "biais_signe_moyen": 0.0286,
+       "couverture_90": 0.865,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0471,
+       "erreur_moyenne": 0.074,
+       "n": 37,
+       "sd_jour_median": 0.0908
+      },
+      "principal": {
+       "biais_signe_median": 0.0035,
+       "biais_signe_moyen": 0.0073,
+       "couverture_90": 0.95,
+       "demi_largeur_mediane_pct": 10.13,
+       "erreur_mediane": 0.0335,
+       "erreur_moyenne": 0.0399,
+       "n": 20,
+       "sd_jour_median": 0.0548
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0113,
+       "biais_signe_moyen": 0.0279,
+       "couverture_90": 0.861,
+       "demi_largeur_mediane_pct": 16.48,
+       "erreur_mediane": 0.0424,
+       "erreur_moyenne": 0.0745,
+       "n": 36,
+       "sd_jour_median": 0.091
+      },
+      "autre / suivante": {
+       "n": 1
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0035,
+       "biais_signe_moyen": 0.0085,
+       "couverture_90": 0.944,
+       "demi_largeur_mediane_pct": 10.19,
+       "erreur_mediane": 0.0349,
+       "erreur_moyenne": 0.0411,
+       "n": 18,
+       "sd_jour_median": 0.0554
+      },
+      "principal / suivante": {
+       "n": 2
+      }
+     },
+     "par_note": {
+      "5-7 (2 à 3)": {
+       "biais_signe_median": 0.0032,
+       "biais_signe_moyen": 0.0123,
+       "couverture_90": 0.913,
+       "demi_largeur_mediane_pct": 12.75,
+       "erreur_mediane": 0.0349,
+       "erreur_moyenne": 0.0592,
+       "n": 46,
+       "sd_jour_median": 0.0713
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": 0.0457,
+       "biais_signe_moyen": 0.058,
+       "couverture_90": 0.818,
+       "demi_largeur_mediane_pct": 16.37,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0741,
+       "n": 11,
+       "sd_jour_median": 0.0913
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0069,
+       "biais_signe_moyen": 0.0214,
+       "couverture_90": 0.889,
+       "demi_largeur_mediane_pct": 13.98,
+       "erreur_mediane": 0.0373,
+       "erreur_moyenne": 0.0634,
+       "n": 54,
+       "sd_jour_median": 0.0777
+      },
+      "serie suivante": {
+       "biais_signe_median": 0.0256,
+       "biais_signe_moyen": 0.0165,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.07,
+       "erreur_mediane": 0.0325,
+       "erreur_moyenne": 0.0382,
+       "n": 3,
+       "sd_jour_median": 0.0536
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0035,
+       "biais_signe_moyen": 0.01,
+       "couverture_90": 0.95,
+       "demi_largeur_mediane_pct": 10.3,
+       "erreur_mediane": 0.0349,
+       "erreur_moyenne": 0.0426,
+       "n": 20,
+       "sd_jour_median": 0.0561
+      },
+      "07-10": {
+       "biais_signe_median": 0.0127,
+       "biais_signe_moyen": 0.0326,
+       "couverture_90": 0.909,
+       "demi_largeur_mediane_pct": 14.39,
+       "erreur_mediane": 0.0507,
+       "erreur_moyenne": 0.0523,
+       "n": 11,
+       "sd_jour_median": 0.0796
+      },
+      "11+": {
+       "biais_signe_median": 0.0076,
+       "biais_signe_moyen": 0.0249,
+       "couverture_90": 0.846,
+       "demi_largeur_mediane_pct": 17.16,
+       "erreur_mediane": 0.0373,
+       "erreur_moyenne": 0.0811,
+       "n": 26,
+       "sd_jour_median": 0.0927
+      }
+     },
+     "par_role": {
+      "None": {
+       "biais_signe_median": 0.01,
+       "biais_signe_moyen": 0.0211,
+       "couverture_90": 0.895,
+       "demi_largeur_mediane_pct": 12.93,
+       "erreur_mediane": 0.0369,
+       "erreur_moyenne": 0.062,
+       "n": 57,
+       "sd_jour_median": 0.0721
+      }
+     },
+     "par_valeur_declaree": {
+      "a priori de population": {
+       "biais_signe_median": 0.0439,
+       "biais_signe_moyen": 0.1104,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 34.46,
+       "erreur_mediane": 0.0439,
+       "erreur_moyenne": 0.1104,
+       "n": 4,
+       "sd_jour_median": 0.1786
+      },
+      "declare": {
+       "biais_signe_median": 0.0032,
+       "biais_signe_moyen": 0.0144,
+       "couverture_90": 0.887,
+       "demi_largeur_mediane_pct": 12.93,
+       "erreur_mediane": 0.0369,
+       "erreur_moyenne": 0.0584,
+       "n": 53,
+       "sd_jour_median": 0.0721
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.01,
+      "biais_signe_moyen": 0.0211,
+      "couverture_90": 0.895,
+      "demi_largeur_mediane_pct": 12.93,
+      "erreur_mediane": 0.0369,
+      "erreur_moyenne": 0.062,
+      "n": 57,
+      "sd_jour_median": 0.0721
+     }
+    },
+    "B_tests_reels": {
+     "enduranceTest": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "test1rm": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "total": {
+      "n": 0
+     }
+    },
+    "C_calibration_des_notes": {
+     "calibration_par_tranche_de_probabilite": {
+      "0.0-0.1": {
+       "n": 91,
+       "observee": 0.0,
+       "prevue": 0.035
+      },
+      "0.1-0.3": {
+       "n": 72,
+       "observee": 0.0,
+       "prevue": 0.186
+      },
+      "0.3-0.6": {
+       "n": 58,
+       "observee": 0.138,
+       "prevue": 0.456
+      },
+      "0.6-1.0": {
+       "n": 129,
+       "observee": 0.628,
+       "prevue": 0.913
+      }
+     },
+     "par_famille_et_type": {
+      "autre / charge": {
+       "ecart_absolu_moyen_notes_fermees": 2.156,
+       "ecart_moyen_note_moins_prevision": -0.785,
+       "ecart_moyen_notes_fermees": -0.771,
+       "n": 107,
+       "n_notes_fermees": 102,
+       "part_ouvertes_observee": 0.047,
+       "part_ouvertes_prevue": 0.322
+      },
+      "autre / reps": {
+       "ecart_absolu_moyen_notes_fermees": 6.477,
+       "ecart_moyen_note_moins_prevision": -8.867,
+       "ecart_moyen_notes_fermees": -6.477,
+       "n": 118,
+       "n_notes_fermees": 34,
+       "part_ouvertes_observee": 0.712,
+       "part_ouvertes_prevue": 0.887
+      },
+      "principal / charge": {
+       "ecart_absolu_moyen_notes_fermees": 0.615,
+       "ecart_moyen_note_moins_prevision": -0.188,
+       "ecart_moyen_notes_fermees": -0.188,
+       "n": 125,
+       "n_notes_fermees": 125,
+       "part_ouvertes_observee": 0.0,
+       "part_ouvertes_prevue": 0.173
+      }
+     },
+     "total": {
+      "ecart_absolu_moyen_notes_fermees": 1.981,
+      "ecart_moyen_note_moins_prevision": -3.296,
+      "ecart_moyen_notes_fermees": -1.235,
+      "n": 350,
+      "n_notes_fermees": 261,
+      "part_ouvertes_observee": 0.254,
+      "part_ouvertes_prevue": 0.459
+     }
+    },
+    "D_fiabilite_des_notes": {
+     "avant_periode_evaluee": {
+      "elargissement": 1.0268957468870674,
+      "ln_phi": 0.03161586246832431,
+      "notes": 255,
+      "p_phi_sup_2": 0.08367295199087299,
+      "par_schema": {
+       "leger": {
+        "notes": 185,
+        "part_non_notee": 0.09877418878778657,
+        "phi": 1.252587433286692
+       },
+       "lourd": {
+        "notes": 70,
+        "part_non_notee": 0.4788038126813789,
+        "phi": 0.5992512880635583
+       }
+      },
+      "part_non_notee": 0.26740108491631026,
+      "phi": 1.1065209600423564
+     },
+     "elargissement_kappa": 1.0,
+     "fin_de_journal": {
+      "elargissement": 1.0,
+      "ln_phi": -0.37230212449553757,
+      "notes": 609,
+      "p_phi_sup_2": 0.009293659224975631,
+      "par_schema": {
+       "leger": {
+        "notes": 390,
+        "part_non_notee": 0.04722978540142963,
+        "phi": 0.9087956894175064
+       },
+       "lourd": {
+        "notes": 219,
+        "part_non_notee": 0.23896440935490862,
+        "phi": 0.47731025042303593
+       }
+      },
+      "part_non_notee": 0.17846774050509184,
+      "phi": 0.7461002029222578
+     },
+     "methode": "Indicateur `Fiabilite` du moteur (contrat § 5.13) après rejeu de tout le journal, avec oubli (les notes récentes pèsent plus) ; « avant » = à l'entrée de la première séance évaluée. Effet sur les prescriptions : mouvements principaux chargés, état de fin de journal ; palier = plafond d'ouverture d'une tentative que les barres réussies des 42 derniers jours autorisent, avec et sans la réserve de fiabilité ; série lourde = écart relatif de charge dû à l'élargissement (prudence_charge·σ·(κ − 1)) et à la prudence de fiabilité. Cellules de moins de 3 exercices : effectif seul.",
+     "principaux_charges": {
+      "ecart_type_elargi_moyen": 0.085,
+      "ecart_type_sans_kappa_moyen": 0.085,
+      "n": 5,
+      "palier_ouverture_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 4
+      },
+      "serie_lourde_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 5
+      }
+     }
+    },
+    "conversion": {
+     "bilans_non_appliques": 7,
+     "debuts_sans_serie_ni_fin": 30,
+     "evenements": 1553,
+     "evenements_decision": 6,
+     "evenements_plan": 268,
+     "evenements_reference": 14,
+     "evenements_seance_debut": 82,
+     "evenements_seance_fin": 51,
+     "evenements_seance_manquee": 24,
+     "evenements_semaine_fin": 20,
+     "evenements_serie": 1088,
+     "seances_fermees": 51,
+     "seances_versees_retrouvees": 51,
+     "segments_series_sans_fin": 1,
+     "series_des_seances_fermees": 1084,
+     "series_hors_seance_fermee": 4,
+     "series_sans_ligne_du_programme": 414
+    },
+    "description": "Rejeu walk-forward d'un journal réel par Koach 1.0 : agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance).",
+    "objectif_brique_8": {
+     "couverture_dans_88_92_pct": true,
+     "erreur_moyenne_sous_3_pct": false
+    },
+    "parametres": {
+     "depuis_semaine": 14,
+     "depuis_semaine_application": 15,
+     "depuis_semaine_interne_du_journal": 14,
+     "n_min_par_cellule": 3,
+     "n_min_par_exercice": 5,
+     "niveau_intervalle": 0.9,
+     "seuil_flammes_A": 5,
+     "seuil_flammes_fiables": 8
+    },
+    "rejeu": {
+     "causes": {
+      "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 3
+     },
+     "exercices_suivis_par_le_moteur": 45,
+     "seances_avant_evaluation": 34,
+     "seances_evaluees": 17,
+     "seances_rejouees": 51
+    },
+    "schema": "kalis_adapt/rejeu_journal_agregats/1"
+   },
+   "c_reprise_depuis_S17": {
+    "A_series_fiables_1_5_en_reserve_ou_moins": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 4 exercices)": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0925,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.89,
+       "erreur_mediane": 0.0631,
+       "erreur_moyenne": 0.0925,
+       "n": 4,
+       "sd_jour_median": 0.0943
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0669,
+       "biais_signe_moyen": 0.1081,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 17.41,
+       "erreur_mediane": 0.0669,
+       "erreur_moyenne": 0.1081,
+       "n": 3,
+       "sd_jour_median": 0.0973
+      },
+      "principal": {
+       "n": 1
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0669,
+       "biais_signe_moyen": 0.1081,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 17.41,
+       "erreur_mediane": 0.0669,
+       "erreur_moyenne": 0.1081,
+       "n": 3,
+       "sd_jour_median": 0.0973
+      },
+      "principal / premiere": {
+       "n": 1
+      }
+     },
+     "par_note": {
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0925,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.89,
+       "erreur_mediane": 0.0631,
+       "erreur_moyenne": 0.0925,
+       "n": 4,
+       "sd_jour_median": 0.0943
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0925,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.89,
+       "erreur_mediane": 0.0631,
+       "erreur_moyenne": 0.0925,
+       "n": 4,
+       "sd_jour_median": 0.0943
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "n": 1
+      },
+      "07-10": {
+       "n": 1
+      },
+      "11+": {
+       "n": 2
+      }
+     },
+     "par_role": {
+      "None": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0925,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.89,
+       "erreur_mediane": 0.0631,
+       "erreur_moyenne": 0.0925,
+       "n": 4,
+       "sd_jour_median": 0.0943
+      }
+     },
+     "par_valeur_declaree": {
+      "declare": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0925,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.89,
+       "erreur_mediane": 0.0631,
+       "erreur_moyenne": 0.0925,
+       "n": 4,
+       "sd_jour_median": 0.0943
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0631,
+      "biais_signe_moyen": 0.0925,
+      "couverture_90": 0.75,
+      "demi_largeur_mediane_pct": 16.89,
+      "erreur_mediane": 0.0631,
+      "erreur_moyenne": 0.0925,
+      "n": 4,
+      "sd_jour_median": 0.0943
+     }
+    },
+    "A_une_seance_d_avance": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 12 exercices)": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0535,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 14.11,
+       "erreur_mediane": 0.0925,
+       "erreur_moyenne": 0.0922,
+       "n": 16,
+       "sd_jour_median": 0.078
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0977,
+       "biais_signe_moyen": 0.0839,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 17.92,
+       "erreur_mediane": 0.1125,
+       "erreur_moyenne": 0.1171,
+       "n": 9,
+       "sd_jour_median": 0.0978
+      },
+      "principal": {
+       "biais_signe_median": 0.0014,
+       "biais_signe_moyen": 0.0144,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 11.25,
+       "erreur_mediane": 0.0457,
+       "erreur_moyenne": 0.0602,
+       "n": 7,
+       "sd_jour_median": 0.0613
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0977,
+       "biais_signe_moyen": 0.0839,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 17.92,
+       "erreur_mediane": 0.1125,
+       "erreur_moyenne": 0.1171,
+       "n": 9,
+       "sd_jour_median": 0.0978
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0014,
+       "biais_signe_moyen": 0.0144,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 11.25,
+       "erreur_mediane": 0.0457,
+       "erreur_moyenne": 0.0602,
+       "n": 7,
+       "sd_jour_median": 0.0613
+      }
+     },
+     "par_note": {
+      "5-7 (2 à 3)": {
+       "biais_signe_median": 0.0477,
+       "biais_signe_moyen": 0.0405,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 12.87,
+       "erreur_mediane": 0.0959,
+       "erreur_moyenne": 0.0921,
+       "n": 12,
+       "sd_jour_median": 0.0701
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0925,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.89,
+       "erreur_mediane": 0.0631,
+       "erreur_moyenne": 0.0925,
+       "n": 4,
+       "sd_jour_median": 0.0943
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0535,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 14.11,
+       "erreur_mediane": 0.0925,
+       "erreur_moyenne": 0.0922,
+       "n": 16,
+       "sd_jour_median": 0.078
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0014,
+       "biais_signe_moyen": 0.0144,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 11.25,
+       "erreur_mediane": 0.0457,
+       "erreur_moyenne": 0.0602,
+       "n": 7,
+       "sd_jour_median": 0.0613
+      },
+      "07-10": {
+       "biais_signe_median": 0.0977,
+       "biais_signe_moyen": 0.1104,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 14.39,
+       "erreur_mediane": 0.0977,
+       "erreur_moyenne": 0.1104,
+       "n": 3,
+       "sd_jour_median": 0.0796
+      },
+      "11+": {
+       "biais_signe_median": 0.0859,
+       "biais_signe_moyen": 0.0706,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 18.63,
+       "erreur_mediane": 0.1181,
+       "erreur_moyenne": 0.1204,
+       "n": 6,
+       "sd_jour_median": 0.102
+      }
+     },
+     "par_role": {
+      "None": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0535,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 14.11,
+       "erreur_mediane": 0.0925,
+       "erreur_moyenne": 0.0922,
+       "n": 16,
+       "sd_jour_median": 0.078
+      }
+     },
+     "par_valeur_declaree": {
+      "declare": {
+       "biais_signe_median": 0.0631,
+       "biais_signe_moyen": 0.0535,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 14.11,
+       "erreur_mediane": 0.0925,
+       "erreur_moyenne": 0.0922,
+       "n": 16,
+       "sd_jour_median": 0.078
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0631,
+      "biais_signe_moyen": 0.0535,
+      "couverture_90": 0.75,
+      "demi_largeur_mediane_pct": 14.11,
+      "erreur_mediane": 0.0925,
+      "erreur_moyenne": 0.0922,
+      "n": 16,
+      "sd_jour_median": 0.078
+     }
+    },
+    "B_tests_reels": {
+     "enduranceTest": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "test1rm": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "total": {
+      "n": 0
+     }
+    },
+    "C_calibration_des_notes": {
+     "calibration_par_tranche_de_probabilite": {
+      "0.0-0.1": {
+       "n": 30,
+       "observee": 0.0,
+       "prevue": 0.025
+      },
+      "0.1-0.3": {
+       "n": 13,
+       "observee": 0.0,
+       "prevue": 0.199
+      },
+      "0.3-0.6": {
+       "n": 9,
+       "observee": 0.0,
+       "prevue": 0.457
+      },
+      "0.6-1.0": {
+       "n": 26,
+       "observee": 0.462,
+       "prevue": 0.847
+      }
+     },
+     "par_famille_et_type": {
+      "autre / charge": {
+       "ecart_absolu_moyen_notes_fermees": 2.527,
+       "ecart_moyen_note_moins_prevision": -1.964,
+       "ecart_moyen_notes_fermees": -1.964,
+       "n": 22,
+       "n_notes_fermees": 22,
+       "part_ouvertes_observee": 0.0,
+       "part_ouvertes_prevue": 0.476
+      },
+      "autre / reps": {
+       "ecart_absolu_moyen_notes_fermees": null,
+       "ecart_moyen_note_moins_prevision": -10.612,
+       "ecart_moyen_notes_fermees": null,
+       "n": 12,
+       "n_notes_fermees": 0,
+       "part_ouvertes_observee": 1.0,
+       "part_ouvertes_prevue": 0.97
+      },
+      "principal / charge": {
+       "ecart_absolu_moyen_notes_fermees": 0.688,
+       "ecart_moyen_note_moins_prevision": 0.131,
+       "ecart_moyen_notes_fermees": 0.131,
+       "n": 44,
+       "n_notes_fermees": 44,
+       "part_ouvertes_observee": 0.0,
+       "part_ouvertes_prevue": 0.167
+      }
+     },
+     "total": {
+      "ecart_absolu_moyen_notes_fermees": 1.301,
+      "ecart_moyen_note_moins_prevision": -2.113,
+      "ecart_moyen_notes_fermees": -0.567,
+      "n": 78,
+      "n_notes_fermees": 66,
+      "part_ouvertes_observee": 0.154,
+      "part_ouvertes_prevue": 0.378
+     }
+    },
+    "D_fiabilite_des_notes": {
+     "avant_periode_evaluee": {
+      "elargissement": 1.0,
+      "ln_phi": -0.4172089318131148,
+      "notes": 531,
+      "p_phi_sup_2": 0.004875623461209794,
+      "par_schema": {
+       "leger": {
+        "notes": 351,
+        "part_non_notee": 0.08205220254089973,
+        "phi": 1.140176760745774
+       },
+       "lourd": {
+        "notes": 180,
+        "part_non_notee": 0.15911224259244233,
+        "phi": 0.36196420789540745
+       }
+      },
+      "part_non_notee": 0.11591367536101774,
+      "phi": 0.7096100831241499
+     },
+     "elargissement_kappa": 1.0,
+     "fin_de_journal": {
+      "elargissement": 1.0,
+      "ln_phi": -0.37230212449553757,
+      "notes": 609,
+      "p_phi_sup_2": 0.009293659224975631,
+      "par_schema": {
+       "leger": {
+        "notes": 390,
+        "part_non_notee": 0.04722978540142963,
+        "phi": 0.9087956894175064
+       },
+       "lourd": {
+        "notes": 219,
+        "part_non_notee": 0.23896440935490862,
+        "phi": 0.47731025042303593
+       }
+      },
+      "part_non_notee": 0.17846774050509184,
+      "phi": 0.7461002029222578
+     },
+     "methode": "Indicateur `Fiabilite` du moteur (contrat § 5.13) après rejeu de tout le journal, avec oubli (les notes récentes pèsent plus) ; « avant » = à l'entrée de la première séance évaluée. Effet sur les prescriptions : mouvements principaux chargés, état de fin de journal ; palier = plafond d'ouverture d'une tentative que les barres réussies des 42 derniers jours autorisent, avec et sans la réserve de fiabilité ; série lourde = écart relatif de charge dû à l'élargissement (prudence_charge·σ·(κ − 1)) et à la prudence de fiabilité. Cellules de moins de 3 exercices : effectif seul.",
+     "principaux_charges": {
+      "ecart_type_elargi_moyen": 0.085,
+      "ecart_type_sans_kappa_moyen": 0.085,
+      "n": 5,
+      "palier_ouverture_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 4
+      },
+      "serie_lourde_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 5
+      }
+     }
+    },
+    "conversion": {
+     "bilans_non_appliques": 7,
+     "debuts_sans_serie_ni_fin": 30,
+     "evenements": 1553,
+     "evenements_decision": 6,
+     "evenements_plan": 268,
+     "evenements_reference": 14,
+     "evenements_seance_debut": 82,
+     "evenements_seance_fin": 51,
+     "evenements_seance_manquee": 24,
+     "evenements_semaine_fin": 20,
+     "evenements_serie": 1088,
+     "seances_fermees": 51,
+     "seances_versees_retrouvees": 51,
+     "segments_series_sans_fin": 1,
+     "series_des_seances_fermees": 1084,
+     "series_hors_seance_fermee": 4,
+     "series_sans_ligne_du_programme": 414
+    },
+    "description": "Rejeu walk-forward d'un journal réel par Koach 1.0 : agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance).",
+    "objectif_brique_8": {
+     "couverture_dans_88_92_pct": false,
+     "erreur_moyenne_sous_3_pct": false
+    },
+    "parametres": {
+     "depuis_semaine": 16,
+     "depuis_semaine_application": 17,
+     "depuis_semaine_interne_du_journal": 16,
+     "n_min_par_cellule": 3,
+     "n_min_par_exercice": 5,
+     "niveau_intervalle": 0.9,
+     "seuil_flammes_A": 5,
+     "seuil_flammes_fiables": 8
+    },
+    "rejeu": {
+     "causes": {
+      "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 1
+     },
+     "exercices_suivis_par_le_moteur": 45,
+     "seances_avant_evaluation": 46,
+     "seances_evaluees": 5,
+     "seances_rejouees": 51
+    },
+    "schema": "kalis_adapt/rejeu_journal_agregats/1"
+   }
+  }
+ },
+ "J2_temps_civil": {
+  "accord_avec_J1": {
+   "seances_J2_seulement": 8,
+   "seances_exercices_differents": 4,
+   "seances_memes_exercices": 47,
+   "seances_memes_series_par_exercice": 28
+  },
+  "controle_programme": {
+   "J1c_temps_monotone": 1,
+   "lignes_remplacees_ajoutees": 1,
+   "lignes_resolues": 1063,
+   "lignes_sans_id": 215
+  },
+  "conversion": {
+   "bilans_convertis": 5,
+   "charges_sur_exercice_non_charge": 14,
+   "charges_vides_exercice_charge": 21,
+   "declare_accessoire_non_charge": 46,
+   "declare_mesure_incompatible": 1,
+   "declares": 9,
+   "declares_accessoires": 20,
+   "notes_depuis_aucune": 821,
+   "notes_depuis_effort": 83,
+   "notes_depuis_flames": 591,
+   "seances_avec_pesee": 36,
+   "seances_converties": 59,
+   "seances_lues": 75,
+   "seances_non_terminees_ignorees": 7,
+   "seances_vides_ecartees": 9,
+   "series_converties": 1495,
+   "series_converties_type_autre": 17,
+   "series_converties_type_charge": 970,
+   "series_converties_type_mobilite": 9,
+   "series_converties_type_reps": 385,
+   "series_converties_type_tenue": 75,
+   "series_converties_type_wod": 39,
+   "series_faites_de_seances_non_terminees": 0,
+   "series_lues": 1538,
+   "series_non_faites": 22,
+   "series_sans_correspondance": 21
+  },
+  "description": "rejeu/journal_app.py sur les logs : jour = jours depuis koachEngine.snap.lundi, date = jour civil de finishedAt (programStart remplacé dans une copie de l'export en mémoire) ; programme = programInstance (lignes nommées par leur identifiant, correspondance de l'application : catalogId sinon le nom ; pilotage de programme_v33 ; une ligne remplacée pour la journée ajoutée)",
+  "fenetres": {
+   "a_depuis_S12": {
+    "A_series_fiables_1_5_en_reserve_ou_moins": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 10 exercices)": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.005,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 12.55,
+       "erreur_mediane": 0.0325,
+       "erreur_moyenne": 0.0437,
+       "n": 17,
+       "sd_jour_median": 0.0709
+      },
+      "mu-elevation-laterale-halteres": {
+       "biais_signe_median": -0.0513,
+       "biais_signe_moyen": -0.0807,
+       "couverture_90": 0.778,
+       "demi_largeur_mediane_pct": 15.72,
+       "erreur_mediane": 0.0977,
+       "erreur_moyenne": 0.1103,
+       "n": 9,
+       "sd_jour_median": 0.0863
+      },
+      "mu-pushdown-corde": {
+       "biais_signe_median": -0.2688,
+       "biais_signe_moyen": -0.2689,
+       "couverture_90": 0.2,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.2688,
+       "erreur_moyenne": 0.2689,
+       "n": 5,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": -0.048,
+       "biais_signe_moyen": -0.0937,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.92,
+       "erreur_mediane": 0.0895,
+       "erreur_moyenne": 0.1196,
+       "n": 24,
+       "sd_jour_median": 0.0883
+      },
+      "principal": {
+       "biais_signe_median": 0.0025,
+       "biais_signe_moyen": 0.0133,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.28,
+       "erreur_mediane": 0.0245,
+       "erreur_moyenne": 0.0299,
+       "n": 7,
+       "sd_jour_median": 0.0577
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": -0.048,
+       "biais_signe_moyen": -0.0937,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.92,
+       "erreur_mediane": 0.0895,
+       "erreur_moyenne": 0.1196,
+       "n": 24,
+       "sd_jour_median": 0.0883
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0025,
+       "biais_signe_moyen": 0.0133,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.28,
+       "erreur_mediane": 0.0245,
+       "erreur_moyenne": 0.0299,
+       "n": 7,
+       "sd_jour_median": 0.0577
+      }
+     },
+     "par_note": {
+      "10 (0 en réserve)": {
+       "n": 1
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": -0.0345,
+       "biais_signe_moyen": -0.0747,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 15.53,
+       "erreur_mediane": 0.0518,
+       "erreur_moyenne": 0.0999,
+       "n": 30,
+       "sd_jour_median": 0.0862
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": -0.0325,
+       "biais_signe_moyen": -0.0696,
+       "couverture_90": 0.806,
+       "demi_largeur_mediane_pct": 15.5,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0994,
+       "n": 31,
+       "sd_jour_median": 0.0861
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0025,
+       "biais_signe_moyen": 0.0072,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.28,
+       "erreur_mediane": 0.0134,
+       "erreur_moyenne": 0.0201,
+       "n": 5,
+       "sd_jour_median": 0.0577
+      },
+      "04-06": {
+       "n": 2
+      },
+      "07-10": {
+       "biais_signe_median": -0.0223,
+       "biais_signe_moyen": 0.0048,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 14.08,
+       "erreur_mediane": 0.0443,
+       "erreur_moyenne": 0.0493,
+       "n": 6,
+       "sd_jour_median": 0.0788
+      },
+      "11+": {
+       "biais_signe_median": -0.0921,
+       "biais_signe_moyen": -0.1155,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 15.92,
+       "erreur_mediane": 0.1003,
+       "erreur_moyenne": 0.1412,
+       "n": 18,
+       "sd_jour_median": 0.0883
+      }
+     },
+     "par_role": {
+      "test": {
+       "n": 1
+      },
+      "work": {
+       "biais_signe_median": -0.0345,
+       "biais_signe_moyen": -0.0747,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 15.53,
+       "erreur_mediane": 0.0518,
+       "erreur_moyenne": 0.0999,
+       "n": 30,
+       "sd_jour_median": 0.0862
+      }
+     },
+     "par_valeur_declaree": {
+      "a priori de population": {
+       "n": 1
+      },
+      "declare": {
+       "biais_signe_median": -0.0291,
+       "biais_signe_moyen": -0.068,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 15.5,
+       "erreur_mediane": 0.0518,
+       "erreur_moyenne": 0.0988,
+       "n": 30,
+       "sd_jour_median": 0.0857
+      }
+     },
+     "total": {
+      "biais_signe_median": -0.0325,
+      "biais_signe_moyen": -0.0696,
+      "couverture_90": 0.806,
+      "demi_largeur_mediane_pct": 15.5,
+      "erreur_mediane": 0.0523,
+      "erreur_moyenne": 0.0994,
+      "n": 31,
+      "sd_jour_median": 0.0861
+     }
+    },
+    "A_une_seance_d_avance": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 6 exercices)": {
+       "biais_signe_median": 0.0485,
+       "biais_signe_moyen": 0.0517,
+       "couverture_90": 0.867,
+       "demi_largeur_mediane_pct": 19.3,
+       "erreur_mediane": 0.0666,
+       "erreur_moyenne": 0.1071,
+       "n": 15,
+       "sd_jour_median": 0.1058
+      },
+      "mu-curl-marteau-halteres": {
+       "biais_signe_median": 0.0069,
+       "biais_signe_moyen": 0.008,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 15.88,
+       "erreur_mediane": 0.0222,
+       "erreur_moyenne": 0.0268,
+       "n": 6,
+       "sd_jour_median": 0.0883
+      },
+      "mu-developpe-militaire-barre-debout": {
+       "biais_signe_median": -0.0013,
+       "biais_signe_moyen": 0.0369,
+       "couverture_90": 0.833,
+       "demi_largeur_mediane_pct": 13.88,
+       "erreur_mediane": 0.0272,
+       "erreur_moyenne": 0.0597,
+       "n": 6,
+       "sd_jour_median": 0.0769
+      },
+      "mu-elevation-laterale-halteres": {
+       "biais_signe_median": -0.0513,
+       "biais_signe_moyen": -0.0807,
+       "couverture_90": 0.778,
+       "demi_largeur_mediane_pct": 15.72,
+       "erreur_mediane": 0.0977,
+       "erreur_moyenne": 0.1103,
+       "n": 9,
+       "sd_jour_median": 0.0863
+      },
+      "mu-face-pull-corde": {
+       "biais_signe_median": -0.0335,
+       "biais_signe_moyen": -0.0129,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 19.35,
+       "erreur_mediane": 0.0603,
+       "erreur_moyenne": 0.0643,
+       "n": 9,
+       "sd_jour_median": 0.1046
+      },
+      "mu-leg-curl-couche": {
+       "biais_signe_median": 0.0054,
+       "biais_signe_moyen": -0.0043,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 15.54,
+       "erreur_mediane": 0.0148,
+       "erreur_moyenne": 0.0167,
+       "n": 5,
+       "sd_jour_median": 0.0865
+      },
+      "mu-pushdown-corde": {
+       "biais_signe_median": -0.2119,
+       "biais_signe_moyen": -0.2225,
+       "couverture_90": 0.333,
+       "demi_largeur_mediane_pct": 17.17,
+       "erreur_mediane": 0.2119,
+       "erreur_moyenne": 0.2257,
+       "n": 6,
+       "sd_jour_median": 0.094
+      },
+      "mu-reverse-wrist-curl-haltere": {
+       "biais_signe_median": 0.0008,
+       "biais_signe_moyen": 0.0032,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 18.9,
+       "erreur_mediane": 0.0204,
+       "erreur_moyenne": 0.0341,
+       "n": 9,
+       "sd_jour_median": 0.0995
+      },
+      "mu-rowing-haltere-unilateral-banc": {
+       "biais_signe_median": -0.0099,
+       "biais_signe_moyen": 0.0033,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 14.85,
+       "erreur_mediane": 0.0267,
+       "erreur_moyenne": 0.0235,
+       "n": 5,
+       "sd_jour_median": 0.0827
+      },
+      "mu-souleve-de-terre-roumain-barre": {
+       "biais_signe_median": 0.0354,
+       "biais_signe_moyen": 0.0341,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 13.97,
+       "erreur_mediane": 0.0354,
+       "erreur_moyenne": 0.044,
+       "n": 6,
+       "sd_jour_median": 0.0765
+      },
+      "sl-dips-leste": {
+       "biais_signe_median": -0.0116,
+       "biais_signe_moyen": 0.009,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 11.22,
+       "erreur_mediane": 0.0227,
+       "erreur_moyenne": 0.0421,
+       "n": 8,
+       "sd_jour_median": 0.0587
+      },
+      "sl-muscle-up-leste": {
+       "biais_signe_median": 0.0277,
+       "biais_signe_moyen": 0.0314,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 12.01,
+       "erreur_mediane": 0.0277,
+       "erreur_moyenne": 0.0384,
+       "n": 7,
+       "sd_jour_median": 0.0668
+      },
+      "sl-pompe-lestee-gilet": {
+       "biais_signe_median": 0.0106,
+       "biais_signe_moyen": 0.0304,
+       "couverture_90": 0.833,
+       "demi_largeur_mediane_pct": 13.13,
+       "erreur_mediane": 0.0475,
+       "erreur_moyenne": 0.0625,
+       "n": 6,
+       "sd_jour_median": 0.0733
+      },
+      "sl-releve-jambes-suspendu-leste": {
+       "biais_signe_median": 0.0024,
+       "biais_signe_moyen": 0.0309,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 18.52,
+       "erreur_mediane": 0.0626,
+       "erreur_moyenne": 0.0559,
+       "n": 5,
+       "sd_jour_median": 0.1019
+      },
+      "sl-squat-competition": {
+       "biais_signe_median": 0.0485,
+       "biais_signe_moyen": 0.0761,
+       "couverture_90": 0.727,
+       "demi_largeur_mediane_pct": 10.91,
+       "erreur_mediane": 0.0485,
+       "erreur_moyenne": 0.0815,
+       "n": 11,
+       "sd_jour_median": 0.0584
+      },
+      "sl-traction-lestee": {
+       "biais_signe_median": 0.0001,
+       "biais_signe_moyen": 0.0155,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.99,
+       "erreur_mediane": 0.0142,
+       "erreur_moyenne": 0.0286,
+       "n": 9,
+       "sd_jour_median": 0.0567
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0024,
+       "biais_signe_moyen": -0.0065,
+       "couverture_90": 0.885,
+       "demi_largeur_mediane_pct": 17.01,
+       "erreur_mediane": 0.0447,
+       "erreur_moyenne": 0.0745,
+       "n": 87,
+       "sd_jour_median": 0.0929
+      },
+      "principal": {
+       "biais_signe_median": 0.0168,
+       "biais_signe_moyen": 0.0363,
+       "couverture_90": 0.914,
+       "demi_largeur_mediane_pct": 10.99,
+       "erreur_mediane": 0.0259,
+       "erreur_moyenne": 0.0503,
+       "n": 35,
+       "sd_jour_median": 0.0584
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0006,
+       "biais_signe_moyen": -0.0103,
+       "couverture_90": 0.877,
+       "demi_largeur_mediane_pct": 16.24,
+       "erreur_mediane": 0.0447,
+       "erreur_moyenne": 0.076,
+       "n": 81,
+       "sd_jour_median": 0.09
+      },
+      "autre / suivante": {
+       "biais_signe_median": 0.0322,
+       "biais_signe_moyen": 0.0448,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 20.42,
+       "erreur_mediane": 0.0376,
+       "erreur_moyenne": 0.0537,
+       "n": 6,
+       "sd_jour_median": 0.1119
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0215,
+       "biais_signe_moyen": 0.0405,
+       "couverture_90": 0.9,
+       "demi_largeur_mediane_pct": 11.16,
+       "erreur_mediane": 0.0269,
+       "erreur_moyenne": 0.0549,
+       "n": 30,
+       "sd_jour_median": 0.0584
+      },
+      "principal / suivante": {
+       "biais_signe_median": 0.0116,
+       "biais_signe_moyen": 0.0108,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.91,
+       "erreur_mediane": 0.0229,
+       "erreur_moyenne": 0.0226,
+       "n": 5,
+       "sd_jour_median": 0.057
+      }
+     },
+     "par_note": {
+      "10 (0 en réserve)": {
+       "n": 1
+      },
+      "5-7 (2 à 3)": {
+       "biais_signe_median": 0.0135,
+       "biais_signe_moyen": 0.0314,
+       "couverture_90": 0.923,
+       "demi_largeur_mediane_pct": 15.56,
+       "erreur_mediane": 0.0335,
+       "erreur_moyenne": 0.0567,
+       "n": 91,
+       "sd_jour_median": 0.0865
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": -0.0345,
+       "biais_signe_moyen": -0.0747,
+       "couverture_90": 0.8,
+       "demi_largeur_mediane_pct": 15.53,
+       "erreur_mediane": 0.0518,
+       "erreur_moyenne": 0.0999,
+       "n": 30,
+       "sd_jour_median": 0.0862
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0025,
+       "biais_signe_moyen": 0.0034,
+       "couverture_90": 0.883,
+       "demi_largeur_mediane_pct": 15.54,
+       "erreur_mediane": 0.0433,
+       "erreur_moyenne": 0.0703,
+       "n": 111,
+       "sd_jour_median": 0.0863
+      },
+      "serie suivante": {
+       "biais_signe_median": 0.0158,
+       "biais_signe_moyen": 0.0293,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 18.44,
+       "erreur_mediane": 0.0259,
+       "erreur_moyenne": 0.0395,
+       "n": 11,
+       "sd_jour_median": 0.1016
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0261,
+       "biais_signe_moyen": 0.0361,
+       "couverture_90": 0.963,
+       "demi_largeur_mediane_pct": 10.99,
+       "erreur_mediane": 0.0277,
+       "erreur_moyenne": 0.0473,
+       "n": 27,
+       "sd_jour_median": 0.0584
+      },
+      "04-06": {
+       "biais_signe_median": -0.0225,
+       "biais_signe_moyen": 0.0095,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 17.27,
+       "erreur_mediane": 0.0228,
+       "erreur_moyenne": 0.0631,
+       "n": 7,
+       "sd_jour_median": 0.0954
+      },
+      "07-10": {
+       "biais_signe_median": 0.0006,
+       "biais_signe_moyen": 0.0211,
+       "couverture_90": 0.926,
+       "demi_largeur_mediane_pct": 14.78,
+       "erreur_mediane": 0.0325,
+       "erreur_moyenne": 0.0446,
+       "n": 27,
+       "sd_jour_median": 0.0812
+      },
+      "11+": {
+       "biais_signe_median": 0.0031,
+       "biais_signe_moyen": -0.0149,
+       "couverture_90": 0.852,
+       "demi_largeur_mediane_pct": 17.56,
+       "erreur_mediane": 0.0513,
+       "erreur_moyenne": 0.0871,
+       "n": 61,
+       "sd_jour_median": 0.095
+      }
+     },
+     "par_role": {
+      "test": {
+       "n": 1
+      },
+      "work": {
+       "biais_signe_median": 0.005,
+       "biais_signe_moyen": 0.0051,
+       "couverture_90": 0.893,
+       "demi_largeur_mediane_pct": 15.55,
+       "erreur_mediane": 0.0398,
+       "erreur_moyenne": 0.0674,
+       "n": 121,
+       "sd_jour_median": 0.0863
+      }
+     },
+     "par_valeur_declaree": {
+      "a priori de population": {
+       "biais_signe_median": 0.0511,
+       "biais_signe_moyen": 0.04,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 16.67,
+       "erreur_mediane": 0.0851,
+       "erreur_moyenne": 0.0983,
+       "n": 4,
+       "sd_jour_median": 0.0923
+      },
+      "declare": {
+       "biais_signe_median": 0.004,
+       "biais_signe_moyen": 0.0046,
+       "couverture_90": 0.89,
+       "demi_largeur_mediane_pct": 15.55,
+       "erreur_mediane": 0.0373,
+       "erreur_moyenne": 0.0665,
+       "n": 118,
+       "sd_jour_median": 0.0863
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0052,
+      "biais_signe_moyen": 0.0058,
+      "couverture_90": 0.893,
+      "demi_largeur_mediane_pct": 15.55,
+      "erreur_mediane": 0.0406,
+      "erreur_moyenne": 0.0675,
+      "n": 122,
+      "sd_jour_median": 0.0863
+     }
+    },
+    "B_tests_reels": {
+     "enduranceTest": {
+      "biais_signe_median": -0.0322,
+      "biais_signe_moyen": 0.0316,
+      "couverture_90": 1.0,
+      "erreur_mediane": 0.062,
+      "erreur_moyenne": 0.1038,
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 4,
+      "par_famille": {
+       "autre": {
+        "biais_signe_median": -0.0439,
+        "biais_signe_moyen": -0.0482,
+        "couverture_90": 1.0,
+        "erreur_mediane": 0.0439,
+        "erreur_moyenne": 0.0482,
+        "n": 3
+       },
+       "principal": {
+        "n": 1
+       }
+      }
+     },
+     "test1rm": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "total": {
+      "biais_signe_median": -0.0322,
+      "biais_signe_moyen": 0.0316,
+      "couverture_90": 1.0,
+      "erreur_mediane": 0.062,
+      "erreur_moyenne": 0.1038,
+      "n": 4
+     }
+    },
+    "C_calibration_des_notes": {
+     "calibration_par_tranche_de_probabilite": {
+      "0.0-0.1": {
+       "n": 143,
+       "observee": 0.0,
+       "prevue": 0.028
+      },
+      "0.1-0.3": {
+       "n": 110,
+       "observee": 0.009,
+       "prevue": 0.187
+      },
+      "0.3-0.6": {
+       "n": 163,
+       "observee": 0.129,
+       "prevue": 0.458
+      },
+      "0.6-1.0": {
+       "n": 233,
+       "observee": 0.489,
+       "prevue": 0.838
+      }
+     },
+     "par_famille_et_type": {
+      "autre / charge": {
+       "ecart_absolu_moyen_notes_fermees": 2.143,
+       "ecart_moyen_note_moins_prevision": -0.517,
+       "ecart_moyen_notes_fermees": -0.402,
+       "n": 269,
+       "n_notes_fermees": 246,
+       "part_ouvertes_observee": 0.086,
+       "part_ouvertes_prevue": 0.344
+      },
+      "autre / reps": {
+       "ecart_absolu_moyen_notes_fermees": 6.395,
+       "ecart_moyen_note_moins_prevision": -7.807,
+       "ecart_moyen_notes_fermees": -6.137,
+       "n": 184,
+       "n_notes_fermees": 80,
+       "part_ouvertes_observee": 0.565,
+       "part_ouvertes_prevue": 0.792
+      },
+      "principal / charge": {
+       "ecart_absolu_moyen_notes_fermees": 1.01,
+       "ecart_moyen_note_moins_prevision": -0.74,
+       "ecart_moyen_notes_fermees": -0.739,
+       "n": 196,
+       "n_notes_fermees": 187,
+       "part_ouvertes_observee": 0.046,
+       "part_ouvertes_prevue": 0.285
+      }
+     },
+     "total": {
+      "ecart_absolu_moyen_notes_fermees": 2.393,
+      "ecart_moyen_note_moins_prevision": -2.651,
+      "ecart_moyen_notes_fermees": -1.419,
+      "n": 649,
+      "n_notes_fermees": 513,
+      "part_ouvertes_observee": 0.21,
+      "part_ouvertes_prevue": 0.454
+     }
+    },
+    "D_fiabilite_des_notes": {
+     "avant_periode_evaluee": {
+      "elargissement": 1.9689032776032065,
+      "ln_phi": -0.0002632279274345991,
+      "notes": 15,
+      "p_phi_sup_2": 0.1325744913677434,
+      "par_schema": {
+       "leger": {
+        "notes": 6,
+        "part_non_notee": 0.8234713903916033,
+        "phi": 1.119146176559933
+       },
+       "lourd": {
+        "notes": 9,
+        "part_non_notee": 0.7690868015660899,
+        "phi": 1.133296676330445
+       }
+      },
+      "part_non_notee": 0.6896069951635231,
+      "phi": 1.1204953690608657
+     },
+     "elargissement_kappa": 1.0,
+     "fin_de_journal": {
+      "elargissement": 1.0,
+      "ln_phi": -0.13794724090829832,
+      "notes": 664,
+      "p_phi_sup_2": 0.029016613177479125,
+      "par_schema": {
+       "leger": {
+        "notes": 414,
+        "part_non_notee": 0.04671055510029147,
+        "phi": 1.0098968768972514
+       },
+       "lourd": {
+        "notes": 250,
+        "part_non_notee": 0.23866234771318268,
+        "phi": 0.6938566128164972
+       }
+      },
+      "part_non_notee": 0.17821680688583272,
+      "phi": 0.9327692646536323
+     },
+     "methode": "Indicateur `Fiabilite` du moteur (contrat § 5.13) après rejeu de tout le journal, avec oubli (les notes récentes pèsent plus) ; « avant » = à l'entrée de la première séance évaluée. Effet sur les prescriptions : mouvements principaux chargés, état de fin de journal ; palier = plafond d'ouverture d'une tentative que les barres réussies des 42 derniers jours autorisent, avec et sans la réserve de fiabilité ; série lourde = écart relatif de charge dû à l'élargissement (prudence_charge·σ·(κ − 1)) et à la prudence de fiabilité. Cellules de moins de 3 exercices : effectif seul.",
+     "principaux_charges": {
+      "ecart_type_elargi_moyen": 0.0418,
+      "ecart_type_sans_kappa_moyen": 0.0418,
+      "n": 5,
+      "palier_ouverture_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 4
+      },
+      "serie_lourde_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 5
+      }
+     }
+    },
+    "conversion": {
+     "bilans_convertis": 5,
+     "charges_sur_exercice_non_charge": 14,
+     "charges_vides_exercice_charge": 21,
+     "declare_accessoire_non_charge": 46,
+     "declare_mesure_incompatible": 1,
+     "declares": 9,
+     "declares_accessoires": 20,
+     "notes_depuis_aucune": 821,
+     "notes_depuis_effort": 83,
+     "notes_depuis_flames": 591,
+     "seances_avec_pesee": 36,
+     "seances_converties": 59,
+     "seances_lues": 75,
+     "seances_non_terminees_ignorees": 7,
+     "seances_vides_ecartees": 9,
+     "series_converties": 1495,
+     "series_converties_type_autre": 17,
+     "series_converties_type_charge": 970,
+     "series_converties_type_mobilite": 9,
+     "series_converties_type_reps": 385,
+     "series_converties_type_tenue": 75,
+     "series_converties_type_wod": 39,
+     "series_faites_de_seances_non_terminees": 0,
+     "series_lues": 1538,
+     "series_non_faites": 22,
+     "series_sans_correspondance": 21
+    },
+    "description": "Rejeu walk-forward d'un journal réel par Koach 1.0 : agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance).",
+    "objectif_brique_8": {
+     "couverture_dans_88_92_pct": true,
+     "erreur_moyenne_sous_3_pct": false
+    },
+    "parametres": {
+     "depuis_semaine": 12,
+     "depuis_semaine_application": 12,
+     "n_min_par_cellule": 3,
+     "n_min_par_exercice": 5,
+     "niveau_intervalle": 0.9,
+     "seuil_flammes_A": 5,
+     "seuil_flammes_fiables": 8
+    },
+    "rejeu": {
+     "causes": {
+      "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 11
+     },
+     "exercices_suivis_par_le_moteur": 45,
+     "seances_avant_evaluation": 24,
+     "seances_evaluees": 35,
+     "seances_rejouees": 59
+    },
+    "schema": "kalis_adapt/rejeu_journal_agregats/1"
+   },
+   "b_nouveau_programme_depuis_S15": {
+    "A_series_fiables_1_5_en_reserve_ou_moins": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 6 exercices)": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.0421,
+       "couverture_90": 0.769,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0963,
+       "n": 13,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": -0.0186,
+       "biais_signe_moyen": -0.05,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0512,
+       "erreur_moyenne": 0.1,
+       "n": 12,
+       "sd_jour_median": 0.0896
+      },
+      "principal": {
+       "n": 1
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": -0.0186,
+       "biais_signe_moyen": -0.05,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0512,
+       "erreur_moyenne": 0.1,
+       "n": 12,
+       "sd_jour_median": 0.0896
+      },
+      "principal / premiere": {
+       "n": 1
+      }
+     },
+     "par_note": {
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.0421,
+       "couverture_90": 0.769,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0963,
+       "n": 13,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.0421,
+       "couverture_90": 0.769,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0963,
+       "n": 13,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "n": 1
+      },
+      "07-10": {
+       "biais_signe_median": 0.0232,
+       "biais_signe_moyen": 0.0266,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 15.5,
+       "erreur_mediane": 0.0512,
+       "erreur_moyenne": 0.0546,
+       "n": 4,
+       "sd_jour_median": 0.0864
+      },
+      "11+": {
+       "biais_signe_median": -0.0308,
+       "biais_signe_moyen": -0.0883,
+       "couverture_90": 0.625,
+       "demi_largeur_mediane_pct": 16.22,
+       "erreur_mediane": 0.0672,
+       "erreur_moyenne": 0.1227,
+       "n": 8,
+       "sd_jour_median": 0.0901
+      }
+     },
+     "par_role": {
+      "work": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.0421,
+       "couverture_90": 0.769,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0963,
+       "n": 13,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "par_valeur_declaree": {
+      "declare": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.0421,
+       "couverture_90": 0.769,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0963,
+       "n": 13,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "total": {
+      "biais_signe_median": -0.0122,
+      "biais_signe_moyen": -0.0421,
+      "couverture_90": 0.769,
+      "demi_largeur_mediane_pct": 16.2,
+      "erreur_mediane": 0.0523,
+      "erreur_moyenne": 0.0963,
+      "n": 13,
+      "sd_jour_median": 0.0893
+     }
+    },
+    "A_une_seance_d_avance": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 16 exercices)": {
+       "biais_signe_median": 0.0406,
+       "biais_signe_moyen": 0.0324,
+       "couverture_90": 0.825,
+       "demi_largeur_mediane_pct": 15.75,
+       "erreur_mediane": 0.053,
+       "erreur_moyenne": 0.0871,
+       "n": 40,
+       "sd_jour_median": 0.0876
+      },
+      "mu-face-pull-corde": {
+       "biais_signe_median": -0.0603,
+       "biais_signe_moyen": -0.0099,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 19.94,
+       "erreur_mediane": 0.0727,
+       "erreur_moyenne": 0.0811,
+       "n": 5,
+       "sd_jour_median": 0.1047
+      },
+      "sl-dips-leste": {
+       "biais_signe_median": -0.0026,
+       "biais_signe_moyen": 0.0229,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 11.52,
+       "erreur_mediane": 0.0642,
+       "erreur_moyenne": 0.0578,
+       "n": 5,
+       "sd_jour_median": 0.0595
+      },
+      "sl-squat-competition": {
+       "biais_signe_median": 0.0742,
+       "biais_signe_moyen": 0.0996,
+       "couverture_90": 0.6,
+       "demi_largeur_mediane_pct": 12.12,
+       "erreur_mediane": 0.0742,
+       "erreur_moyenne": 0.0996,
+       "n": 5,
+       "sd_jour_median": 0.0584
+      },
+      "sl-traction-lestee": {
+       "biais_signe_median": 0.0058,
+       "biais_signe_moyen": 0.0261,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.52,
+       "erreur_mediane": 0.0129,
+       "erreur_moyenne": 0.0345,
+       "n": 6,
+       "sd_jour_median": 0.0552
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0272,
+       "biais_signe_moyen": 0.0254,
+       "couverture_90": 0.829,
+       "demi_largeur_mediane_pct": 16.47,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.0898,
+       "n": 41,
+       "sd_jour_median": 0.0901
+      },
+      "principal": {
+       "biais_signe_median": 0.0389,
+       "biais_signe_moyen": 0.0487,
+       "couverture_90": 0.9,
+       "demi_largeur_mediane_pct": 11.23,
+       "erreur_mediane": 0.0492,
+       "erreur_moyenne": 0.06,
+       "n": 20,
+       "sd_jour_median": 0.0584
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0262,
+       "biais_signe_moyen": 0.0249,
+       "couverture_90": 0.825,
+       "demi_largeur_mediane_pct": 16.99,
+       "erreur_mediane": 0.0594,
+       "erreur_moyenne": 0.0909,
+       "n": 40,
+       "sd_jour_median": 0.0926
+      },
+      "autre / suivante": {
+       "n": 1
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.042,
+       "biais_signe_moyen": 0.0509,
+       "couverture_90": 0.889,
+       "demi_largeur_mediane_pct": 11.49,
+       "erreur_mediane": 0.0543,
+       "erreur_moyenne": 0.0634,
+       "n": 18,
+       "sd_jour_median": 0.0584
+      },
+      "principal / suivante": {
+       "n": 2
+      }
+     },
+     "par_note": {
+      "5-7 (2 à 3)": {
+       "biais_signe_median": 0.0406,
+       "biais_signe_moyen": 0.0534,
+       "couverture_90": 0.875,
+       "demi_largeur_mediane_pct": 14.17,
+       "erreur_mediane": 0.055,
+       "erreur_moyenne": 0.0756,
+       "n": 48,
+       "sd_jour_median": 0.0786
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": -0.0122,
+       "biais_signe_moyen": -0.0421,
+       "couverture_90": 0.769,
+       "demi_largeur_mediane_pct": 16.2,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0963,
+       "n": 13,
+       "sd_jour_median": 0.0893
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0286,
+       "biais_signe_moyen": 0.0329,
+       "couverture_90": 0.845,
+       "demi_largeur_mediane_pct": 15.3,
+       "erreur_mediane": 0.0574,
+       "erreur_moyenne": 0.0823,
+       "n": 58,
+       "sd_jour_median": 0.0841
+      },
+      "serie suivante": {
+       "biais_signe_median": 0.0461,
+       "biais_signe_moyen": 0.0354,
+       "couverture_90": 1.0,
+       "demi_largeur_mediane_pct": 10.99,
+       "erreur_mediane": 0.0461,
+       "erreur_moyenne": 0.0354,
+       "n": 3,
+       "sd_jour_median": 0.056
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0389,
+       "biais_signe_moyen": 0.0462,
+       "couverture_90": 0.95,
+       "demi_largeur_mediane_pct": 11.25,
+       "erreur_mediane": 0.0492,
+       "erreur_moyenne": 0.0574,
+       "n": 20,
+       "sd_jour_median": 0.0584
+      },
+      "07-10": {
+       "biais_signe_median": 0.0414,
+       "biais_signe_moyen": 0.0485,
+       "couverture_90": 0.846,
+       "demi_largeur_mediane_pct": 14.7,
+       "erreur_mediane": 0.044,
+       "erreur_moyenne": 0.0625,
+       "n": 13,
+       "sd_jour_median": 0.0809
+      },
+      "11+": {
+       "biais_signe_median": 0.0227,
+       "biais_signe_moyen": 0.0165,
+       "couverture_90": 0.786,
+       "demi_largeur_mediane_pct": 17.94,
+       "erreur_mediane": 0.0733,
+       "erreur_moyenne": 0.1043,
+       "n": 28,
+       "sd_jour_median": 0.0985
+      }
+     },
+     "par_role": {
+      "work": {
+       "biais_signe_median": 0.0294,
+       "biais_signe_moyen": 0.0331,
+       "couverture_90": 0.852,
+       "demi_largeur_mediane_pct": 15.02,
+       "erreur_mediane": 0.0537,
+       "erreur_moyenne": 0.08,
+       "n": 61,
+       "sd_jour_median": 0.0826
+      }
+     },
+     "par_valeur_declaree": {
+      "a priori de population": {
+       "n": 2
+      },
+      "declare": {
+       "biais_signe_median": 0.0277,
+       "biais_signe_moyen": 0.0303,
+       "couverture_90": 0.847,
+       "demi_largeur_mediane_pct": 15.02,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0789,
+       "n": 59,
+       "sd_jour_median": 0.0826
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0294,
+      "biais_signe_moyen": 0.0331,
+      "couverture_90": 0.852,
+      "demi_largeur_mediane_pct": 15.02,
+      "erreur_mediane": 0.0537,
+      "erreur_moyenne": 0.08,
+      "n": 61,
+      "sd_jour_median": 0.0826
+     }
+    },
+    "B_tests_reels": {
+     "enduranceTest": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "test1rm": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "total": {
+      "n": 0
+     }
+    },
+    "C_calibration_des_notes": {
+     "calibration_par_tranche_de_probabilite": {
+      "0.0-0.1": {
+       "n": 68,
+       "observee": 0.0,
+       "prevue": 0.031
+      },
+      "0.1-0.3": {
+       "n": 67,
+       "observee": 0.0,
+       "prevue": 0.188
+      },
+      "0.3-0.6": {
+       "n": 102,
+       "observee": 0.137,
+       "prevue": 0.469
+      },
+      "0.6-1.0": {
+       "n": 152,
+       "observee": 0.493,
+       "prevue": 0.839
+      }
+     },
+     "par_famille_et_type": {
+      "autre / charge": {
+       "ecart_absolu_moyen_notes_fermees": 2.551,
+       "ecart_moyen_note_moins_prevision": -0.326,
+       "ecart_moyen_notes_fermees": -0.303,
+       "n": 120,
+       "n_notes_fermees": 115,
+       "part_ouvertes_observee": 0.042,
+       "part_ouvertes_prevue": 0.346
+      },
+      "autre / reps": {
+       "ecart_absolu_moyen_notes_fermees": 6.255,
+       "ecart_moyen_note_moins_prevision": -7.424,
+       "ecart_moyen_notes_fermees": -6.139,
+       "n": 144,
+       "n_notes_fermees": 60,
+       "part_ouvertes_observee": 0.583,
+       "part_ouvertes_prevue": 0.776
+      },
+      "principal / charge": {
+       "ecart_absolu_moyen_notes_fermees": 1.043,
+       "ecart_moyen_note_moins_prevision": -0.738,
+       "ecart_moyen_notes_fermees": -0.738,
+       "n": 125,
+       "n_notes_fermees": 125,
+       "part_ouvertes_observee": 0.0,
+       "part_ouvertes_prevue": 0.294
+      }
+     },
+     "total": {
+      "ecart_absolu_moyen_notes_fermees": 2.664,
+      "ecart_moyen_note_moins_prevision": -3.086,
+      "ecart_moyen_notes_fermees": -1.652,
+      "n": 389,
+      "n_notes_fermees": 300,
+      "part_ouvertes_observee": 0.229,
+      "part_ouvertes_prevue": 0.488
+     }
+    },
+    "D_fiabilite_des_notes": {
+     "avant_periode_evaluee": {
+      "elargissement": 1.0260433869705625,
+      "ln_phi": -0.40308771643261493,
+      "notes": 275,
+      "p_phi_sup_2": 0.006994633993902731,
+      "par_schema": {
+       "leger": {
+        "notes": 175,
+        "part_non_notee": 0.10507372869337232,
+        "phi": 0.8171272644819684
+       },
+       "lourd": {
+        "notes": 100,
+        "part_non_notee": 0.4275045660654804,
+        "phi": 0.6560027504529646
+       }
+      },
+      "part_non_notee": 0.2663105270338122,
+      "phi": 0.7223692278544178
+     },
+     "elargissement_kappa": 1.0,
+     "fin_de_journal": {
+      "elargissement": 1.0,
+      "ln_phi": -0.13794724090829832,
+      "notes": 664,
+      "p_phi_sup_2": 0.029016613177479125,
+      "par_schema": {
+       "leger": {
+        "notes": 414,
+        "part_non_notee": 0.04671055510029147,
+        "phi": 1.0098968768972514
+       },
+       "lourd": {
+        "notes": 250,
+        "part_non_notee": 0.23866234771318268,
+        "phi": 0.6938566128164972
+       }
+      },
+      "part_non_notee": 0.17821680688583272,
+      "phi": 0.9327692646536323
+     },
+     "methode": "Indicateur `Fiabilite` du moteur (contrat § 5.13) après rejeu de tout le journal, avec oubli (les notes récentes pèsent plus) ; « avant » = à l'entrée de la première séance évaluée. Effet sur les prescriptions : mouvements principaux chargés, état de fin de journal ; palier = plafond d'ouverture d'une tentative que les barres réussies des 42 derniers jours autorisent, avec et sans la réserve de fiabilité ; série lourde = écart relatif de charge dû à l'élargissement (prudence_charge·σ·(κ − 1)) et à la prudence de fiabilité. Cellules de moins de 3 exercices : effectif seul.",
+     "principaux_charges": {
+      "ecart_type_elargi_moyen": 0.0418,
+      "ecart_type_sans_kappa_moyen": 0.0418,
+      "n": 5,
+      "palier_ouverture_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 4
+      },
+      "serie_lourde_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 5
+      }
+     }
+    },
+    "conversion": {
+     "bilans_convertis": 5,
+     "charges_sur_exercice_non_charge": 14,
+     "charges_vides_exercice_charge": 21,
+     "declare_accessoire_non_charge": 46,
+     "declare_mesure_incompatible": 1,
+     "declares": 9,
+     "declares_accessoires": 20,
+     "notes_depuis_aucune": 821,
+     "notes_depuis_effort": 83,
+     "notes_depuis_flames": 591,
+     "seances_avec_pesee": 36,
+     "seances_converties": 59,
+     "seances_lues": 75,
+     "seances_non_terminees_ignorees": 7,
+     "seances_vides_ecartees": 9,
+     "series_converties": 1495,
+     "series_converties_type_autre": 17,
+     "series_converties_type_charge": 970,
+     "series_converties_type_mobilite": 9,
+     "series_converties_type_reps": 385,
+     "series_converties_type_tenue": 75,
+     "series_converties_type_wod": 39,
+     "series_faites_de_seances_non_terminees": 0,
+     "series_lues": 1538,
+     "series_non_faites": 22,
+     "series_sans_correspondance": 21
+    },
+    "description": "Rejeu walk-forward d'un journal réel par Koach 1.0 : agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance).",
+    "objectif_brique_8": {
+     "couverture_dans_88_92_pct": false,
+     "erreur_moyenne_sous_3_pct": false
+    },
+    "parametres": {
+     "depuis_semaine": 15,
+     "depuis_semaine_application": 15,
+     "n_min_par_cellule": 3,
+     "n_min_par_exercice": 5,
+     "niveau_intervalle": 0.9,
+     "seuil_flammes_A": 5,
+     "seuil_flammes_fiables": 8
+    },
+    "rejeu": {
+     "causes": {
+      "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 3
+     },
+     "exercices_suivis_par_le_moteur": 45,
+     "seances_avant_evaluation": 42,
+     "seances_evaluees": 17,
+     "seances_rejouees": 59
+    },
+    "schema": "kalis_adapt/rejeu_journal_agregats/1"
+   },
+   "c_reprise_depuis_S17": {
+    "A_series_fiables_1_5_en_reserve_ou_moins": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 4 exercices)": {
+       "biais_signe_median": 0.0387,
+       "biais_signe_moyen": -0.0332,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.61,
+       "erreur_mediane": 0.0554,
+       "erreur_moyenne": 0.1012,
+       "n": 4,
+       "sd_jour_median": 0.0868
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0251,
+       "biais_signe_moyen": -0.0617,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 16.21,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.1175,
+       "n": 3,
+       "sd_jour_median": 0.09
+      },
+      "principal": {
+       "n": 1
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0251,
+       "biais_signe_moyen": -0.0617,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 16.21,
+       "erreur_mediane": 0.0585,
+       "erreur_moyenne": 0.1175,
+       "n": 3,
+       "sd_jour_median": 0.09
+      },
+      "principal / premiere": {
+       "n": 1
+      }
+     },
+     "par_note": {
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": 0.0387,
+       "biais_signe_moyen": -0.0332,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.61,
+       "erreur_mediane": 0.0554,
+       "erreur_moyenne": 0.1012,
+       "n": 4,
+       "sd_jour_median": 0.0868
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.0387,
+       "biais_signe_moyen": -0.0332,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.61,
+       "erreur_mediane": 0.0554,
+       "erreur_moyenne": 0.1012,
+       "n": 4,
+       "sd_jour_median": 0.0868
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "n": 1
+      },
+      "07-10": {
+       "n": 1
+      },
+      "11+": {
+       "n": 2
+      }
+     },
+     "par_role": {
+      "work": {
+       "biais_signe_median": 0.0387,
+       "biais_signe_moyen": -0.0332,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.61,
+       "erreur_mediane": 0.0554,
+       "erreur_moyenne": 0.1012,
+       "n": 4,
+       "sd_jour_median": 0.0868
+      }
+     },
+     "par_valeur_declaree": {
+      "declare": {
+       "biais_signe_median": 0.0387,
+       "biais_signe_moyen": -0.0332,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.61,
+       "erreur_mediane": 0.0554,
+       "erreur_moyenne": 0.1012,
+       "n": 4,
+       "sd_jour_median": 0.0868
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.0387,
+      "biais_signe_moyen": -0.0332,
+      "couverture_90": 0.75,
+      "demi_largeur_mediane_pct": 15.61,
+      "erreur_mediane": 0.0554,
+      "erreur_moyenne": 0.1012,
+      "n": 4,
+      "sd_jour_median": 0.0868
+     }
+    },
+    "A_une_seance_d_avance": {
+     "par_exercice": {
+      "autres (moins de 5 chacun, 12 exercices)": {
+       "biais_signe_median": 0.04,
+       "biais_signe_moyen": 0.0483,
+       "couverture_90": 0.688,
+       "demi_largeur_mediane_pct": 14.5,
+       "erreur_mediane": 0.0793,
+       "erreur_moyenne": 0.1031,
+       "n": 16,
+       "sd_jour_median": 0.0781
+      }
+     },
+     "par_famille": {
+      "autre": {
+       "biais_signe_median": 0.0585,
+       "biais_signe_moyen": 0.055,
+       "couverture_90": 0.556,
+       "demi_largeur_mediane_pct": 18.14,
+       "erreur_mediane": 0.1525,
+       "erreur_moyenne": 0.1357,
+       "n": 9,
+       "sd_jour_median": 0.0987
+      },
+      "principal": {
+       "biais_signe_median": 0.0277,
+       "biais_signe_moyen": 0.0397,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 11.58,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0612,
+       "n": 7,
+       "sd_jour_median": 0.0595
+      }
+     },
+     "par_famille_et_rang": {
+      "autre / premiere": {
+       "biais_signe_median": 0.0585,
+       "biais_signe_moyen": 0.055,
+       "couverture_90": 0.556,
+       "demi_largeur_mediane_pct": 18.14,
+       "erreur_mediane": 0.1525,
+       "erreur_moyenne": 0.1357,
+       "n": 9,
+       "sd_jour_median": 0.0987
+      },
+      "principal / premiere": {
+       "biais_signe_median": 0.0277,
+       "biais_signe_moyen": 0.0397,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 11.58,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0612,
+       "n": 7,
+       "sd_jour_median": 0.0595
+      }
+     },
+     "par_note": {
+      "5-7 (2 à 3)": {
+       "biais_signe_median": 0.0698,
+       "biais_signe_moyen": 0.0755,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 13.61,
+       "erreur_mediane": 0.1031,
+       "erreur_moyenne": 0.1037,
+       "n": 12,
+       "sd_jour_median": 0.0716
+      },
+      "8-9 (0,5 à 1,5)": {
+       "biais_signe_median": 0.0387,
+       "biais_signe_moyen": -0.0332,
+       "couverture_90": 0.75,
+       "demi_largeur_mediane_pct": 15.61,
+       "erreur_mediane": 0.0554,
+       "erreur_moyenne": 0.1012,
+       "n": 4,
+       "sd_jour_median": 0.0868
+      }
+     },
+     "par_rang_dans_l_exercice": {
+      "premiere serie": {
+       "biais_signe_median": 0.04,
+       "biais_signe_moyen": 0.0483,
+       "couverture_90": 0.688,
+       "demi_largeur_mediane_pct": 14.5,
+       "erreur_mediane": 0.0793,
+       "erreur_moyenne": 0.1031,
+       "n": 16,
+       "sd_jour_median": 0.0781
+      }
+     },
+     "par_repetitions": {
+      "01-03": {
+       "biais_signe_median": 0.0277,
+       "biais_signe_moyen": 0.0397,
+       "couverture_90": 0.857,
+       "demi_largeur_mediane_pct": 11.58,
+       "erreur_mediane": 0.0523,
+       "erreur_moyenne": 0.0612,
+       "n": 7,
+       "sd_jour_median": 0.0595
+      },
+      "07-10": {
+       "biais_signe_median": 0.1525,
+       "biais_signe_moyen": 0.1386,
+       "couverture_90": 0.333,
+       "demi_largeur_mediane_pct": 15.02,
+       "erreur_mediane": 0.1525,
+       "erreur_moyenne": 0.1386,
+       "n": 3,
+       "sd_jour_median": 0.0809
+      },
+      "11+": {
+       "biais_signe_median": 0.0227,
+       "biais_signe_moyen": 0.0132,
+       "couverture_90": 0.667,
+       "demi_largeur_mediane_pct": 19.12,
+       "erreur_mediane": 0.1295,
+       "erreur_moyenne": 0.1343,
+       "n": 6,
+       "sd_jour_median": 0.102
+      }
+     },
+     "par_role": {
+      "work": {
+       "biais_signe_median": 0.04,
+       "biais_signe_moyen": 0.0483,
+       "couverture_90": 0.688,
+       "demi_largeur_mediane_pct": 14.5,
+       "erreur_mediane": 0.0793,
+       "erreur_moyenne": 0.1031,
+       "n": 16,
+       "sd_jour_median": 0.0781
+      }
+     },
+     "par_valeur_declaree": {
+      "declare": {
+       "biais_signe_median": 0.04,
+       "biais_signe_moyen": 0.0483,
+       "couverture_90": 0.688,
+       "demi_largeur_mediane_pct": 14.5,
+       "erreur_mediane": 0.0793,
+       "erreur_moyenne": 0.1031,
+       "n": 16,
+       "sd_jour_median": 0.0781
+      }
+     },
+     "total": {
+      "biais_signe_median": 0.04,
+      "biais_signe_moyen": 0.0483,
+      "couverture_90": 0.688,
+      "demi_largeur_mediane_pct": 14.5,
+      "erreur_mediane": 0.0793,
+      "erreur_moyenne": 0.1031,
+      "n": 16,
+      "sd_jour_median": 0.0781
+     }
+    },
+    "B_tests_reels": {
+     "enduranceTest": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "test1rm": {
+      "meilleure_serie_sous_10_flammes": 0,
+      "n": 0,
+      "par_famille": {}
+     },
+     "total": {
+      "n": 0
+     }
+    },
+    "C_calibration_des_notes": {
+     "calibration_par_tranche_de_probabilite": {
+      "0.0-0.1": {
+       "n": 22,
+       "observee": 0.0,
+       "prevue": 0.018
+      },
+      "0.1-0.3": {
+       "n": 9,
+       "observee": 0.0,
+       "prevue": 0.18
+      },
+      "0.3-0.6": {
+       "n": 21,
+       "observee": 0.0,
+       "prevue": 0.432
+      },
+      "0.6-1.0": {
+       "n": 26,
+       "observee": 0.462,
+       "prevue": 0.795
+      }
+     },
+     "par_famille_et_type": {
+      "autre / charge": {
+       "ecart_absolu_moyen_notes_fermees": 2.814,
+       "ecart_moyen_note_moins_prevision": -1.188,
+       "ecart_moyen_notes_fermees": -1.188,
+       "n": 22,
+       "n_notes_fermees": 22,
+       "part_ouvertes_observee": 0.0,
+       "part_ouvertes_prevue": 0.428
+      },
+      "autre / reps": {
+       "ecart_absolu_moyen_notes_fermees": null,
+       "ecart_moyen_note_moins_prevision": -10.211,
+       "ecart_moyen_notes_fermees": null,
+       "n": 12,
+       "n_notes_fermees": 0,
+       "part_ouvertes_observee": 1.0,
+       "part_ouvertes_prevue": 0.87
+      },
+      "principal / charge": {
+       "ecart_absolu_moyen_notes_fermees": 0.885,
+       "ecart_moyen_note_moins_prevision": -0.203,
+       "ecart_moyen_notes_fermees": -0.203,
+       "n": 44,
+       "n_notes_fermees": 44,
+       "part_ouvertes_observee": 0.0,
+       "part_ouvertes_prevue": 0.27
+      }
+     },
+     "total": {
+      "ecart_absolu_moyen_notes_fermees": 1.528,
+      "ecart_moyen_note_moins_prevision": -2.02,
+      "ecart_moyen_notes_fermees": -0.531,
+      "n": 78,
+      "n_notes_fermees": 66,
+      "part_ouvertes_observee": 0.154,
+      "part_ouvertes_prevue": 0.407
+     }
+    },
+    "D_fiabilite_des_notes": {
+     "avant_periode_evaluee": {
+      "elargissement": 1.0,
+      "ln_phi": -0.152981602530045,
+      "notes": 586,
+      "p_phi_sup_2": 0.02715656043045913,
+      "par_schema": {
+       "leger": {
+        "notes": 375,
+        "part_non_notee": 0.08091041940264876,
+        "phi": 1.3404496126598413
+       },
+       "lourd": {
+        "notes": 211,
+        "part_non_notee": 0.15849637713642778,
+        "phi": 0.5361854725131949
+       }
+      },
+      "part_non_notee": 0.11439858708308158,
+      "phi": 0.9178722870528847
+     },
+     "elargissement_kappa": 1.0,
+     "fin_de_journal": {
+      "elargissement": 1.0,
+      "ln_phi": -0.13794724090829832,
+      "notes": 664,
+      "p_phi_sup_2": 0.029016613177479125,
+      "par_schema": {
+       "leger": {
+        "notes": 414,
+        "part_non_notee": 0.04671055510029147,
+        "phi": 1.0098968768972514
+       },
+       "lourd": {
+        "notes": 250,
+        "part_non_notee": 0.23866234771318268,
+        "phi": 0.6938566128164972
+       }
+      },
+      "part_non_notee": 0.17821680688583272,
+      "phi": 0.9327692646536323
+     },
+     "methode": "Indicateur `Fiabilite` du moteur (contrat § 5.13) après rejeu de tout le journal, avec oubli (les notes récentes pèsent plus) ; « avant » = à l'entrée de la première séance évaluée. Effet sur les prescriptions : mouvements principaux chargés, état de fin de journal ; palier = plafond d'ouverture d'une tentative que les barres réussies des 42 derniers jours autorisent, avec et sans la réserve de fiabilité ; série lourde = écart relatif de charge dû à l'élargissement (prudence_charge·σ·(κ − 1)) et à la prudence de fiabilité. Cellules de moins de 3 exercices : effectif seul.",
+     "principaux_charges": {
+      "ecart_type_elargi_moyen": 0.0418,
+      "ecart_type_sans_kappa_moyen": 0.0418,
+      "n": 5,
+      "palier_ouverture_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 4
+      },
+      "serie_lourde_ecart_relatif": {
+       "max": 0.0,
+       "min": 0.0,
+       "moyenne": 0.0,
+       "n": 5
+      }
+     }
+    },
+    "conversion": {
+     "bilans_convertis": 5,
+     "charges_sur_exercice_non_charge": 14,
+     "charges_vides_exercice_charge": 21,
+     "declare_accessoire_non_charge": 46,
+     "declare_mesure_incompatible": 1,
+     "declares": 9,
+     "declares_accessoires": 20,
+     "notes_depuis_aucune": 821,
+     "notes_depuis_effort": 83,
+     "notes_depuis_flames": 591,
+     "seances_avec_pesee": 36,
+     "seances_converties": 59,
+     "seances_lues": 75,
+     "seances_non_terminees_ignorees": 7,
+     "seances_vides_ecartees": 9,
+     "series_converties": 1495,
+     "series_converties_type_autre": 17,
+     "series_converties_type_charge": 970,
+     "series_converties_type_mobilite": 9,
+     "series_converties_type_reps": 385,
+     "series_converties_type_tenue": 75,
+     "series_converties_type_wod": 39,
+     "series_faites_de_seances_non_terminees": 0,
+     "series_lues": 1538,
+     "series_non_faites": 22,
+     "series_sans_correspondance": 21
+    },
+    "description": "Rejeu walk-forward d'un journal réel par Koach 1.0 : agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance).",
+    "objectif_brique_8": {
+     "couverture_dans_88_92_pct": false,
+     "erreur_moyenne_sous_3_pct": false
+    },
+    "parametres": {
+     "depuis_semaine": 17,
+     "depuis_semaine_application": 17,
+     "n_min_par_cellule": 3,
+     "n_min_par_exercice": 5,
+     "niveau_intervalle": 0.9,
+     "seuil_flammes_A": 5,
+     "seuil_flammes_fiables": 8
+    },
+    "rejeu": {
+     "causes": {
+      "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 1
+     },
+     "exercices_suivis_par_le_moteur": 45,
+     "seances_avant_evaluation": 54,
+     "seances_evaluees": 5,
+     "seances_rejouees": 59
+    },
+    "schema": "kalis_adapt/rejeu_journal_agregats/1"
+   }
+  }
+ },
+ "audit_journal": {
+  "constat_1_seances_versees": {
+   "avec_series": 17,
+   "avec_series_versees": 17,
+   "sans_serie": 3,
+   "sans_serie_avant_la_coupure": 1,
+   "sans_serie_semaine_de_reprise": 2,
+   "sans_serie_versees": 0,
+   "seances_terminees": 20
+  },
+  "constat_2_coupure_versee_en_seances_manquees": {
+   "dernier_semaine_fin_jour_interne": 140,
+   "jours_internes_min_max": [
+    112,
+    138
+   ],
+   "manquees_marquees_reprise_ensuite_par_ou_j_en_suis": 1,
+   "manquees_portees_par_un_debut_de_seance_de_reprise": 24,
+   "par_semaine_interne": {
+    "16": 6,
+    "17": 6,
+    "18": 6,
+    "19": 6
+   },
+   "seance_manquee": 24,
+   "semaine_fin_apres_la_derniere_seance_avant_la_coupure": 5,
+   "semaines_fermees_closed": 20,
+   "semaines_internes_fermees_pendant_la_coupure": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  "constat_3_reprise_versee_dans_le_passe": {
+   "decalage_avant_la_coupure": {
+    "0": 12
+   },
+   "decalage_jour_civil_moins_jour_du_journal": {
+    "28": 4,
+    "29": 1
+   },
+   "ecart_civil_jours": 30,
+   "ecart_vu_par_koach_jours": 2,
+   "jours_internes_min_max": [
+    113,
+    119
+   ],
+   "recul_du_temps_jours": 27,
+   "seances_de_reprise_versees": 5,
+   "semaines_application_sans_semaine_fin_deduites_du_rattrapage": [
+    18,
+    19,
+    20
+   ],
+   "semaines_internes": [
+    16,
+    17
+   ],
+   "seuil_de_coupure_jours": 14
+  },
+  "journal": {
+   "bilans_non_appliques": 7,
+   "debuts_sans_serie_ni_fin": 30,
+   "evenements": 1553,
+   "evenements_decision": 6,
+   "evenements_plan": 268,
+   "evenements_reference": 14,
+   "evenements_seance_debut": 82,
+   "evenements_seance_fin": 51,
+   "evenements_seance_manquee": 24,
+   "evenements_semaine_fin": 20,
+   "evenements_serie": 1088,
+   "seances_fermees": 51,
+   "seances_versees_retrouvees": 51,
+   "segments_series_sans_fin": 1,
+   "series_hors_seance_fermee": 4
+  },
+  "semaine_regeneree_de_la_reprise": {
+   "lignes_semaine_regeneree": 33,
+   "lignes_semaine_regeneree_sans_categorie": 33,
+   "lignes_semaine_regeneree_sans_reserve_cible": 33
+  },
+  "series_depuis_la_prise_de_main": {
+   "exercices_faits_hors_des_items_servis": 4,
+   "seances_avec_exercices_faits_hors_des_items_servis": 1,
+   "series_faites_hors_des_items_servis": 13,
+   "series_regroupees_par_la_conversion_de_l_application": 50,
+   "series_sur_lignes_sans_exercice_de_la_base": 21,
+   "series_validees": 496,
+   "series_versees_au_journal": 412
+  }
+ },
+ "calibration_des_notes_par_type_fenetre_a": {
+  "J1": {
+   "charge": {
+    "ecart_moyen_notes_fermees": -0.605,
+    "n": 432,
+    "n_notes_fermees": 400,
+    "part_ouvertes_observee": 0.074,
+    "part_ouvertes_prevue": 0.281
+   },
+   "reps": {
+    "ecart_moyen_notes_fermees": -6.241,
+    "n": 158,
+    "n_notes_fermees": 54,
+    "part_ouvertes_observee": 0.658,
+    "part_ouvertes_prevue": 0.872
+   }
+  },
+  "J2": {
+   "charge": {
+    "ecart_moyen_notes_fermees": -0.547,
+    "n": 465,
+    "n_notes_fermees": 433,
+    "part_ouvertes_observee": 0.069,
+    "part_ouvertes_prevue": 0.32
+   },
+   "reps": {
+    "ecart_moyen_notes_fermees": -6.137,
+    "n": 184,
+    "n_notes_fermees": 80,
+    "part_ouvertes_observee": 0.565,
+    "part_ouvertes_prevue": 0.792
+   }
+  }
+ },
+ "comparaison_kb2": {
+  "kb2": {
+   "A": {
+    "biais_signe_moyen": 0.0083,
+    "couverture_90": 0.869,
+    "erreur_mediane": 0.029,
+    "erreur_moyenne": 0.059,
+    "n": 61
+   },
+   "A_fiables": {
+    "couverture_90": 0.778,
+    "erreur_moyenne": 0.0742,
+    "n": 18
+   },
+   "B": {
+    "biais_signe_moyen": 0.1695,
+    "couverture_90": 0.6,
+    "erreur_moyenne": 0.2228,
+    "n": 5
+   },
+   "C": {
+    "ecart_moyen_note_moins_prevision": -2.56,
+    "n": 240,
+    "part_ouvertes_observee": 0.196,
+    "part_ouvertes_prevue": 0.411
+   },
+   "fenetre": "S12 à S14",
+   "moteur": "Koach 1.0.5",
+   "parametres_sha256": "d8a492b7…f26d"
+  },
+  "kj1_J1_meme_periode": {
+   "A": {
+    "biais_signe_median": -0.0027,
+    "biais_signe_moyen": 0.0081,
+    "couverture_90": 0.869,
+    "demi_largeur_mediane_pct": 16.64,
+    "erreur_mediane": 0.0286,
+    "erreur_moyenne": 0.059,
+    "n": 61,
+    "sd_jour_median": 0.092
+   },
+   "A_fiables": {
+    "biais_signe_median": -0.0246,
+    "biais_signe_moyen": -0.022,
+    "couverture_90": 0.778,
+    "demi_largeur_mediane_pct": 16.08,
+    "erreur_mediane": 0.0638,
+    "erreur_moyenne": 0.0743,
+    "n": 18,
+    "sd_jour_median": 0.0893
+   },
+   "A_par_famille": {
+    "autre": {
+     "biais_signe_median": -0.0129,
+     "biais_signe_moyen": -0.0009,
+     "couverture_90": 0.87,
+     "demi_largeur_mediane_pct": 17.23,
+     "erreur_mediane": 0.0406,
+     "erreur_moyenne": 0.0643,
+     "n": 46,
+     "sd_jour_median": 0.0946
+    },
+    "principal": {
+     "biais_signe_median": 0.0114,
+     "biais_signe_moyen": 0.0355,
+     "couverture_90": 0.867,
+     "demi_largeur_mediane_pct": 10.5,
+     "erreur_mediane": 0.0229,
+     "erreur_moyenne": 0.0425,
+     "n": 15,
+     "sd_jour_median": 0.0563
+    }
+   },
+   "A_par_repetitions": {
+    "01-03": {
+     "biais_signe_median": 0.0274,
+     "biais_signe_moyen": 0.0228,
+     "couverture_90": 1.0,
+     "demi_largeur_mediane_pct": 10.65,
+     "erreur_mediane": 0.0274,
+     "erreur_moyenne": 0.0248,
+     "n": 7,
+     "sd_jour_median": 0.0563
+    },
+    "04-06": {
+     "biais_signe_median": -0.0008,
+     "biais_signe_moyen": 0.0276,
+     "couverture_90": 0.857,
+     "demi_largeur_mediane_pct": 15.98,
+     "erreur_mediane": 0.0178,
+     "erreur_moyenne": 0.0639,
+     "n": 7,
+     "sd_jour_median": 0.0891
+    },
+    "07-10": {
+     "biais_signe_median": -0.0174,
+     "biais_signe_moyen": -0.0018,
+     "couverture_90": 1.0,
+     "demi_largeur_mediane_pct": 14.09,
+     "erreur_mediane": 0.0271,
+     "erreur_moyenne": 0.0382,
+     "n": 14,
+     "sd_jour_median": 0.0789
+    },
+    "11+": {
+     "biais_signe_median": -0.0081,
+     "biais_signe_moyen": 0.005,
+     "couverture_90": 0.788,
+     "demi_largeur_mediane_pct": 17.21,
+     "erreur_mediane": 0.0497,
+     "erreur_moyenne": 0.074,
+     "n": 33,
+     "sd_jour_median": 0.0944
+    }
+   },
+   "C": {
+    "ecart_absolu_moyen_notes_fermees": 2.44,
+    "ecart_moyen_note_moins_prevision": -2.566,
+    "ecart_moyen_notes_fermees": -1.329,
+    "n": 240,
+    "n_notes_fermees": 193,
+    "part_ouvertes_observee": 0.196,
+    "part_ouvertes_prevue": 0.411
+   }
+  }
+ },
+ "critere_10": {
+  "J1": {
+   "biais_signe_moyen": 0.0144,
+   "conditions": {
+    "au_moins_100_series_notees": true,
+    "biais_moyen_sous_2_pct": true,
+    "couverture_88_92_pct": true,
+    "erreur_sous_3_pct": false
+   },
+   "couverture_90": 0.881,
+   "erreur_mediane": 0.0344,
+   "erreur_moyenne": 0.0604,
+   "n_A": 118,
+   "series_notees_depuis_S12": 600,
+   "tenu": false
+  },
+  "J2": {
+   "biais_signe_moyen": 0.0058,
+   "conditions": {
+    "au_moins_100_series_notees": true,
+    "biais_moyen_sous_2_pct": true,
+    "couverture_88_92_pct": true,
+    "erreur_sous_3_pct": false
+   },
+   "couverture_90": 0.893,
+   "erreur_mediane": 0.0406,
+   "erreur_moyenne": 0.0675,
+   "n_A": 122,
+   "series_notees_depuis_S12": 659,
+   "tenu": false
+  },
+  "seuils": {
+   "biais_moyen": "< 2 % en valeur absolue",
+   "couverture_90": "88 à 92 %",
+   "erreur_moyenne": "< 3 %",
+   "series_notees_depuis_S12": ">= 100"
+  }
+ },
+ "decomposition_fenetre_a": {
+  "J1": {
+   "autres_11_repetitions_et_plus": {
+    "biais_signe_median": -0.006,
+    "biais_signe_moyen": 0.0121,
+    "couverture_90": 0.815,
+    "demi_largeur_mediane_pct": 17.26,
+    "erreur_mediane": 0.0456,
+    "erreur_moyenne": 0.0804,
+    "n": 54,
+    "sd_jour_median": 0.0947
+   },
+   "autres_1_a_10_repetitions": {
+    "biais_signe_median": 0.0032,
+    "biais_signe_moyen": 0.0127,
+    "couverture_90": 0.966,
+    "demi_largeur_mediane_pct": 14.07,
+    "erreur_mediane": 0.0401,
+    "erreur_moyenne": 0.0467,
+    "n": 29,
+    "sd_jour_median": 0.0785
+   },
+   "autres_series_dures_8_9_flammes": {
+    "biais_signe_median": -0.0171,
+    "biais_signe_moyen": 0.0031,
+    "couverture_90": 0.773,
+    "demi_largeur_mediane_pct": 16.66,
+    "erreur_mediane": 0.0635,
+    "erreur_moyenne": 0.0889,
+    "n": 22,
+    "sd_jour_median": 0.0929
+   },
+   "part_de_l_erreur_absolue": {
+    "autres_11_repetitions_et_plus": 0.609,
+    "autres_1_a_10_repetitions": 0.19,
+    "principaux": 0.201
+   },
+   "principaux_et_autres_1_a_10_hors_squat": {
+    "biais_signe_median": 0.0014,
+    "biais_signe_moyen": 0.0082,
+    "couverture_90": 0.981,
+    "demi_largeur_mediane_pct": 12.74,
+    "erreur_mediane": 0.0286,
+    "erreur_moyenne": 0.0387,
+    "n": 53,
+    "sd_jour_median": 0.0709
+   },
+   "principaux_hors_squat": {
+    "biais_signe_median": 0.0014,
+    "biais_signe_moyen": 0.0027,
+    "couverture_90": 1.0,
+    "demi_largeur_mediane_pct": 10.16,
+    "erreur_mediane": 0.0248,
+    "erreur_moyenne": 0.0291,
+    "n": 24,
+    "sd_jour_median": 0.0563
+   },
+   "squat_competition_1_a_6_repetitions": {
+    "biais_signe_median": 0.0382,
+    "biais_signe_moyen": 0.0758,
+    "couverture_90": 0.667,
+    "demi_largeur_mediane_pct": 10.65,
+    "erreur_mediane": 0.0428,
+    "erreur_moyenne": 0.0884,
+    "n": 6,
+    "sd_jour_median": 0.0563
+   },
+   "squat_competition_7_repetitions_et_plus": {
+    "biais_signe_median": 0.0181,
+    "biais_signe_moyen": 0.0319,
+    "couverture_90": 0.8,
+    "demi_largeur_mediane_pct": 10.13,
+    "erreur_mediane": 0.0229,
+    "erreur_moyenne": 0.0411,
+    "n": 5,
+    "sd_jour_median": 0.0541
+   },
+   "tout_sauf_autres_11_repetitions_et_plus": {
+    "biais_signe_median": 0.0069,
+    "biais_signe_moyen": 0.0164,
+    "couverture_90": 0.938,
+    "demi_largeur_mediane_pct": 11.92,
+    "erreur_mediane": 0.0304,
+    "erreur_moyenne": 0.0436,
+    "n": 64,
+    "sd_jour_median": 0.0658
+   },
+   "tout_sauf_squat": {
+    "biais_signe_median": -0.0003,
+    "biais_signe_moyen": 0.0101,
+    "couverture_90": 0.897,
+    "demi_largeur_mediane_pct": 16.1,
+    "erreur_mediane": 0.0337,
+    "erreur_moyenne": 0.0598,
+    "n": 107,
+    "sd_jour_median": 0.0892
+   }
+  },
+  "J2": {
+   "autres_11_repetitions_et_plus": {
+    "biais_signe_median": 0.0016,
+    "biais_signe_moyen": -0.0232,
+    "couverture_90": 0.857,
+    "demi_largeur_mediane_pct": 17.76,
+    "erreur_mediane": 0.0512,
+    "erreur_moyenne": 0.0871,
+    "n": 56,
+    "sd_jour_median": 0.0972
+   },
+   "autres_1_a_10_repetitions": {
+    "biais_signe_median": 0.0111,
+    "biais_signe_moyen": 0.0236,
+    "couverture_90": 0.935,
+    "demi_largeur_mediane_pct": 14.78,
+    "erreur_mediane": 0.038,
+    "erreur_moyenne": 0.0516,
+    "n": 31,
+    "sd_jour_median": 0.0812
+   },
+   "autres_series_dures_8_9_flammes": {
+    "biais_signe_median": -0.048,
+    "biais_signe_moyen": -0.0937,
+    "couverture_90": 0.75,
+    "demi_largeur_mediane_pct": 15.92,
+    "erreur_mediane": 0.0895,
+    "erreur_moyenne": 0.1196,
+    "n": 24,
+    "sd_jour_median": 0.0883
+   },
+   "part_de_l_erreur_absolue": {
+    "autres_11_repetitions_et_plus": 0.592,
+    "autres_1_a_10_repetitions": 0.194,
+    "principaux": 0.214
+   },
+   "principaux_et_autres_1_a_10_hors_squat": {
+    "biais_signe_median": 0.0111,
+    "biais_signe_moyen": 0.0211,
+    "couverture_90": 0.964,
+    "demi_largeur_mediane_pct": 13.47,
+    "erreur_mediane": 0.0277,
+    "erreur_moyenne": 0.0448,
+    "n": 55,
+    "sd_jour_median": 0.0748
+   },
+   "principaux_hors_squat": {
+    "biais_signe_median": 0.007,
+    "biais_signe_moyen": 0.018,
+    "couverture_90": 1.0,
+    "demi_largeur_mediane_pct": 10.99,
+    "erreur_mediane": 0.0237,
+    "erreur_moyenne": 0.036,
+    "n": 24,
+    "sd_jour_median": 0.0581
+   },
+   "squat_competition_1_a_6_repetitions": {
+    "biais_signe_median": 0.0289,
+    "biais_signe_moyen": 0.0749,
+    "couverture_90": 0.667,
+    "demi_largeur_mediane_pct": 11.48,
+    "erreur_mediane": 0.0289,
+    "erreur_moyenne": 0.0771,
+    "n": 6,
+    "sd_jour_median": 0.0586
+   },
+   "squat_competition_7_repetitions_et_plus": {
+    "biais_signe_median": 0.0742,
+    "biais_signe_moyen": 0.0776,
+    "couverture_90": 0.8,
+    "demi_largeur_mediane_pct": 10.91,
+    "erreur_mediane": 0.0742,
+    "erreur_moyenne": 0.0868,
+    "n": 5,
+    "sd_jour_median": 0.0569
+   },
+   "tout_sauf_autres_11_repetitions_et_plus": {
+    "biais_signe_median": 0.0151,
+    "biais_signe_moyen": 0.0303,
+    "couverture_90": 0.924,
+    "demi_largeur_mediane_pct": 13.13,
+    "erreur_mediane": 0.03,
+    "erreur_moyenne": 0.0509,
+    "n": 66,
+    "sd_jour_median": 0.0718
+   },
+   "tout_sauf_squat": {
+    "biais_signe_median": 0.0025,
+    "biais_signe_moyen": -0.0012,
+    "couverture_90": 0.91,
+    "demi_largeur_mediane_pct": 15.76,
+    "erreur_mediane": 0.0398,
+    "erreur_moyenne": 0.0661,
+    "n": 111,
+    "sd_jour_median": 0.0873
+   }
+  }
+ },
+ "description": "Lot KJ1 (mesure seule) : rejeu walk-forward du journal réel par la référence Python de Koach 1.0.9, deux journaux (J1 tel que vu par l'application, J2 au temps civil) et trois fenêtres. Agrégats seulement (aucune valeur individuelle, aucune date, aucun identifiant de séance) ; cellules de moins de 3 cas réduites à leur effectif.",
+ "fenetres": {
+  "a_depuis_S12": {
+   "semaine_application_min": 12,
+   "semaine_interne_du_journal_min": 11
+  },
+  "b_nouveau_programme_depuis_S15": {
+   "semaine_application_min": 15,
+   "semaine_interne_du_journal_min": 14
+  },
+  "c_reprise_depuis_S17": {
+   "note": "n petit : aucune conclusion",
+   "semaine_application_min": 17,
+   "semaine_interne_du_journal_min": 16
+  }
+ },
+ "mesure": {
+  "export": {
+   "format": 3,
+   "version_application": "dev7.8.0"
+  },
+  "fiches": {
+   "sha256_asset_main": "99b0cae2d0b29d18d5daa30ee92b91990225124e38e44d522e80e8ae01a196e0",
+   "sha256_reference": "99b0cae2d0b29d18d5daa30ee92b91990225124e38e44d522e80e8ae01a196e0"
+  },
+  "lot": "KJ1",
+  "parametres": {
+   "asset": "assets/koach/koach_params_1_0_9.json",
+   "identiques": true,
+   "sha256_asset_main": "1a59e6756923ce348378ff356a25b0af4adc8e8114ae9ac1ba53b85c46808dc5",
+   "sha256_reference": "1a59e6756923ce348378ff356a25b0af4adc8e8114ae9ac1ba53b85c46808dc5",
+   "version": "1.0.9-ref.1"
+  },
+  "reference": {
+   "branche": "etiquettes/kalis_adapt-v1.0.8",
+   "commit": "266f96264f945c6986fa39f3e1d9e346a13fea9b",
+   "methode": "rejeu/walk_forward.py : rejouer (J2) ou même boucle sur le flux brut du journal (J1), prevoir_seance, agreger ; sans extensions, comme KB2",
+   "moteur": "Koach 1.0.9 (référence Python, kalis_adapt 1.0.8)"
+  }
+ },
+ "schema": "kalis_adapt/rejeu_journal_agregats/1",
+ "sensibilites": {
+  "J1_avec_extensions_surveillance_adherence": {
+   "description": "J1 avec les extensions de l'application qui touchent le modèle (hors modèle : élargissement après le diagnostic ; adhérence : raisons de refus) ; le rejeu de référence n'en a pas",
+   "fenetres": {
+    "a_depuis_S12": {
+     "A": {
+      "biais_signe_median": -0.0062,
+      "biais_signe_moyen": 0.0082,
+      "couverture_90": 0.915,
+      "demi_largeur_mediane_pct": 17.44,
+      "erreur_mediane": 0.0406,
+      "erreur_moyenne": 0.059,
+      "n": 118,
+      "sd_jour_median": 0.0963
+     },
+     "B": {
+      "biais_signe_median": -0.0269,
+      "biais_signe_moyen": 0.1713,
+      "couverture_90": 0.6,
+      "erreur_mediane": 0.0703,
+      "erreur_moyenne": 0.2237,
+      "n": 5
+     },
+     "C": {
+      "ecart_absolu_moyen_notes_fermees": 1.867,
+      "ecart_moyen_note_moins_prevision": -2.543,
+      "ecart_moyen_notes_fermees": -0.987,
+      "n": 590,
+      "n_notes_fermees": 454,
+      "part_ouvertes_observee": 0.231,
+      "part_ouvertes_prevue": 0.431
+     }
+    },
+    "b_nouveau_programme_depuis_S15": {
+     "A": {
+      "biais_signe_median": -0.0101,
+      "biais_signe_moyen": 0.0083,
+      "couverture_90": 0.965,
+      "demi_largeur_mediane_pct": 23.09,
+      "erreur_mediane": 0.0458,
+      "erreur_moyenne": 0.059,
+      "n": 57,
+      "sd_jour_median": 0.1252
+     },
+     "B": {
+      "n": 0
+     },
+     "C": {
+      "ecart_absolu_moyen_notes_fermees": 1.443,
+      "ecart_moyen_note_moins_prevision": -2.527,
+      "ecart_moyen_notes_fermees": -0.735,
+      "n": 350,
+      "n_notes_fermees": 261,
+      "part_ouvertes_observee": 0.254,
+      "part_ouvertes_prevue": 0.445
+     }
+    },
+    "c_reprise_depuis_S17": {
+     "A": {
+      "biais_signe_median": 0.0475,
+      "biais_signe_moyen": 0.0389,
+      "couverture_90": 0.938,
+      "demi_largeur_mediane_pct": 16.47,
+      "erreur_mediane": 0.0655,
+      "erreur_moyenne": 0.0818,
+      "n": 16,
+      "sd_jour_median": 0.0923
+     },
+     "B": {
+      "n": 0
+     },
+     "C": {
+      "ecart_absolu_moyen_notes_fermees": 1.195,
+      "ecart_moyen_note_moins_prevision": -1.778,
+      "ecart_moyen_notes_fermees": -0.39,
+      "n": 78,
+      "n_notes_fermees": 66,
+      "part_ouvertes_observee": 0.154,
+      "part_ouvertes_prevue": 0.337
+     }
+    }
+   }
+  },
+  "J1_temps_corrige": {
+   "description": "même flux que J1, jours de la reprise ramenés au temps civil (décalage de 28 jours, 29 pour une séance), semaine_fin de la semaine interne 20 ajoutée ; temps monotone",
+   "fenetres": {
+    "a_depuis_S12": {
+     "A": {
+      "biais_signe_median": 0.0028,
+      "biais_signe_moyen": 0.0157,
+      "couverture_90": 0.881,
+      "demi_largeur_mediane_pct": 15.24,
+      "erreur_mediane": 0.0333,
+      "erreur_moyenne": 0.0602,
+      "n": 118,
+      "sd_jour_median": 0.085
+     },
+     "A_fiables": {
+      "biais_signe_median": -0.0035,
+      "biais_signe_moyen": 0.0093,
+      "couverture_90": 0.793,
+      "demi_largeur_mediane_pct": 16.1,
+      "erreur_mediane": 0.0601,
+      "erreur_moyenne": 0.0752,
+      "n": 29,
+      "sd_jour_median": 0.0894
+     },
+     "C": {
+      "ecart_absolu_moyen_notes_fermees": 2.172,
+      "ecart_moyen_note_moins_prevision": -3.017,
+      "ecart_moyen_notes_fermees": -1.298,
+      "n": 590,
+      "n_notes_fermees": 454,
+      "part_ouvertes_observee": 0.231,
+      "part_ouvertes_prevue": 0.442
+     }
+    },
+    "b_nouveau_programme_depuis_S15": {
+     "A": {
+      "biais_signe_median": 0.01,
+      "biais_signe_moyen": 0.0238,
+      "couverture_90": 0.895,
+      "demi_largeur_mediane_pct": 12.93,
+      "erreur_mediane": 0.0369,
+      "erreur_moyenne": 0.0616,
+      "n": 57,
+      "sd_jour_median": 0.0721
+     },
+     "A_fiables": {
+      "biais_signe_median": 0.0507,
+      "biais_signe_moyen": 0.0606,
+      "couverture_90": 0.818,
+      "demi_largeur_mediane_pct": 16.39,
+      "erreur_mediane": 0.0584,
+      "erreur_moyenne": 0.0766,
+      "n": 11,
+      "sd_jour_median": 0.0914
+     },
+     "C": {
+      "ecart_absolu_moyen_notes_fermees": 1.974,
+      "ecart_moyen_note_moins_prevision": -3.327,
+      "ecart_moyen_notes_fermees": -1.275,
+      "n": 350,
+      "n_notes_fermees": 261,
+      "part_ouvertes_observee": 0.254,
+      "part_ouvertes_prevue": 0.463
+     }
+    },
+    "c_reprise_depuis_S17": {
+     "A": {
+      "biais_signe_median": 0.0672,
+      "biais_signe_moyen": 0.0629,
+      "couverture_90": 0.75,
+      "demi_largeur_mediane_pct": 14.17,
+      "erreur_mediane": 0.0841,
+      "erreur_moyenne": 0.0905,
+      "n": 16,
+      "sd_jour_median": 0.0783
+     },
+     "A_fiables": {
+      "biais_signe_median": 0.0672,
+      "biais_signe_moyen": 0.0995,
+      "couverture_90": 0.75,
+      "demi_largeur_mediane_pct": 16.92,
+      "erreur_mediane": 0.0672,
+      "erreur_moyenne": 0.0995,
+      "n": 4,
+      "sd_jour_median": 0.0944
+     },
+     "C": {
+      "ecart_absolu_moyen_notes_fermees": 1.274,
+      "ecart_moyen_note_moins_prevision": -2.25,
+      "ecart_moyen_notes_fermees": -0.726,
+      "n": 78,
+      "n_notes_fermees": 66,
+      "part_ouvertes_observee": 0.154,
+      "part_ouvertes_prevue": 0.392
+     }
+    }
+   }
+  },
+  "seance_de_retour_servie": {
+   "J1": {
+    "coupure_vue_jours": 0,
+    "exercices": 7,
+    "exercices_reduits_par_la_regle_de_coupure": 0,
+    "horloge_du_modele_egale_a_celle_des_seances": false,
+    "part_des_series_ecrites_servies": 1.0,
+    "retour_apres_coupure_actif": false
+   },
+   "J1_temps_corrige": {
+    "coupure_vue_jours": 30,
+    "exercices": 7,
+    "exercices_reduits_par_la_regle_de_coupure": 6,
+    "horloge_du_modele_egale_a_celle_des_seances": true,
+    "part_des_series_ecrites_servies": 0.742,
+    "retour_apres_coupure_actif": true
+   },
+   "description": "premier plan(seance) de la reprise, recalculé par la référence sur l'état rejoué du journal (J1) et du même journal au temps corrigé"
+  }
+ },
+ "series_notees": {
+  "J1_S12_a_S14": 244,
+  "J1_depuis_S12": 600,
+  "J1_depuis_S15": 356,
+  "J1_series_hors_seance_fermee_notees": 4,
+  "J2_depuis_S12": 659,
+  "J2_depuis_S15": 395
+ },
+ "sous_ensembles_fenetre_a": {
+  "J1": {
+   "S12_a_S14_comme_KB2": {
+    "A": {
+     "biais_signe_median": -0.0027,
+     "biais_signe_moyen": 0.0081,
+     "couverture_90": 0.869,
+     "demi_largeur_mediane_pct": 16.64,
+     "erreur_mediane": 0.0286,
+     "erreur_moyenne": 0.059,
+     "n": 61,
+     "sd_jour_median": 0.092
+    },
+    "A_fiables": {
+     "biais_signe_median": -0.0246,
+     "biais_signe_moyen": -0.022,
+     "couverture_90": 0.778,
+     "demi_largeur_mediane_pct": 16.08,
+     "erreur_mediane": 0.0638,
+     "erreur_moyenne": 0.0743,
+     "n": 18,
+     "sd_jour_median": 0.0893
+    },
+    "A_par_famille": {
+     "autre": {
+      "biais_signe_median": -0.0129,
+      "biais_signe_moyen": -0.0009,
+      "couverture_90": 0.87,
+      "demi_largeur_mediane_pct": 17.23,
+      "erreur_mediane": 0.0406,
+      "erreur_moyenne": 0.0643,
+      "n": 46,
+      "sd_jour_median": 0.0946
+     },
+     "principal": {
+      "biais_signe_median": 0.0114,
+      "biais_signe_moyen": 0.0355,
+      "couverture_90": 0.867,
+      "demi_largeur_mediane_pct": 10.5,
+      "erreur_mediane": 0.0229,
+      "erreur_moyenne": 0.0425,
+      "n": 15,
+      "sd_jour_median": 0.0563
+     }
+    },
+    "A_par_repetitions": {
+     "01-03": {
+      "biais_signe_median": 0.0274,
+      "biais_signe_moyen": 0.0228,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 10.65,
+      "erreur_mediane": 0.0274,
+      "erreur_moyenne": 0.0248,
+      "n": 7,
+      "sd_jour_median": 0.0563
+     },
+     "04-06": {
+      "biais_signe_median": -0.0008,
+      "biais_signe_moyen": 0.0276,
+      "couverture_90": 0.857,
+      "demi_largeur_mediane_pct": 15.98,
+      "erreur_mediane": 0.0178,
+      "erreur_moyenne": 0.0639,
+      "n": 7,
+      "sd_jour_median": 0.0891
+     },
+     "07-10": {
+      "biais_signe_median": -0.0174,
+      "biais_signe_moyen": -0.0018,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 14.09,
+      "erreur_mediane": 0.0271,
+      "erreur_moyenne": 0.0382,
+      "n": 14,
+      "sd_jour_median": 0.0789
+     },
+     "11+": {
+      "biais_signe_median": -0.0081,
+      "biais_signe_moyen": 0.005,
+      "couverture_90": 0.788,
+      "demi_largeur_mediane_pct": 17.21,
+      "erreur_mediane": 0.0497,
+      "erreur_moyenne": 0.074,
+      "n": 33,
+      "sd_jour_median": 0.0944
+     }
+    },
+    "C": {
+     "ecart_absolu_moyen_notes_fermees": 2.44,
+     "ecart_moyen_note_moins_prevision": -2.566,
+     "ecart_moyen_notes_fermees": -1.329,
+     "n": 240,
+     "n_notes_fermees": 193,
+     "part_ouvertes_observee": 0.196,
+     "part_ouvertes_prevue": 0.411
+    }
+   },
+   "S15_a_S16_avant_coupure": {
+    "A": {
+     "biais_signe_median": 0.0032,
+     "biais_signe_moyen": 0.0085,
+     "couverture_90": 0.951,
+     "demi_largeur_mediane_pct": 12.88,
+     "erreur_mediane": 0.0322,
+     "erreur_moyenne": 0.0503,
+     "n": 41,
+     "sd_jour_median": 0.0721
+    },
+    "A_fiables": {
+     "biais_signe_median": 0.0126,
+     "biais_signe_moyen": 0.0383,
+     "couverture_90": 0.857,
+     "demi_largeur_mediane_pct": 15.0,
+     "erreur_mediane": 0.027,
+     "erreur_moyenne": 0.0636,
+     "n": 7,
+     "sd_jour_median": 0.0837
+    },
+    "A_par_famille": {
+     "autre": {
+      "biais_signe_median": 0.0028,
+      "biais_signe_moyen": 0.0109,
+      "couverture_90": 0.929,
+      "demi_largeur_mediane_pct": 15.24,
+      "erreur_mediane": 0.0325,
+      "erreur_moyenne": 0.0601,
+      "n": 28,
+      "sd_jour_median": 0.085
+     },
+     "principal": {
+      "biais_signe_median": 0.0039,
+      "biais_signe_moyen": 0.0035,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 10.12,
+      "erreur_mediane": 0.0256,
+      "erreur_moyenne": 0.029,
+      "n": 13,
+      "sd_jour_median": 0.0536
+     }
+    },
+    "A_par_repetitions": {
+     "01-03": {
+      "biais_signe_median": 0.0039,
+      "biais_signe_moyen": 0.0077,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 10.14,
+      "erreur_mediane": 0.0325,
+      "erreur_moyenne": 0.0332,
+      "n": 13,
+      "sd_jour_median": 0.0539
+     },
+     "07-10": {
+      "biais_signe_median": 0.0079,
+      "biais_signe_moyen": 0.0035,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 13.73,
+      "erreur_mediane": 0.0247,
+      "erreur_moyenne": 0.0304,
+      "n": 8,
+      "sd_jour_median": 0.0766
+     },
+     "11+": {
+      "biais_signe_median": -0.0006,
+      "biais_signe_moyen": 0.0111,
+      "couverture_90": 0.9,
+      "demi_largeur_mediane_pct": 16.08,
+      "erreur_mediane": 0.0315,
+      "erreur_moyenne": 0.0693,
+      "n": 20,
+      "sd_jour_median": 0.0887
+     }
+    },
+    "C": {
+     "ecart_absolu_moyen_notes_fermees": 2.211,
+     "ecart_moyen_note_moins_prevision": -3.636,
+     "ecart_moyen_notes_fermees": -1.461,
+     "n": 272,
+     "n_notes_fermees": 195,
+     "part_ouvertes_observee": 0.283,
+     "part_ouvertes_prevue": 0.483
+    }
+   },
+   "S17_et_apres_reprise": {
+    "A": {
+     "biais_signe_median": 0.0631,
+     "biais_signe_moyen": 0.0535,
+     "couverture_90": 0.75,
+     "demi_largeur_mediane_pct": 14.11,
+     "erreur_mediane": 0.0925,
+     "erreur_moyenne": 0.0922,
+     "n": 16,
+     "sd_jour_median": 0.078
+    },
+    "A_fiables": {
+     "biais_signe_median": 0.0631,
+     "biais_signe_moyen": 0.0925,
+     "couverture_90": 0.75,
+     "demi_largeur_mediane_pct": 16.89,
+     "erreur_mediane": 0.0631,
+     "erreur_moyenne": 0.0925,
+     "n": 4,
+     "sd_jour_median": 0.0943
+    },
+    "A_par_famille": {
+     "autre": {
+      "biais_signe_median": 0.0977,
+      "biais_signe_moyen": 0.0839,
+      "couverture_90": 0.667,
+      "demi_largeur_mediane_pct": 17.92,
+      "erreur_mediane": 0.1125,
+      "erreur_moyenne": 0.1171,
+      "n": 9,
+      "sd_jour_median": 0.0978
+     },
+     "principal": {
+      "biais_signe_median": 0.0014,
+      "biais_signe_moyen": 0.0144,
+      "couverture_90": 0.857,
+      "demi_largeur_mediane_pct": 11.25,
+      "erreur_mediane": 0.0457,
+      "erreur_moyenne": 0.0602,
+      "n": 7,
+      "sd_jour_median": 0.0613
+     }
+    },
+    "A_par_repetitions": {
+     "01-03": {
+      "biais_signe_median": 0.0014,
+      "biais_signe_moyen": 0.0144,
+      "couverture_90": 0.857,
+      "demi_largeur_mediane_pct": 11.25,
+      "erreur_mediane": 0.0457,
+      "erreur_moyenne": 0.0602,
+      "n": 7,
+      "sd_jour_median": 0.0613
+     },
+     "07-10": {
+      "biais_signe_median": 0.0977,
+      "biais_signe_moyen": 0.1104,
+      "couverture_90": 0.667,
+      "demi_largeur_mediane_pct": 14.39,
+      "erreur_mediane": 0.0977,
+      "erreur_moyenne": 0.1104,
+      "n": 3,
+      "sd_jour_median": 0.0796
+     },
+     "11+": {
+      "biais_signe_median": 0.0859,
+      "biais_signe_moyen": 0.0706,
+      "couverture_90": 0.667,
+      "demi_largeur_mediane_pct": 18.63,
+      "erreur_mediane": 0.1181,
+      "erreur_moyenne": 0.1204,
+      "n": 6,
+      "sd_jour_median": 0.102
+     }
+    },
+    "C": {
+     "ecart_absolu_moyen_notes_fermees": 1.301,
+     "ecart_moyen_note_moins_prevision": -2.113,
+     "ecart_moyen_notes_fermees": -0.567,
+     "n": 78,
+     "n_notes_fermees": 66,
+     "part_ouvertes_observee": 0.154,
+     "part_ouvertes_prevue": 0.378
+    }
+   }
+  },
+  "J2": {
+   "S12_a_S14_comme_KB2": {
+    "A": {
+     "biais_signe_median": -0.0099,
+     "biais_signe_moyen": -0.0216,
+     "couverture_90": 0.934,
+     "demi_largeur_mediane_pct": 15.92,
+     "erreur_mediane": 0.0267,
+     "erreur_moyenne": 0.055,
+     "n": 61,
+     "sd_jour_median": 0.088
+    },
+    "A_fiables": {
+     "biais_signe_median": -0.048,
+     "biais_signe_moyen": -0.0894,
+     "couverture_90": 0.833,
+     "demi_largeur_mediane_pct": 15.05,
+     "erreur_mediane": 0.0663,
+     "erreur_moyenne": 0.1016,
+     "n": 18,
+     "sd_jour_median": 0.0839
+    },
+    "A_par_famille": {
+     "autre": {
+      "biais_signe_median": -0.0139,
+      "biais_signe_moyen": -0.035,
+      "couverture_90": 0.935,
+      "demi_largeur_mediane_pct": 17.1,
+      "erreur_mediane": 0.033,
+      "erreur_moyenne": 0.0607,
+      "n": 46,
+      "sd_jour_median": 0.0935
+     },
+     "principal": {
+      "biais_signe_median": 0.0003,
+      "biais_signe_moyen": 0.0197,
+      "couverture_90": 0.933,
+      "demi_largeur_mediane_pct": 10.85,
+      "erreur_mediane": 0.0228,
+      "erreur_moyenne": 0.0373,
+      "n": 15,
+      "sd_jour_median": 0.0579
+     }
+    },
+    "A_par_repetitions": {
+     "01-03": {
+      "biais_signe_median": 0.0025,
+      "biais_signe_moyen": 0.0074,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 10.85,
+      "erreur_mediane": 0.0134,
+      "erreur_moyenne": 0.0185,
+      "n": 7,
+      "sd_jour_median": 0.0587
+     },
+     "04-06": {
+      "biais_signe_median": -0.0225,
+      "biais_signe_moyen": 0.0095,
+      "couverture_90": 0.857,
+      "demi_largeur_mediane_pct": 17.27,
+      "erreur_mediane": 0.0228,
+      "erreur_moyenne": 0.0631,
+      "n": 7,
+      "sd_jour_median": 0.0954
+     },
+     "07-10": {
+      "biais_signe_median": -0.0132,
+      "biais_signe_moyen": -0.0043,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 14.89,
+      "erreur_mediane": 0.0245,
+      "erreur_moyenne": 0.0281,
+      "n": 14,
+      "sd_jour_median": 0.0831
+     },
+     "11+": {
+      "biais_signe_median": -0.0169,
+      "biais_signe_moyen": -0.0416,
+      "couverture_90": 0.909,
+      "demi_largeur_mediane_pct": 17.01,
+      "erreur_mediane": 0.0485,
+      "erreur_moyenne": 0.0725,
+      "n": 33,
+      "sd_jour_median": 0.0929
+     }
+    },
+    "C": {
+     "ecart_absolu_moyen_notes_fermees": 2.012,
+     "ecart_moyen_note_moins_prevision": -2.001,
+     "ecart_moyen_notes_fermees": -1.092,
+     "n": 260,
+     "n_notes_fermees": 213,
+     "part_ouvertes_observee": 0.181,
+     "part_ouvertes_prevue": 0.402
+    }
+   },
+   "S15_a_S16_avant_coupure": {
+    "A": {
+     "biais_signe_median": 0.0294,
+     "biais_signe_moyen": 0.0277,
+     "couverture_90": 0.911,
+     "demi_largeur_mediane_pct": 15.45,
+     "erreur_mediane": 0.0461,
+     "erreur_moyenne": 0.0718,
+     "n": 45,
+     "sd_jour_median": 0.0845
+    },
+    "A_fiables": {
+     "biais_signe_median": -0.0251,
+     "biais_signe_moyen": -0.0461,
+     "couverture_90": 0.778,
+     "demi_largeur_mediane_pct": 16.2,
+     "erreur_mediane": 0.044,
+     "erreur_moyenne": 0.0942,
+     "n": 9,
+     "sd_jour_median": 0.0893
+    },
+    "A_par_famille": {
+     "autre": {
+      "biais_signe_median": 0.021,
+      "biais_signe_moyen": 0.0171,
+      "couverture_90": 0.906,
+      "demi_largeur_mediane_pct": 16.35,
+      "erreur_mediane": 0.0466,
+      "erreur_moyenne": 0.0769,
+      "n": 32,
+      "sd_jour_median": 0.0897
+     },
+     "principal": {
+      "biais_signe_median": 0.0461,
+      "biais_signe_moyen": 0.0536,
+      "couverture_90": 0.923,
+      "demi_largeur_mediane_pct": 10.99,
+      "erreur_mediane": 0.0461,
+      "erreur_moyenne": 0.0593,
+      "n": 13,
+      "sd_jour_median": 0.0569
+     }
+    },
+    "A_par_repetitions": {
+     "01-03": {
+      "biais_signe_median": 0.0461,
+      "biais_signe_moyen": 0.0496,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 10.99,
+      "erreur_mediane": 0.0461,
+      "erreur_moyenne": 0.0554,
+      "n": 13,
+      "sd_jour_median": 0.0584
+     },
+     "07-10": {
+      "biais_signe_median": 0.0191,
+      "biais_signe_moyen": 0.0215,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 14.34,
+      "erreur_mediane": 0.0375,
+      "erreur_moyenne": 0.0397,
+      "n": 10,
+      "sd_jour_median": 0.0782
+     },
+     "11+": {
+      "biais_signe_median": 0.0221,
+      "biais_signe_moyen": 0.0175,
+      "couverture_90": 0.818,
+      "demi_largeur_mediane_pct": 17.61,
+      "erreur_mediane": 0.0696,
+      "erreur_moyenne": 0.0962,
+      "n": 22,
+      "sd_jour_median": 0.0954
+     }
+    },
+    "C": {
+     "ecart_absolu_moyen_notes_fermees": 2.984,
+     "ecart_moyen_note_moins_prevision": -3.353,
+     "ecart_moyen_notes_fermees": -1.967,
+     "n": 311,
+     "n_notes_fermees": 234,
+     "part_ouvertes_observee": 0.248,
+     "part_ouvertes_prevue": 0.509
+    }
+   },
+   "S17_et_apres_reprise": {
+    "A": {
+     "biais_signe_median": 0.04,
+     "biais_signe_moyen": 0.0483,
+     "couverture_90": 0.688,
+     "demi_largeur_mediane_pct": 14.5,
+     "erreur_mediane": 0.0793,
+     "erreur_moyenne": 0.1031,
+     "n": 16,
+     "sd_jour_median": 0.0781
+    },
+    "A_fiables": {
+     "biais_signe_median": 0.0387,
+     "biais_signe_moyen": -0.0332,
+     "couverture_90": 0.75,
+     "demi_largeur_mediane_pct": 15.61,
+     "erreur_mediane": 0.0554,
+     "erreur_moyenne": 0.1012,
+     "n": 4,
+     "sd_jour_median": 0.0868
+    },
+    "A_par_famille": {
+     "autre": {
+      "biais_signe_median": 0.0585,
+      "biais_signe_moyen": 0.055,
+      "couverture_90": 0.556,
+      "demi_largeur_mediane_pct": 18.14,
+      "erreur_mediane": 0.1525,
+      "erreur_moyenne": 0.1357,
+      "n": 9,
+      "sd_jour_median": 0.0987
+     },
+     "principal": {
+      "biais_signe_median": 0.0277,
+      "biais_signe_moyen": 0.0397,
+      "couverture_90": 0.857,
+      "demi_largeur_mediane_pct": 11.58,
+      "erreur_mediane": 0.0523,
+      "erreur_moyenne": 0.0612,
+      "n": 7,
+      "sd_jour_median": 0.0595
+     }
+    },
+    "A_par_repetitions": {
+     "01-03": {
+      "biais_signe_median": 0.0277,
+      "biais_signe_moyen": 0.0397,
+      "couverture_90": 0.857,
+      "demi_largeur_mediane_pct": 11.58,
+      "erreur_mediane": 0.0523,
+      "erreur_moyenne": 0.0612,
+      "n": 7,
+      "sd_jour_median": 0.0595
+     },
+     "07-10": {
+      "biais_signe_median": 0.1525,
+      "biais_signe_moyen": 0.1386,
+      "couverture_90": 0.333,
+      "demi_largeur_mediane_pct": 15.02,
+      "erreur_mediane": 0.1525,
+      "erreur_moyenne": 0.1386,
+      "n": 3,
+      "sd_jour_median": 0.0809
+     },
+     "11+": {
+      "biais_signe_median": 0.0227,
+      "biais_signe_moyen": 0.0132,
+      "couverture_90": 0.667,
+      "demi_largeur_mediane_pct": 19.12,
+      "erreur_mediane": 0.1295,
+      "erreur_moyenne": 0.1343,
+      "n": 6,
+      "sd_jour_median": 0.102
+     }
+    },
+    "C": {
+     "ecart_absolu_moyen_notes_fermees": 1.528,
+     "ecart_moyen_note_moins_prevision": -2.02,
+     "ecart_moyen_notes_fermees": -0.531,
+     "n": 78,
+     "n_notes_fermees": 66,
+     "part_ouvertes_observee": 0.154,
+     "part_ouvertes_prevue": 0.407
+    }
+   }
+  }
+ }
+}
