@@ -28,7 +28,7 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
 
 ## En cours
 
-- Run CI a (claude/ci-cp-a) : base (paramètres 1.0.9, code du lot) contre 1.0.10, graines 0-9, Python
+- Run CI a = **48076380337** (claude/ci-cp-a, commit b20016a4, lancé 14:00 UTC ; ne pas relancer s'il tourne ou a fini) : base (paramètres 1.0.9, code du lot) contre 1.0.10, graines 0-9, Python
   accéléré ; recul d'horloge = saison plantée. Fichiers DEV dans le scratchpad `ci/`, pose par `ci_arbre.sh`.
 - À surveiller : `test_briques_6_7_banc.py::test_maladie_alerte_et_semaine_allegee` rouge en 1.0.10 (fausse
   alerte au jour 31, maladie non revue) : juger sur les alertes de la campagne avant de décider.
