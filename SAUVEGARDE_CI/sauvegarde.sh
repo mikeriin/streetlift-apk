@@ -21,7 +21,7 @@ for d in ci ci_final; do
     git update-index --add --cacheinfo 100644,"$b","SAUVEGARDE_CI/$d/$(basename "$f")"
   done
 done
-for f in ci_arbre.sh sauvegarde.sh km8_rupture.py; do
+for f in ci_arbre.sh sauvegarde.sh km8_rupture.py LIVRAISON_KM8.md; do
   [ -f "$S/$f" ] && git update-index --add --cacheinfo 100644,"$(git hash-object -w "$S/$f")","SAUVEGARDE_CI/$f"
 done
 tree=$(git write-tree)

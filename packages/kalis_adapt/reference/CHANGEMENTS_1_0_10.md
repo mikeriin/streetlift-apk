@@ -55,11 +55,11 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
    `seance_debut` antérieur à la dernière séance (séance oubliée saisie après coup) garde son jour, sans décalage
    (lecture de 1.0.9, `hors_ordre` compté) : une saisie hors ordre ne déplace pas toute la suite du journal (relecture
    N1) ; une séance du même jour que la dernière (séance recommencée après une fin de semaine versée) garde aussi son
-   jour, sans compte (contre-relecture). `Seances.jours_seances` gardée dans l'ordre des jours (insertion triée) : la séance suivante ne voit plus de
-   fausse coupure (défaut de 1.0.9). Une `semaine_fin` en retard ne recule jamais l'horloge (`Modele.avancer`
-   l'ignorait déjà). Dit par `posterior()['horloge']`. Sur le journal de l'application (J1), les 9 séances antérieures
-   à une fin de semaine déjà versée suivent toutes la dernière séance (cadre décalé) : la règle y fait 1 recul de 27
-   jours, aucune séance hors ordre. Façade Dart (`_proposition`) : les refus récents de l'adhérence se comptent au jour
+   jour, sans compte (contre-relecture). `Seances.jours_seances` gardée dans l'ordre des jours (insertion triée) : la
+   séance suivante ne voit plus de fausse coupure (défaut de 1.0.9). Une `semaine_fin` en retard ne recule jamais
+   l'horloge (`Modele.avancer` l'ignorait déjà). Dit par `posterior()['horloge']`. Sur le journal de l'application
+   (J1), aucune des 9 séances antérieures à une fin de semaine déjà versée ne précède la dernière séance (cadre
+   décalé) : la règle y fait 1 recul de 27 jours, aucune séance hors ordre (horloge rejouée avec le code livré). Façade Dart (`_proposition`) : les refus récents de l'adhérence se comptent au jour
    versé (`jour − decalage`), comme les jours des événements `decision` (relecture B1).
 8. **Effet** : sur la reprise du journal réel (fins de semaine versées jusqu'au jour 140, reprise datée du jour
    113), le moteur 1.0.9 restait figé au jour 140 et la règle de coupure ne voyait pas les 28 jours : la séance de
@@ -110,8 +110,8 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
    avant la maladie (« rien de spécial », élargissement) et plus d'alerte pendant. `banc/acceleration.py` :
    empreinte lue dans une copie neuve de `koach/numerique.py` (juste quand l'accélérateur est déjà branché).
    `kalis_bench` `test/km2_adversaire_test.dart` : sortie Python de la saison adverse recalculée (Koach 1.0.10).
-15. `tests/test_km8.py` (11 tests), `test/koach_km8_test.dart` (parité une à une avec `test/fixtures/km8/km8.json`,
-   produite par `fixtures/generer_km8.py` : 11 scénarios ; rejeu du journal ; journal réparé ; règle des
+15. `tests/test_km8.py` (14 tests), `test/koach_km8_test.dart` (parité une à une avec `test/fixtures/km8/km8.json`,
+   produite par `fixtures/generer_km8.py` : 12 scénarios ; rejeu du journal ; journal réparé ; règle des
    excentriques sur tout le catalogue). Fixtures de parité régénérées (`generer.py`, `generer_km7.py`,
    `test/fixtures/km2c2/generer_km2c2.py`).
 

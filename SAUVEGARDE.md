@@ -57,6 +57,9 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
   lancée 16:46 Paris, fin estimée ~20:45 Paris. NE RIEN POUSSER sur claude/ci-cp-a pendant ce run.
 - **Contrôle complet : run 48097572862** sur claude/ci-cp-b (commit 49f8e4ab = arbre exact ad89b426, workflow de
   moteurs).
+- Brouillon de livraison rempli (écarts, critère 10, relecture, KB7, limites) : `SAUVEGARDE_CI/LIVRAISON_KM8.md` ;
+  restent @@FIN@@, @@COMMIT@@, runs, @@BANC@@, @@ACCEL@@. Corrections de comptes dans CHANGEMENTS (14 tests,
+  12 scénarios, phrase J1) faites dans l'arbre, non commitées (documents seulement).
 - Reprise : si les runs sont finis, récupérer `ci-out/` (git fetch des branches), ne pas relancer.
 
 ## Reste à faire
