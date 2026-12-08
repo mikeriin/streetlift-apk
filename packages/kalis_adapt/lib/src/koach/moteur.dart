@@ -130,6 +130,27 @@ class Koach {
   int jour = 0;
   final List<Extension> extensions = [];
 
+  /// 1.0.10 (KM8) : garde du temps du journal. Jour interne = jour versé +
+  /// `decalage`. Une séance versée après la dernière séance mais avant une
+  /// fin de semaine déjà vue (fins de semaine versées en avance, cadre du
+  /// journal décalé) est posée au jour le plus avancé ; le décalage garde
+  /// ensuite les écarts du journal (`reculs`, `dernier_recul`). Une séance
+  /// antérieure à la dernière séance (saisie hors ordre) est lue comme en
+  /// 1.0.9, sans décalage (`hors_ordre`). Dit par `posterior()['horloge']`.
+  /// Journal monotone : rien ne change.
+  final Map<String, int> horloge = {
+    'decalage': 0,
+    'reculs': 0,
+    'dernier_recul': 0,
+    'hors_ordre': 0,
+  };
+
+  /// Jour interne le plus avancé déjà vu (séance ou fin de semaine).
+  int? jourMax;
+
+  /// Jour interne de la dernière séance versée dans l'ordre.
+  int? jourSeance;
+
   /// Contexte de la dernière séance ouverte (crochets de la façade).
   ContexteSeance contexteSeance = ContexteSeance();
 
@@ -167,7 +188,7 @@ class Koach {
     final typ = e['type'];
     final m = modele;
     if (typ == 'seance_debut') {
-      jour = ent(e['jour']);
+      jour = _jourMonotone(ent(e['jour']), true);
       garde.avancer(jour);
       final bilan = jmOu(e['bilan']);
       if (bilan != null && bilan['pains'] != null) {
@@ -204,7 +225,7 @@ class Koach {
         x.seanceManquee(this, e);
       }
     } else if (typ == 'semaine_fin') {
-      m.avancer(ent(e['jour']));
+      m.avancer(_jourMonotone(ent(e['jour']), false));
       final ligne = m.finSemaine();
       for (final x in extensions) {
         x.finSemaine(this, ligne, e);
@@ -253,6 +274,40 @@ class Koach {
     }
   }
 
+  /// Jour interne d'un événement daté (1.0.10, KM8) : [jourVerse] +
+  /// décalage. Une séance ([seance] vrai) postérieure ou égale à la dernière
+  /// séance mais antérieure au jour le plus avancé déjà vu (une fin de
+  /// semaine versée en avance) est posée à ce jour (recul compté, décalage
+  /// accru d'autant) : le modèle ne reste pas figé et la règle de coupure
+  /// voit l'écart réel depuis la dernière séance. Une séance antérieure à la
+  /// dernière séance (saisie hors ordre) garde son jour, sans décalage
+  /// nouveau (lecture de 1.0.9, comptée). Une fin de semaine en retard ne
+  /// recule jamais l'horloge (`Modele.avancer` l'ignore).
+  int _jourMonotone(int jourVerse, bool seance) {
+    var j = jourVerse + horloge['decalage']!;
+    final js = jourSeance;
+    if (seance && js != null && j < js) {
+      horloge['hors_ordre'] = horloge['hors_ordre']! + 1;
+      return j;
+    }
+    final max0 = jourMax;
+    // Même jour que la dernière séance (séance recommencée) : jour gardé.
+    if (seance && max0 != null && j < max0 && (js == null || j > js)) {
+      final recul = max0 - j;
+      horloge['decalage'] = horloge['decalage']! + recul;
+      horloge['reculs'] = horloge['reculs']! + 1;
+      horloge['dernier_recul'] = recul;
+      j = max0;
+    }
+    if (seance) {
+      jourSeance = j;
+    }
+    if (jourMax == null || j > jourMax!) {
+      jourMax = j;
+    }
+    return j;
+  }
+
   /// L'a posteriori lisible (§ 3.4).
   Json posterior() {
     final m = modele;
@@ -278,6 +333,7 @@ class Koach {
 
     return <String, Object?>{
       'jour': m.jour,
+      'horloge': Map<String, Object?>.of(horloge),
       'qualites': [for (var q = 0; q < nq; q++) m.m[th + q]],
       'qualites_sd': [for (var q = 0; q < nq; q++) sdDe(th + q)],
       'reponse': m.m[rho],
@@ -551,7 +607,9 @@ class Koach {
     final forme = ad.forme(charge, avant, pas, typ, <String, Object?>{
       'bilan_bas': seances.palier > 0,
       'semaine_allegement': contexteSeance.genre == 'deload',
-      'refus_recents': ad.refusRecents(jour),
+      // Jours des refus : jours versés des événements `decision` (1.0.10 :
+      // jour interne moins le décalage de la garde du temps).
+      'refus_recents': ad.refusRecents(jour - horloge['decalage']!),
     });
     final out = Map<String, Object?>.of(cible);
     out['proposition'] = <String, Object?>{

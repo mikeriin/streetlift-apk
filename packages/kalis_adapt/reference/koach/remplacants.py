@@ -74,6 +74,41 @@ PENALITE_PROFONDEUR = 0.08
 #: du haut (choix raisonné : une plage de 8-10 répétitions).
 PART_BAS = 0.8
 
+#: 1.0.10 (KM8, C17.56.4) : cible de départ a priori (sans historique) d'un
+#: exercice excentrique (négatif, excentrique lente) : au plus 5
+#: répétitions. Les qualités apprises le disent « facile » (difficulté
+#: basse) et prévoyaient 24 à 30 répétitions de dips négatifs ; une descente
+#: lente se prescrit par séries de 3 à 5 (choix raisonné, C17.57).
+EXCENTRIQUE_REPS_MAX = 5.0
+
+
+def excentrique(ex_id):
+    """Exercice de descente seule (négatif ou négative, excentrique lente),
+    lu sur son identifiant : les fiches de qualités n'ont pas le mode de
+    contraction du catalogue, et `item_remplace` ne lit que les fiches. La
+    règle rend les 21 exercices `contractionMode: eccentric` du catalogue
+    sauf le depth drop (réception de saut), et aucun autre (testé)."""
+    return 'negati' in ex_id or 'excentrique' in ex_id
+
+
+def borne_excentrique(o_id, c_id, lo, hi, mesure):
+    """Plage de répétitions de départ d'un remplaçant excentrique [c_id]
+    jamais mesuré ([mesure] faux) d'un exercice qui ne l'est pas [o_id] :
+    au-delà de `EXCENTRIQUE_REPS_MAX`, la plage convertie de 5 (4-5),
+    quelle que soit son origine (plage écrite gardée en même unité, défaut
+    6-8 d'un négatif lesté, a priori) ; un bas déjà plus petit est gardé
+    (3-8 → 3-5). Sinon (lo, hi) inchangés."""
+    v = hi if hi is not None else lo
+    if v is None or mesure or not excentrique(c_id) or (o_id is not None and excentrique(o_id)):
+        return lo, hi
+    if v <= EXCENTRIQUE_REPS_MAX:
+        return lo, hi
+    bas, haut = plage_convertie(EXCENTRIQUE_REPS_MAX)
+    if hi is not None and lo is not None and lo < bas:
+        bas = lo
+    return bas, haut
+
+
 NOMS_MATERIEL_MAX = 3
 
 
@@ -289,11 +324,13 @@ def depart(koach, o_id, o_unite, c_id, c_unite, item, grille=None):
         lo, hi = 6, 8
     if koach is None:
         if meme:
+            lo, hi = borne_excentrique(o_id, c_id, lo, hi, False)
             out.update({'repsLow': lo, 'repsHigh': hi, 'secondsLow': slo, 'secondsHigh': shi})
         return out
     s = koach.seances
     m = koach.modele
     t = m.piste(c_id)
+    lo, hi = borne_excentrique(o_id, c_id, lo, hi, t is not None and t.mesures > 0)
     f = item.get('targetFlames')
     rir = 2.5 if f is None else rir_de_flammes(f)
     if t is None:
@@ -307,6 +344,7 @@ def depart(koach, o_id, o_unite, c_id, c_unite, item, grille=None):
             lo = hi
         if hi is None:
             hi = lo
+        lo, hi = borne_excentrique(o_id, c_id, lo, hi, t.mesures > 0)
         out['repsLow'], out['repsHigh'] = lo, hi
         reps = hi if hi == lo else (lo + hi) / 2.0
         pr = koach.params['planification']['prudence_charge']
@@ -338,6 +376,8 @@ def depart(koach, o_id, o_unite, c_id, c_unite, item, grille=None):
         prevu = s.reps_prevues(c_id, None, rir)
         if t.mesures == 0:
             prevu *= math.exp(-0.5 * m.capacite_du_jour(c_id)[1])
+            if excentrique(c_id) and prevu > EXCENTRIQUE_REPS_MAX:
+                prevu = EXCENTRIQUE_REPS_MAX
         b, h = plage_convertie(min(max(prevu, 1.0), 30.0))
         out.update({'source': 'historique' if t.mesures > 0 else 'a_priori', 'repsLow': b, 'repsHigh': h})
         return out
@@ -517,6 +557,13 @@ def item_remplace(koach, item, grille=None):
             out['secondsLow'], out['secondsHigh'] = d['secondsLow'], d['secondsHigh']
             out['repsLow'] = None
             out['repsHigh'] = None
+    if u_c != 'secondes':
+        # 1.0.10 (KM8) : plage écrite gardée d'un remplaçant excentrique jamais
+        # mesuré, bornée comme sa cible de départ (`borne_excentrique`).
+        lo, hi = borne_excentrique(o_id, c_id, out.get('repsLow'), out.get('repsHigh'),
+                                   d['source'] == 'historique')
+        if (lo, hi) != (out.get('repsLow'), out.get('repsHigh')):
+            out['repsLow'], out['repsHigh'] = lo, hi
     return out
 
 

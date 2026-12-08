@@ -5,6 +5,7 @@ chaque séance depuis l'a posteriori, test adaptatif (charge la plus
 informative dans la zone prescrite), tentatives choisies par probabilité de
 réussite, le tout sous les contraintes dures de sécurité.
 """
+import bisect
 import math
 
 from .numerique import norm_cdf, norm_ppf, clamp
@@ -3439,7 +3440,10 @@ class Seances(object):
         self._formes(par_ex)
         self._fermer_volume(record.get('sets') or [])
         self._fermer_endurance(record.get('sets') or [])
-        self.jours_seances.append(jour)
+        # 1.0.10 (KM8) : liste gardée dans l'ordre des jours (une séance
+        # saisie hors ordre ne crée pas de fausse coupure) ; identique à
+        # l'ajout en fin sur un journal monotone.
+        bisect.insort(self.jours_seances, jour)
         if len(self.jours_seances) > 20:
             self.jours_seances = self.jours_seances[-20:]
         self.derniere_seance = jour
