@@ -96,13 +96,17 @@ def borne_excentrique(o_id, c_id, lo, hi, mesure):
     jamais mesuré ([mesure] faux) d'un exercice qui ne l'est pas [o_id] :
     au-delà de `EXCENTRIQUE_REPS_MAX`, la plage convertie de 5 (4-5),
     quelle que soit son origine (plage écrite gardée en même unité, défaut
-    6-8 d'un négatif lesté, a priori). Sinon (lo, hi) inchangés."""
+    6-8 d'un négatif lesté, a priori) ; un bas déjà plus petit est gardé
+    (3-8 → 3-5). Sinon (lo, hi) inchangés."""
     v = hi if hi is not None else lo
     if v is None or mesure or not excentrique(c_id) or (o_id is not None and excentrique(o_id)):
         return lo, hi
     if v <= EXCENTRIQUE_REPS_MAX:
         return lo, hi
-    return plage_convertie(EXCENTRIQUE_REPS_MAX)
+    bas, haut = plage_convertie(EXCENTRIQUE_REPS_MAX)
+    if hi is not None and lo is not None and lo < bas:
+        bas = lo
+    return bas, haut
 
 
 NOMS_MATERIEL_MAX = 3

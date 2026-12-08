@@ -216,6 +216,46 @@ void main() {
       });
       expect(k.jour, 19);
     });
+
+    test('même jour que la dernière séance après une fin de semaine', () {
+      final k = Koach(copieJson(_params), _fiches, <String, Object?>{
+        'niveau': 2,
+        'sexe': 'male',
+        'poids_kg': 75.0,
+        'declares': <String, Object?>{},
+        'zones_fragiles': <Object?>[],
+      });
+      for (final j in [14, 17, 20]) {
+        k.observe({
+          'type': 'seance_debut',
+          'jour': j,
+          'bilan': null,
+          'contexte': {'semaine': j ~/ 7},
+        });
+      }
+      k.observe({'type': 'semaine_fin', 'jour': 21, 'semaine': 2});
+      k.observe({
+        'type': 'seance_debut',
+        'jour': 20,
+        'bilan': null,
+        'contexte': {'semaine': 2},
+      });
+      expect(k.jour, 20);
+      expect(k.horloge, {
+        'decalage': 0,
+        'reculs': 0,
+        'dernier_recul': 0,
+        'hors_ordre': 0,
+      });
+      k.observe({
+        'type': 'seance_debut',
+        'jour': 24,
+        'bilan': null,
+        'contexte': {'semaine': 3},
+      });
+      expect(k.jour, 24);
+      expect(k.horloge['reculs'], 0);
+    });
   });
 
   group('KM8 : cible de départ des exercices excentriques', () {
@@ -275,6 +315,26 @@ void main() {
           false,
         ),
         (6, 8),
+      );
+      expect(
+        koachBorneExcentrique(
+          'sw-traction-pronation',
+          'sw-traction-negative',
+          3,
+          8,
+          false,
+        ),
+        (3, 5),
+      );
+      expect(
+        koachBorneExcentrique(
+          'sw-traction-pronation',
+          'sw-traction-negative',
+          null,
+          9,
+          false,
+        ),
+        (4, 5),
       );
     });
   });

@@ -48,15 +48,16 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
 
 ## En cours
 
-- Relecture indépendante faite : 1 bloquant (B1, refus récents au jour interne, Dart) et 10 non bloquants ; corrigés
-  dans l'arbre : B1 ; N1 (garde affinée : décalage seulement pour une séance >= dernière séance et < jour_max ;
-  hors ordre = jour gardé, `horloge.hors_ordre` ; `jours_seances` triée) ; N5 (`borne_excentrique` sur tous les
-  chemins sans historique, ligne servie comprise) ; N6 (autotest bit à bit de l'accélérateur) ; N8, N9 (docs) ;
-  N3, N4, N7 en limites (`CHANGEMENTS_1_0_10.md` § F). Isométriques revus : plausibles, inchangés.
-  Tests locaux : Python 333 verts (KT_BANC_C=1), Dart kalis_adapt 442 et kalis_bench 296 verts.
-- Run de régénération **48094001674** (claude/ci-cp-b) : fixtures après la relecture. Contre-relecture des
-  corrections par le même relecteur (sous-agent) en cours.
-- `ci_final/DEV_km8_reculs.py` : plante aussi sur une séance hors ordre (preuve d'un banc monotone).
+- Lot commité en local sur `moteurs` : 8432baa9 (accélérateur) + **ad89b426** (Koach 1.0.10), NON poussés.
+  Contre-relecture : 0 bloquant ; ses 5 non bloquants traités (même jour = jour gardé, bas de plage < 4 gardé,
+  § 11 corrigé, cascade N2 en limite § F 17 bis, autotest sur copie neuve). Fixtures CI 48094001674 inchangées
+  (0 écart réel à 1e-9 sur 30 fichiers après les derniers correctifs). Local : Python 334, Dart 443 + 296 verts.
+  Critère 10 (J2) identique au bit près ; J1 : horloge {decalage 27, reculs 1, hors_ordre 0}.
+- **Campagne complète : run 48097534851** sur claude/ci-cp-a (commit 5a73e11b, arbre ad89b426 + ci_final/),
+  lancée 16:46 Paris, fin estimée ~20:45 Paris. NE RIEN POUSSER sur claude/ci-cp-a pendant ce run.
+- **Contrôle complet : run 48097572862** sur claude/ci-cp-b (commit 49f8e4ab = arbre exact ad89b426, workflow de
+  moteurs).
+- Reprise : si les runs sont finis, récupérer `ci-out/` (git fetch des branches), ne pas relancer.
 
 ## Reste à faire
 

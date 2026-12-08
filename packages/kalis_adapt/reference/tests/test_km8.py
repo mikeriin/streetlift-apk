@@ -200,6 +200,19 @@ def test_seance_saisie_hors_ordre_comme_1_0_9():
     assert k.horloge['decalage'] == 0
 
 
+def test_meme_jour_que_la_derniere_seance_apres_fin_de_semaine():
+    """Séance recommencée le jour de la dernière séance, une fin de semaine
+    versée entre les deux : jour gardé, ni recul ni hors ordre ; la séance
+    suivante, au-delà de la fin de semaine, ne recule pas non plus."""
+    k = koach()
+    avant_coupure(k, 20)
+    k.observe({'type': 'semaine_fin', 'jour': 21, 'semaine': 2})
+    seance(k, 20)
+    assert k.jour == 20 and k.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0, 'hors_ordre': 0}
+    seance(k, 24)
+    assert k.jour == 24 and k.horloge['reculs'] == 0
+
+
 # ----------------------------------------------------------------------
 # 2. Coupure longue, journal monotone
 # ----------------------------------------------------------------------
@@ -361,6 +374,9 @@ def test_negatifs_meme_unite_bornes():
     assert rp.borne_excentrique(DL, 'sl-dips-negatif-leste-supramaximal', 6, 8, False) == (4, 5)
     assert rp.borne_excentrique(DL, 'sl-dips-negatif-leste-supramaximal', 6, 8, True) == (6, 8)
     assert rp.borne_excentrique(DL, 'sw-dips-negatifs', 3, 5, False) == (3, 5)
+    # Bas déjà sous 4 : gardé.
+    assert rp.borne_excentrique(TR, 'sw-traction-negative', 3, 8, False) == (3, 5)
+    assert rp.borne_excentrique(TR, 'sw-traction-negative', None, 9, False) == (4, 5)
 
 
 def test_regle_excentrique_egale_au_catalogue():

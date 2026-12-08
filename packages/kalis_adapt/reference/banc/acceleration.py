@@ -20,11 +20,9 @@ EMPREINTE = 'af4b6fa7337c0d316e5adba390cbf660f641fdade36e45c3a2b530f1465a8e1a'
 ETAT = 'inactif (non demandé)'
 
 
-def empreinte_sources():
-    """SHA-256 des sources de erfc, norm_cdf, norm_ppf et Mulberry32, lues
-    dans une copie neuve de koach/numerique.py : juste même quand
-    l'accélérateur est déjà branché dans le processus (fonctions remplacées,
-    tests lancés avec KT_BANC_C=1)."""
+def _numerique_neuf(fonction):
+    """[fonction] appliquée à une copie neuve de koach/numerique.py (jamais
+    les fonctions déjà remplacées par l'accélérateur dans le processus)."""
     import importlib.util
     import sys
     from koach import numerique
@@ -34,9 +32,18 @@ def empreinte_sources():
     sys.modules[nom] = nu  # inspect retrouve le fichier d'une classe par son module
     try:
         spec.loader.exec_module(nu)
-        src = ''.join(inspect.getsource(f) for f in (nu.erfc, nu.norm_cdf, nu.norm_ppf, nu.Mulberry32))
+        return fonction(nu)
     finally:
         sys.modules.pop(nom, None)
+
+
+def empreinte_sources():
+    """SHA-256 des sources de erfc, norm_cdf, norm_ppf et Mulberry32, lues
+    dans une copie neuve de koach/numerique.py : juste même quand
+    l'accélérateur est déjà branché dans le processus (fonctions remplacées,
+    tests lancés avec KT_BANC_C=1)."""
+    src = _numerique_neuf(lambda nu: ''.join(
+        inspect.getsource(f) for f in (nu.erfc, nu.norm_cdf, nu.norm_ppf, nu.Mulberry32)))
     return hashlib.sha256(src.encode()).hexdigest()
 
 
@@ -50,8 +57,13 @@ def autotest(K):
     ]0 ; 1[ au pas de 1/4096 et dans les queues, Mulberry32 (next et gauss,
     2 000 tirages) pour six graines. Couvre les drapeaux de compilation
     (contraction en FMA, `-ffast-math`, autre architecture) et les
-    constantes du module, que l'empreinte des sources ne voit pas."""
-    from koach import numerique as nu
+    constantes du module, que l'empreinte des sources ne voit pas. Les
+    valeurs attendues viennent d'une copie neuve de koach/numerique.py :
+    l'autotest prouve quelque chose même accélérateur déjà branché."""
+    return _numerique_neuf(lambda nu: _autotest(K, nu))
+
+
+def _autotest(K, nu):
     xs = [i / 64.0 for i in range(-2048, 2049)] + [-40.0, -27.9, 26.6, 27.2, 38.5, 1e-300, -1e-300, 5e-324]
     for x in xs:
         if _bits(K.erfc(x)) != _bits(nu.erfc(x)):

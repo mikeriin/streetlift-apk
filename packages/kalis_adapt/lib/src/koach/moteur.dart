@@ -291,7 +291,8 @@ class Koach {
       return j;
     }
     final max0 = jourMax;
-    if (seance && max0 != null && j < max0) {
+    // Même jour que la dernière séance (séance recommencée) : jour gardé.
+    if (seance && max0 != null && j < max0 && (js == null || j > js)) {
       final recul = max0 - j;
       horloge['decalage'] = horloge['decalage']! + recul;
       horloge['reculs'] = horloge['reculs']! + 1;

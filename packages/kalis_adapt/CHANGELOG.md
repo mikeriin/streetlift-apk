@@ -12,12 +12,13 @@ schéma du journal inchangés ; `posterior()` gagne la clé `horloge`.
   note est bruitée (longues séries au poids du corps : fatigue de séance ni vue ni apprise).
 - **Garde du temps du journal** (`moteur.dart`, `horloge`, `jourMax`, `jourSeance`) : un `seance_debut` qui suit la
   dernière séance mais précède une fin de semaine versée en avance est posé au jour le plus avancé (recul compté,
-  décalage gardé) ; une séance saisie hors ordre garde son jour (`hors_ordre`) ; une `semaine_fin` en retard ne recule
+  décalage gardé) ; une séance saisie hors ordre garde son jour (`hors_ordre`), une séance du même jour que la
+  dernière aussi ; une `semaine_fin` en retard ne recule
   jamais l'horloge ; jours de séance gardés dans l'ordre (`seance.dart`). Journal monotone : rien ne change. Refus
   récents de l'adhérence comptés au jour versé (`_proposition`).
 - **Excentriques** (`remplacants.dart`, `koachExcentrique`, `koachBorneExcentrique`, `koachExcentriqueRepsMax`) :
   plage de départ d'un remplaçant de descente seule jamais mesuré bornée à 4-5 répétitions (a priori, plage écrite
-  gardée, négatif lesté ; proposition et ligne servie).
+  gardée, négatif lesté ; un bas déjà sous 4 gardé ; proposition et ligne servie).
 - **Paramètres** : asset `assets/koach/koach_params_1_0_10.json` (`1.0.10-ref.1`, 345 clés, une nouvelle, aucune
   valeur changée, SHA-256 `4430580d251a1e3b5f55a1d9dc520e8730ca709d3a68dc0e5464eeb9ae2c8175`). Fiches inchangées.
 - **Tests** : `test/koach_km8_test.dart`, fixture `test/fixtures/km8/km8.json` ; fixtures de parité régénérées.
