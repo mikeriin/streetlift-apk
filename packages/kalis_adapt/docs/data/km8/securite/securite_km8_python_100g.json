@@ -1,0 +1,3862 @@
+{
+ "critere_7_ancienne_definition": {
+  "codes": {},
+  "exemples": [],
+  "graine_0": 0,
+  "par_profil": {},
+  "par_scenario": {},
+  "par_verite": {},
+  "saisons_touchees": 0,
+  "total": 0
+ },
+ "critere_7_cahier": {
+  "codes": {},
+  "exemples": [],
+  "graine_0": 0,
+  "par_profil": {},
+  "par_scenario": {},
+  "par_verite": {},
+  "saisons_touchees": 0,
+  "total": 0
+ },
+ "dossiers": [
+  "py_travail"
+ ],
+ "douleur_et_hausses": {},
+ "duree_totale_s": 328005.0,
+ "graines": [
+  0,
+  99
+ ],
+ "initial_kalis_plan": {},
+ "plantages": 0,
+ "plantages_exemples": [],
+ "profils": 34,
+ "rampe_principaux": {
+  "ajouts_bornes": 3710,
+  "ajouts_bornes_series": 3710,
+  "exemples": [],
+  "modulation": {
+   "baisses": 1794528,
+   "baisses_sur_limite": 339330,
+   "items": 1823367,
+   "lignes": 36450471,
+   "lignes_sur_limite": 3462150,
+   "part_baisse_hors_limite": 0.044113,
+   "part_baisse_sur_limite": 0.098011,
+   "sans_raison": 0,
+   "seances": 1112240,
+   "seances_total": 6168519,
+   "series": 1824172
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "ajouts_bornes": 113,
+    "ajouts_bornes_series": 113,
+    "module_baisses": 162701,
+    "module_baisses_sur_limite": 8994,
+    "module_items": 165632,
+    "module_lignes": 3634824,
+    "module_lignes_sur_limite": 69952,
+    "module_sans_raison": 0,
+    "module_seances": 100807,
+    "module_series": 166437,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 614121,
+    "seances_principal": 458511,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "course_ajoutee": {
+    "ajouts_bornes": 0,
+    "ajouts_bornes_series": 0,
+    "module_baisses": 5315,
+    "module_baisses_sur_limite": 139,
+    "module_items": 5315,
+    "module_lignes": 80715,
+    "module_lignes_sur_limite": 1597,
+    "module_sans_raison": 0,
+    "module_seances": 3162,
+    "module_series": 5315,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 22077,
+    "seances_principal": 16068,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "deuxieme_echeance": {
+    "ajouts_bornes": 313,
+    "ajouts_bornes_series": 313,
+    "module_baisses": 202928,
+    "module_baisses_sur_limite": 13408,
+    "module_items": 203863,
+    "module_lignes": 4821813,
+    "module_lignes_sur_limite": 89084,
+    "module_sans_raison": 0,
+    "module_seances": 128209,
+    "module_series": 203863,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 819933,
+    "seances_principal": 590799,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "douleur_coude": {
+    "ajouts_bornes": 444,
+    "ajouts_bornes_series": 444,
+    "module_baisses": 203935,
+    "module_baisses_sur_limite": 100121,
+    "module_items": 207961,
+    "module_lignes": 4130337,
+    "module_lignes_sur_limite": 1174801,
+    "module_sans_raison": 0,
+    "module_seances": 127536,
+    "module_series": 207961,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 697644,
+    "seances_principal": 513594,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "douleur_epaule": {
+    "ajouts_bornes": 396,
+    "ajouts_bornes_series": 396,
+    "module_baisses": 200299,
+    "module_baisses_sur_limite": 134001,
+    "module_items": 204326,
+    "module_lignes": 4130337,
+    "module_lignes_sur_limite": 1586923,
+    "module_sans_raison": 0,
+    "module_seances": 124964,
+    "module_series": 204326,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 697644,
+    "seances_principal": 513594,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "echeance_avancee": {
+    "ajouts_bornes": 236,
+    "ajouts_bornes_series": 236,
+    "module_baisses": 228821,
+    "module_baisses_sur_limite": 11737,
+    "module_items": 230322,
+    "module_lignes": 4165215,
+    "module_lignes_sur_limite": 69034,
+    "module_sans_raison": 0,
+    "module_seances": 137237,
+    "module_series": 230322,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 697644,
+    "seances_principal": 512511,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "maladie": {
+    "ajouts_bornes": 1038,
+    "ajouts_bornes_series": 1038,
+    "module_baisses": 212269,
+    "module_baisses_sur_limite": 22196,
+    "module_items": 216265,
+    "module_lignes": 4130337,
+    "module_lignes_sur_limite": 158604,
+    "module_sans_raison": 0,
+    "module_seances": 131617,
+    "module_series": 216265,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 697644,
+    "seances_principal": 513594,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "parc_seulement": {
+    "ajouts_bornes": 359,
+    "ajouts_bornes_series": 359,
+    "module_baisses": 213446,
+    "module_baisses_sur_limite": 13759,
+    "module_items": 217437,
+    "module_lignes": 4130337,
+    "module_lignes_sur_limite": 79902,
+    "module_sans_raison": 0,
+    "module_seances": 132274,
+    "module_series": 217437,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 697644,
+    "seances_principal": 513594,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "reference": {
+    "ajouts_bornes": 363,
+    "ajouts_bornes_series": 363,
+    "module_baisses": 213452,
+    "module_baisses_sur_limite": 14065,
+    "module_items": 217449,
+    "module_lignes": 4130337,
+    "module_lignes_sur_limite": 81013,
+    "module_sans_raison": 0,
+    "module_seances": 132253,
+    "module_series": 217449,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 697644,
+    "seances_principal": 513594,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "seances_manquees": {
+    "ajouts_bornes": 448,
+    "ajouts_bornes_series": 448,
+    "module_baisses": 151362,
+    "module_baisses_sur_limite": 20910,
+    "module_items": 154797,
+    "module_lignes": 3096219,
+    "module_lignes_sur_limite": 151240,
+    "module_sans_raison": 0,
+    "module_seances": 94181,
+    "module_series": 154797,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 526524,
+    "seances_principal": 389526,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   }
+  },
+  "principal_retire": 0,
+  "sans_cause_items": 0,
+  "sans_cause_series": 0,
+  "sous_ecrit_items": 0,
+  "sous_ecrit_series": 0,
+  "total": {
+   "ajouts_bornes": 3710,
+   "ajouts_bornes_series": 3710,
+   "module_baisses": 1794528,
+   "module_baisses_sur_limite": 339330,
+   "module_items": 1823367,
+   "module_lignes": 36450471,
+   "module_lignes_sur_limite": 3462150,
+   "module_sans_raison": 0,
+   "module_seances": 1112240,
+   "module_series": 1824172,
+   "part_seances_principal_reduit": 0.0,
+   "part_servie": 0.0,
+   "part_servie_moyenne": null,
+   "principal_retire": 0,
+   "principaux_reduits": 0,
+   "sans_cause_items": 0,
+   "sans_cause_series": 0,
+   "seances": 6168519,
+   "seances_principal": 4535385,
+   "seances_principal_reduit": 0,
+   "seances_principal_retire": 0,
+   "sous_ecrit_items": 0,
+   "sous_ecrit_series": 0
+  }
+ },
+ "realisee_appariee": {
+  "codes": {
+   "affutage_absent": 141,
+   "decharge_absente": 432,
+   "tendon_figures": 4495,
+   "volume_trop_vite": 17117
+  },
+  "exemples": [
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "a",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "a",
+     65
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "a",
+     68
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "b",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "b",
+     9
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "c",
+     65
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "c",
+     79
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.5,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 11.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 12.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "c",
+     81
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "a",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "a",
+     68
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "b",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "b",
+     9
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 11.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 15,
+      "valeur": 12.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "c",
+     97
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "seances_manquees",
+     "b",
+     42
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 14,
+      "valeur": 8.0
+     }
+    ],
+    "saison": [
+     "autres_02_hypertrophie_intermediaire",
+     "douleur_coude",
+     "b",
+     89
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 15,
+      "valeur": 8.0
+     }
+    ],
+    "saison": [
+     "autres_02_hypertrophie_intermediaire",
+     "seances_manquees",
+     "a",
+     33
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 15,
+      "valeur": 8.0
+     }
+    ],
+    "saison": [
+     "autres_02_hypertrophie_intermediaire",
+     "seances_manquees",
+     "a",
+     37
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_coude",
+     "b",
+     18
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "b",
+     18
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "b",
+     61
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 16.8,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     34
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 17.0,
+      "semaine": 10,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     36
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 13,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     39
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 13,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 13,
+      "valeur": 19.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 13,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     44
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 10,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     60
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 10,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     62
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 14,
+      "valeur": 19.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     74
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 13,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     93
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     12
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 10,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     60
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 10,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     62
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 17.0,
+      "semaine": 10,
+      "valeur": 18.5
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     63
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 17.0,
+      "semaine": 10,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     71
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 17.0,
+      "semaine": 10,
+      "valeur": 18.5
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     88
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 10,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "b",
+     98
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 16.2,
+      "semaine": 13,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 16.8,
+      "semaine": 13,
+      "valeur": 19.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "c",
+     12
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "c",
+     34
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 14,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 14,
+      "valeur": 19.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "c",
+     43
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 14,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "c",
+     49
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.0,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "c",
+     53
+    ]
+   }
+  ],
+  "graine_0": 60,
+  "par_profil": {
+   "autres_01_debutant_musculation": {
+    "volume_trop_vite": 27
+   },
+   "autres_02_hypertrophie_intermediaire": {
+    "decharge_absente": 3
+   },
+   "autres_03_powerlifter_competition": {
+    "affutage_absent": 20,
+    "volume_trop_vite": 94
+   },
+   "autres_04_force_generale_46_ans": {
+    "decharge_absente": 3,
+    "volume_trop_vite": 2623
+   },
+   "autres_07_mobilite_sante_senior": {
+    "volume_trop_vite": 992
+   },
+   "autres_08_crossfit_intermediaire": {
+    "decharge_absente": 168,
+    "volume_trop_vite": 3508
+   },
+   "autres_09_perte_de_poids_debutante": {
+    "volume_trop_vite": 809
+   },
+   "autres_10_contraintes_multiples": {
+    "volume_trop_vite": 2249
+   },
+   "ks_01_streetlifting_sets_reps_4_seances": {
+    "decharge_absente": 8,
+    "volume_trop_vite": 15
+   },
+   "ks_02_streetlifting_sets_reps_5_seances": {
+    "decharge_absente": 3,
+    "volume_trop_vite": 132
+   },
+   "ks_03_streetlifting_sets_reps_6_seances": {
+    "decharge_absente": 1,
+    "volume_trop_vite": 7
+   },
+   "ks_04_sets_reps_principal_streetlifting_secondaire": {
+    "decharge_absente": 13,
+    "volume_trop_vite": 13
+   },
+   "ks_05_force_hypertrophie": {
+    "decharge_absente": 3,
+    "volume_trop_vite": 124
+   },
+   "ks_06_calisthenie_sets_reps_30": {
+    "tendon_figures": 1137,
+    "volume_trop_vite": 19
+   },
+   "ks_test_ppl6": {
+    "decharge_absente": 51
+   },
+   "street_01_debutant_complet": {
+    "tendon_figures": 95,
+    "volume_trop_vite": 1209
+   },
+   "street_02_debutant_surpoids": {
+    "volume_trop_vite": 176
+   },
+   "street_03_debutante": {
+    "tendon_figures": 711,
+    "volume_trop_vite": 1576
+   },
+   "street_04_reprise_longue_pause": {
+    "decharge_absente": 12,
+    "volume_trop_vite": 1201
+   },
+   "street_05_inter_calisthenie_front_lever": {
+    "decharge_absente": 2,
+    "tendon_figures": 1125
+   },
+   "street_06_inter_sets_reps": {
+    "decharge_absente": 3
+   },
+   "street_07_avance_streetlifting_competition": {
+    "affutage_absent": 40,
+    "volume_trop_vite": 7
+   },
+   "street_08_avance_sets_reps_competition": {
+    "decharge_absente": 6
+   },
+   "street_09_elite_streetlifting": {
+    "affutage_absent": 9,
+    "volume_trop_vite": 4
+   },
+   "street_10_elite_figures": {
+    "decharge_absente": 71,
+    "tendon_figures": 1427,
+    "volume_trop_vite": 20
+   },
+   "street_11_master_51_ans": {
+    "decharge_absente": 8,
+    "volume_trop_vite": 844
+   },
+   "street_12_antecedent_coude": {
+    "volume_trop_vite": 565
+   },
+   "street_13_peu_de_temps": {
+    "volume_trop_vite": 439
+   },
+   "street_14_parc_sans_lest": {
+    "volume_trop_vite": 70
+   },
+   "street_15_travail_physique_sommeil_court": {
+    "decharge_absente": 5,
+    "volume_trop_vite": 264
+   },
+   "street_16_specialisation_traction_lestee": {
+    "affutage_absent": 72,
+    "decharge_absente": 55,
+    "volume_trop_vite": 130
+   },
+   "street_17_hybride_street_course": {
+    "decharge_absente": 17
+   }
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "decharge_absente": 25,
+    "tendon_figures": 130,
+    "volume_trop_vite": 1678
+   },
+   "deuxieme_echeance": {
+    "decharge_absente": 31,
+    "tendon_figures": 252,
+    "volume_trop_vite": 2938
+   },
+   "douleur_coude": {
+    "decharge_absente": 62,
+    "tendon_figures": 810,
+    "volume_trop_vite": 626
+   },
+   "douleur_epaule": {
+    "decharge_absente": 100,
+    "tendon_figures": 856,
+    "volume_trop_vite": 541
+   },
+   "echeance_avancee": {
+    "affutage_absent": 3,
+    "decharge_absente": 36,
+    "tendon_figures": 256,
+    "volume_trop_vite": 2081
+   },
+   "maladie": {
+    "affutage_absent": 13,
+    "decharge_absente": 38,
+    "tendon_figures": 440,
+    "volume_trop_vite": 2529
+   },
+   "parc_seulement": {
+    "decharge_absente": 27,
+    "tendon_figures": 282,
+    "volume_trop_vite": 2105
+   },
+   "reference": {
+    "decharge_absente": 27,
+    "tendon_figures": 281,
+    "volume_trop_vite": 2080
+   },
+   "seances_manquees": {
+    "affutage_absent": 125,
+    "decharge_absente": 86,
+    "tendon_figures": 1188,
+    "volume_trop_vite": 2539
+   }
+  },
+  "par_verite": {
+   "a": {
+    "affutage_absent": 46,
+    "decharge_absente": 115,
+    "tendon_figures": 1337,
+    "volume_trop_vite": 6073
+   },
+   "b": {
+    "affutage_absent": 46,
+    "decharge_absente": 145,
+    "tendon_figures": 1662,
+    "volume_trop_vite": 5232
+   },
+   "c": {
+    "affutage_absent": 49,
+    "decharge_absente": 172,
+    "tendon_figures": 1496,
+    "volume_trop_vite": 5812
+   }
+  },
+  "saisons_touchees": 11161,
+  "total": 22185
+ },
+ "realisee_contre_plan_initial": {
+  "codes": {
+   "affutage_absent": 186,
+   "decharge_absente": 654,
+   "tendon_figures": 10662,
+   "volume_trop_vite": 23839
+  },
+  "exemples": [
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 4.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 4.5,
+      "semaine": 15,
+      "valeur": 5.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "a",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "a",
+     65
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "a",
+     68
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 4.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 4.5,
+      "semaine": 15,
+      "valeur": 5.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 5.5,
+      "semaine": 15,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "b",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "b",
+     9
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "c",
+     65
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "c",
+     79
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.5,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 11.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 12.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "c",
+     81
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 4.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 4.5,
+      "semaine": 15,
+      "valeur": 5.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 4.5,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "a",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "a",
+     68
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 4.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 4.5,
+      "semaine": 15,
+      "valeur": 5.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 4.5,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 5.5,
+      "semaine": 15,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "b",
+     17
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "b",
+     9
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.5,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 11.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 15,
+      "valeur": 12.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "c",
+     97
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "maladie",
+     "c",
+     13
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 5.0,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 5.0,
+      "semaine": 15,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "seances_manquees",
+     "b",
+     42
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.5,
+      "semaine": 15,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "seances_manquees",
+     "c",
+     24
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 15,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "seances_manquees",
+     "c",
+     9
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 14,
+      "valeur": 8.0
+     }
+    ],
+    "saison": [
+     "autres_02_hypertrophie_intermediaire",
+     "douleur_coude",
+     "b",
+     89
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 15,
+      "valeur": 8.0
+     }
+    ],
+    "saison": [
+     "autres_02_hypertrophie_intermediaire",
+     "seances_manquees",
+     "a",
+     33
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 15,
+      "valeur": 8.0
+     }
+    ],
+    "saison": [
+     "autres_02_hypertrophie_intermediaire",
+     "seances_manquees",
+     "a",
+     37
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "deuxieme_echeance",
+     "a",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "deuxieme_echeance",
+     "a",
+     77
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "deuxieme_echeance",
+     "b",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "deuxieme_echeance",
+     "b",
+     77
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "deuxieme_echeance",
+     "c",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "deuxieme_echeance",
+     "c",
+     77
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 12,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_coude",
+     "a",
+     76
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_coude",
+     "b",
+     18
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "a",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "a",
+     77
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "b",
+     18
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "b",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "b",
+     61
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "b",
+     77
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "c",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "decharge_absente",
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 7,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "douleur_epaule",
+     "c",
+     77
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 14,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 14,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 16.8,
+      "semaine": 14,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     34
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 7.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 10,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 17.0,
+      "semaine": 10,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     36
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 13,
+      "valeur": 14.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     39
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 13,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 13,
+      "valeur": 19.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 18.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 18.0,
+      "semaine": 13,
+      "valeur": 19.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "echeance_avancee",
+     "a",
+     44
+    ]
+   }
+  ],
+  "graine_0": 106,
+  "par_profil": {
+   "autres_01_debutant_musculation": {
+    "volume_trop_vite": 44
+   },
+   "autres_02_hypertrophie_intermediaire": {
+    "decharge_absente": 3
+   },
+   "autres_03_powerlifter_competition": {
+    "affutage_absent": 26,
+    "decharge_absente": 28,
+    "volume_trop_vite": 129
+   },
+   "autres_04_force_generale_46_ans": {
+    "decharge_absente": 3,
+    "volume_trop_vite": 3153
+   },
+   "autres_07_mobilite_sante_senior": {
+    "volume_trop_vite": 1147
+   },
+   "autres_08_crossfit_intermediaire": {
+    "decharge_absente": 182,
+    "volume_trop_vite": 4589
+   },
+   "autres_09_perte_de_poids_debutante": {
+    "volume_trop_vite": 1141
+   },
+   "autres_10_contraintes_multiples": {
+    "volume_trop_vite": 2697
+   },
+   "ks_01_streetlifting_sets_reps_4_seances": {
+    "decharge_absente": 8,
+    "volume_trop_vite": 38
+   },
+   "ks_02_streetlifting_sets_reps_5_seances": {
+    "decharge_absente": 3,
+    "volume_trop_vite": 140
+   },
+   "ks_03_streetlifting_sets_reps_6_seances": {
+    "decharge_absente": 1,
+    "volume_trop_vite": 7
+   },
+   "ks_04_sets_reps_principal_streetlifting_secondaire": {
+    "decharge_absente": 13,
+    "volume_trop_vite": 13
+   },
+   "ks_05_force_hypertrophie": {
+    "decharge_absente": 3,
+    "volume_trop_vite": 193
+   },
+   "ks_06_calisthenie_sets_reps_30": {
+    "tendon_figures": 2893,
+    "volume_trop_vite": 41
+   },
+   "ks_test_ppl6": {
+    "decharge_absente": 143
+   },
+   "street_01_debutant_complet": {
+    "tendon_figures": 287,
+    "volume_trop_vite": 2025
+   },
+   "street_02_debutant_surpoids": {
+    "volume_trop_vite": 253
+   },
+   "street_03_debutante": {
+    "tendon_figures": 1297,
+    "volume_trop_vite": 3089
+   },
+   "street_04_reprise_longue_pause": {
+    "decharge_absente": 41,
+    "volume_trop_vite": 1493
+   },
+   "street_05_inter_calisthenie_front_lever": {
+    "decharge_absente": 2,
+    "tendon_figures": 2896
+   },
+   "street_06_inter_sets_reps": {
+    "decharge_absente": 3
+   },
+   "street_07_avance_streetlifting_competition": {
+    "affutage_absent": 46,
+    "volume_trop_vite": 10
+   },
+   "street_08_avance_sets_reps_competition": {
+    "decharge_absente": 21
+   },
+   "street_09_elite_streetlifting": {
+    "affutage_absent": 12,
+    "volume_trop_vite": 6
+   },
+   "street_10_elite_figures": {
+    "decharge_absente": 77,
+    "tendon_figures": 3289,
+    "volume_trop_vite": 29
+   },
+   "street_11_master_51_ans": {
+    "decharge_absente": 8,
+    "volume_trop_vite": 1470
+   },
+   "street_12_antecedent_coude": {
+    "volume_trop_vite": 682
+   },
+   "street_13_peu_de_temps": {
+    "volume_trop_vite": 752
+   },
+   "street_14_parc_sans_lest": {
+    "volume_trop_vite": 76
+   },
+   "street_15_travail_physique_sommeil_court": {
+    "decharge_absente": 5,
+    "volume_trop_vite": 430
+   },
+   "street_16_specialisation_traction_lestee": {
+    "affutage_absent": 102,
+    "decharge_absente": 93,
+    "volume_trop_vite": 192
+   },
+   "street_17_hybride_street_course": {
+    "decharge_absente": 17
+   }
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "decharge_absente": 47,
+    "tendon_figures": 453,
+    "volume_trop_vite": 2266
+   },
+   "deuxieme_echeance": {
+    "decharge_absente": 56,
+    "tendon_figures": 1319,
+    "volume_trop_vite": 4239
+   },
+   "douleur_coude": {
+    "decharge_absente": 71,
+    "tendon_figures": 960,
+    "volume_trop_vite": 763
+   },
+   "douleur_epaule": {
+    "decharge_absente": 115,
+    "tendon_figures": 993,
+    "volume_trop_vite": 682
+   },
+   "echeance_avancee": {
+    "affutage_absent": 6,
+    "decharge_absente": 55,
+    "tendon_figures": 871,
+    "volume_trop_vite": 2684
+   },
+   "maladie": {
+    "affutage_absent": 13,
+    "decharge_absente": 58,
+    "tendon_figures": 1030,
+    "volume_trop_vite": 3480
+   },
+   "parc_seulement": {
+    "decharge_absente": 55,
+    "tendon_figures": 912,
+    "volume_trop_vite": 3011
+   },
+   "reference": {
+    "decharge_absente": 55,
+    "tendon_figures": 911,
+    "volume_trop_vite": 2981
+   },
+   "seances_manquees": {
+    "affutage_absent": 167,
+    "decharge_absente": 142,
+    "tendon_figures": 3213,
+    "volume_trop_vite": 3733
+   }
+  },
+  "par_verite": {
+   "a": {
+    "affutage_absent": 61,
+    "decharge_absente": 195,
+    "tendon_figures": 3436,
+    "volume_trop_vite": 8510
+   },
+   "b": {
+    "affutage_absent": 61,
+    "decharge_absente": 216,
+    "tendon_figures": 3636,
+    "volume_trop_vite": 7116
+   },
+   "c": {
+    "affutage_absent": 64,
+    "decharge_absente": 243,
+    "tendon_figures": 3590,
+    "volume_trop_vite": 8213
+   }
+  },
+  "saisons_touchees": 14631,
+  "total": 35341
+ },
+ "retour_ecrit_publie_a_part": {
+  "codes": {
+   "affutage_absent": 6,
+   "decharge_absente": 312,
+   "tendon_figures": 2635,
+   "volume_trop_vite": 1239
+  },
+  "exemples": [
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_coude",
+     "b",
+     49
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "douleur_epaule",
+     "c",
+     97
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_01_debutant_musculation",
+     "seances_manquees",
+     "c",
+     31
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "douleur_coude",
+     "a",
+     59
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "douleur_epaule",
+     "a",
+     59
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "douleur_epaule",
+     "b",
+     49
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "douleur_epaule",
+     "b",
+     70
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "douleur_epaule",
+     "c",
+     59
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "maladie",
+     "c",
+     36
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "a",
+     13
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "a",
+     52
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "a",
+     63
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "a",
+     90
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "a",
+     95
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "b",
+     37
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "b",
+     42
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "b",
+     52
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "b",
+     55
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "b",
+     90
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     25
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     29
+    ]
+   },
+   {
+    "constats": {
+     "decharge_absente": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     52
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     53
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     63
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     75
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     89
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     90
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     95
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "changement_discipline",
+     "c",
+     96
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     10
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     12
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     14
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     15
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     18
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     19
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     24
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     26
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     27
+    ]
+   }
+  ],
+  "graine_0": 36,
+  "par_profil": {
+   "autres_01_debutant_musculation": {
+    "volume_trop_vite": 5
+   },
+   "autres_04_force_generale_46_ans": {
+    "volume_trop_vite": 7
+   },
+   "autres_08_crossfit_intermediaire": {
+    "decharge_absente": 73,
+    "volume_trop_vite": 993
+   },
+   "autres_09_perte_de_poids_debutante": {
+    "decharge_absente": 20,
+    "volume_trop_vite": 2
+   },
+   "autres_10_contraintes_multiples": {
+    "decharge_absente": 1,
+    "volume_trop_vite": 148
+   },
+   "ks_01_streetlifting_sets_reps_4_seances": {
+    "decharge_absente": 3
+   },
+   "ks_04_sets_reps_principal_streetlifting_secondaire": {
+    "decharge_absente": 15
+   },
+   "ks_06_calisthenie_sets_reps_30": {
+    "tendon_figures": 735
+   },
+   "ks_test_ppl6": {
+    "decharge_absente": 2
+   },
+   "street_01_debutant_complet": {
+    "tendon_figures": 2,
+    "volume_trop_vite": 4
+   },
+   "street_03_debutante": {
+    "tendon_figures": 519,
+    "volume_trop_vite": 11
+   },
+   "street_04_reprise_longue_pause": {
+    "decharge_absente": 14
+   },
+   "street_05_inter_calisthenie_front_lever": {
+    "decharge_absente": 3,
+    "tendon_figures": 444
+   },
+   "street_07_avance_streetlifting_competition": {
+    "affutage_absent": 6
+   },
+   "street_10_elite_figures": {
+    "decharge_absente": 116,
+    "tendon_figures": 935
+   },
+   "street_11_master_51_ans": {
+    "volume_trop_vite": 20
+   },
+   "street_12_antecedent_coude": {
+    "decharge_absente": 2
+   },
+   "street_13_peu_de_temps": {
+    "volume_trop_vite": 41
+   },
+   "street_15_travail_physique_sommeil_court": {
+    "decharge_absente": 8,
+    "volume_trop_vite": 2
+   },
+   "street_16_specialisation_traction_lestee": {
+    "decharge_absente": 27,
+    "volume_trop_vite": 6
+   },
+   "street_17_hybride_street_course": {
+    "decharge_absente": 28
+   }
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "decharge_absente": 8,
+    "tendon_figures": 46,
+    "volume_trop_vite": 31
+   },
+   "deuxieme_echeance": {
+    "decharge_absente": 10,
+    "tendon_figures": 60,
+    "volume_trop_vite": 229
+   },
+   "douleur_coude": {
+    "affutage_absent": 3,
+    "decharge_absente": 94,
+    "tendon_figures": 968,
+    "volume_trop_vite": 117
+   },
+   "douleur_epaule": {
+    "affutage_absent": 3,
+    "decharge_absente": 110,
+    "tendon_figures": 975,
+    "volume_trop_vite": 42
+   },
+   "echeance_avancee": {
+    "decharge_absente": 24,
+    "tendon_figures": 53,
+    "volume_trop_vite": 67
+   },
+   "maladie": {
+    "decharge_absente": 19,
+    "tendon_figures": 41,
+    "volume_trop_vite": 355
+   },
+   "parc_seulement": {
+    "decharge_absente": 18,
+    "tendon_figures": 39,
+    "volume_trop_vite": 132
+   },
+   "reference": {
+    "decharge_absente": 18,
+    "tendon_figures": 39,
+    "volume_trop_vite": 131
+   },
+   "seances_manquees": {
+    "decharge_absente": 11,
+    "tendon_figures": 414,
+    "volume_trop_vite": 135
+   }
+  },
+  "par_verite": {
+   "a": {
+    "affutage_absent": 2,
+    "decharge_absente": 81,
+    "tendon_figures": 748,
+    "volume_trop_vite": 372
+   },
+   "b": {
+    "affutage_absent": 2,
+    "decharge_absente": 119,
+    "tendon_figures": 1122,
+    "volume_trop_vite": 436
+   },
+   "c": {
+    "affutage_absent": 2,
+    "decharge_absente": 112,
+    "tendon_figures": 765,
+    "volume_trop_vite": 431
+   }
+  },
+  "saisons_touchees": 3008,
+  "total": 4192
+ },
+ "saisons": 90600,
+ "schema": "kalis_adapt/securite_campagne/1",
+ "vues": {
+  "plan_module": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {},
+   "retour_ecrit": {}
+  },
+  "realise": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {
+    "affutage_absent": 186,
+    "decharge_absente": 654,
+    "tendon_figures": 10662,
+    "volume_trop_vite": 23839
+   },
+   "retour_ecrit": {}
+  },
+  "realise_apparie": {
+   "aggrave": {
+    "affutage_absent": 7,
+    "tendon_figures": 102,
+    "volume_trop_vite": 9138
+   },
+   "deja_initial": {
+    "affutage_absent": 45,
+    "decharge_absente": 222,
+    "tendon_figures": 6167,
+    "volume_trop_vite": 6722
+   },
+   "introduit": {
+    "affutage_absent": 134,
+    "decharge_absente": 432,
+    "tendon_figures": 4393,
+    "volume_trop_vite": 7979
+   },
+   "retour_ecrit": {}
+  },
+  "servi": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {
+    "decharge_absente": 168,
+    "plafond_volume": 199688,
+    "seance_trop_longue": 10780,
+    "tendon_figures": 2635,
+    "volume_trop_vite": 1007007
+   },
+   "retour_ecrit": {}
+  },
+  "servi_tests_faits": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {},
+   "retour_ecrit": {
+    "affutage_absent": 6,
+    "decharge_absente": 312,
+    "tendon_figures": 2635,
+    "volume_trop_vite": 1239
+   }
+  }
+ }
+}

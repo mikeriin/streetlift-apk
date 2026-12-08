@@ -1,0 +1,23 @@
+{
+ "biais_prevu_moins_observe_p_10_pct_ou_plus": {
+  "ic90_par_grappes": [
+   -0.047464,
+   0.123506
+  ],
+  "valeur": 0.036356
+ },
+ "cas": 1662,
+ "cas_p_10_pct_ou_plus": 489,
+ "ecart_max_observe": 0.091352,
+ "grappes": 96,
+ "grappes_a_issue_mixte": 17,
+ "grappes_avec_p_10_pct_ou_plus": 51,
+ "modele_parfait_issues_liees": {
+  "mediane": 0.205317,
+  "part_au_moins_l_observe": 0.9765,
+  "part_sous_5_points": 0.0,
+  "q10": 0.128017,
+  "q90": 0.311525,
+  "tirages": 2000
+ }
+}
