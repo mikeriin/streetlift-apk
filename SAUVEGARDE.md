@@ -17,7 +17,7 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
   aux longues séries (rang 4+ : 92 % de notes ouvertes prévues contre 42 % observées) ; BP sort de sa borne.
 - Référence Python (non commitée, dans l'arbre de travail) :
   1. `modele.py` : `mesure.fatigue_intra_selon_note` (fatigue de séance lue sur la note fermée) ;
-  2. `moteur.py` : garde du temps (`Koach.temps`, `_jour_monotone`, `posterior()['temps']`) ;
+  2. `moteur.py` : garde du temps (`Koach.horloge`, `_jour_monotone`, `posterior()['horloge']`) ;
   3. `remplacants.py` : négatifs a priori ≤ 5 répétitions (C17.56.4) ;
   4. params `1.0.10-ref.1` (clé nouvelle, note), `koach/__init__.py`, `tests/test_km5_rampe.py` (version) ;
   5. `tests/test_km8.py` (10 verts).
@@ -26,18 +26,30 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
 - Variantes écartées (J2) : biais/bruit appris des seules séries chargées, projection du biais dans ses
   bornes (pire : 7,1 %), échelle de courbe par exercice 0,30/0,40, pente du bruit des longues séries 0,04.
 
+- Portage Dart fait (dans l'arbre de travail) : `modele.dart`, `moteur.dart`, `remplacants.dart`, asset
+  `koach_params_1_0_10.json` (SHA 4430580d…), `parametres.dart`, versions (kalis_adapt 1.0.9), `koach_km8_test.dart`,
+  fixtures `km8` (`fixtures/generer_km8.py`) ; parité verte en local (km8, km7, parite, km2c2) ; format, analyse OK.
+- Champ de la garde renommé `temps` -> **`horloge`** (collision avec `KoachChrono.temps` du banc, Python et Dart).
+- `banc/acceleration.py` : empreinte lue dans une copie neuve de `koach/numerique.py` (test rouge quand
+  l'accélérateur était déjà branché dans le processus de pytest, run a part 61).
+- Documents : `CHANGEMENTS_1_0_10.md` (brouillon, § A.5 banc à remplir), `CONTRAT_1_0.md` (note du 08/12, en-tête,
+  lignes), `SOURCES.md`, `CHANGELOG.md` 1.0.9, `docs/INTEGRATION_KM3.md` § 14 (pour KB7), `docs/PROPRIETAIRE.md`.
+- `kalis_bench` : `test/km2_adversaire_test.dart` constante `_evaluationPython` recalculée (Koach 1.0.10 Python).
+- Agrégats publiables du critère 10 : `~/Kalis/travail/km8_publier.py` -> `critere10_km8_2026-12-08.json`.
+
 ## En cours
 
-- Run CI a = **48076380337** (claude/ci-cp-a, commit b20016a4, lancé 14:00 UTC ; ne pas relancer s'il tourne ou a fini) : base (paramètres 1.0.9, code du lot) contre 1.0.10, graines 0-9, Python
-  accéléré ; recul d'horloge = saison plantée. Fichiers DEV dans le scratchpad `ci/`, pose par `ci_arbre.sh`.
-- À surveiller : `test_briques_6_7_banc.py::test_maladie_alerte_et_semaine_allegee` rouge en 1.0.10 (fausse
-  alerte au jour 31, maladie non revue) : juger sur les alertes de la campagne avant de décider.
+- Run CI a = **48076380337** (claude/ci-cp-a, commit b20016a4, lancé 14:00 UTC ; ne pas relancer s'il tourne ou a
+  fini) : base (paramètres 1.0.9, code du lot) contre 1.0.10, graines 0-9, Python accéléré ; recul d'horloge =
+  saison plantée. Part 61 (pytest) rouge attendu (fixtures et documents pas à jour dans b20016a4).
+- Mesure locale des briques 6-7 (scratchpad `km8_rupture.py`, 3 graines, avec et sans la clé) pour juger
+  `test_maladie_alerte_et_semaine_allegee` sur des agrégats.
 
 ## Reste à faire
 
-1. Lire le run a ; décider ; `CHANGEMENTS_1_0_10.md`, SOURCES/README ; corriger ou justifier le test maladie.
-2. Portage Dart, parité 1e-9, fixtures (générées sur la CI : libm), asset `koach_params_1_0_10.json`.
-3. Campagne complète CI, parts Python avec `KT_BANC_C=1 PYTHONHASHSEED=0` ; heures-job avant/après.
+1. Lire le run a et la mesure des briques 6-7 ; décider ; finir `CHANGEMENTS_1_0_10.md` ; test maladie.
+2. Régénérer les fixtures sur la CI (Python 3.11, libm) et les reprendre dans l'arbre.
+3. Campagne complète (scripts prêts : scratchpad `ci_final/`, DEV_PARTS 1-34, 41-46, 61-64, 101-150, 151-158).
 4. Relecture indépendante, publication (`moteurs`, `etiquettes/kalis_adapt-v1.0.9`), livraison.
 
 ## Décisions prises

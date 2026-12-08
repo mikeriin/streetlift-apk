@@ -828,3 +828,23 @@ Koach n'en a pas (contrat § 10.2) : c'est un état de l'application, hors du jo
   (plus de ligne « sans cible ») ; afficher `koach.remplacement` ; verser les séries sous l'exercice réel (déjà fait).
 - Limite : `remplacants` ne filtre une zone douloureuse que pour la raison `douleur` ; pour une autre raison un jour de
   douleur active, passer `zones` (le service applique de toute façon la conduite) ou la raison `douleur`.
+
+## 14. Koach 1.0.10 (lot KM8, pour KB7)
+
+- Copier `lib/`, `assets/koach/` et `pubspec.yaml` de `etiquettes/kalis_adapt-v1.0.9` (`kalis_plan` 0.4.3 et
+  `kalis_core` inchangés) ; asset `koach_params_1_0_10.json` à la place de `koach_params_1_0_9.json`
+  (`1.0.10-ref.1`, 345 clés : `mesure.fatigue_intra_selon_note` nouvelle, aucune valeur changée, SHA-256
+  `4430580d251a1e3b5f55a1d9dc520e8730ca709d3a68dc0e5464eeb9ae2c8175`) ; fiches `vecteurs_qualites_v1.json` 1.0.1
+  inchangées ; tests d'empreinte (SHA, 345 clés, version `1.0.10-ref.1`).
+- **Fatigue de séance lue sur la note** : rien à changer à l'appel. Effet attendu : dans une séance, les séries
+  tardives d'un exercice au poids du corps sont prévues plus dures (cibles plus basses, notes ouvertes moins souvent
+  prévues). Le journal existant se rejoue tel quel avec la nouvelle lecture (pas de migration).
+- **Garde du temps du journal** : le moteur ne recule plus son horloge. Un `seance_debut` daté avant le jour le plus
+  avancé déjà vu (fins de semaine versées en avance pendant une coupure, puis reprise au jour civil) est posé à ce
+  jour ; le décalage est gardé pour la suite (`posterior()['horloge']` : `{decalage, reculs, dernier_recul}`). La
+  réparation du journal reste à faire par l'application (jours civils pour `seance_debut`, `semaine_fin` et
+  `seance_manquee`, KJ1 constats 1-2) : avec un journal monotone, `horloge` reste `{0, 0, 0}` ; `reculs > 0` signale un
+  journal à réparer (utile en mode développeur). Aucune raison nouvelle : la reprise après la coupure est dite par
+  `koach.reprise_coupure`.
+- **Excentriques** : la cible de départ d'un remplaçant excentrique jamais mesuré (dips négatifs…) est bornée à 5
+  répétitions (`remplacants`, `depart`) ; rien à changer à l'appel.

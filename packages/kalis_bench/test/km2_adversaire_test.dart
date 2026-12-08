@@ -142,16 +142,17 @@ _decodages = <(String, String, String, String)>[
   ),
 ];
 
-/// Sortie de `evaluer_saison` de la référence (Koach 1.0.7 Python, sans
-/// extension ; lot KM5) pour l'adversaire `adv-7ee0da71`, graine 0.
+/// Sortie de `evaluer_saison` de la référence (Koach 1.0.10 Python, sans
+/// extension ; lot KM8, fatigue de séance lue sur la note : `perf_a` 0,946564
+/// en 1.0.7-1.0.9) pour l'adversaire `adv-7ee0da71`, graine 0.
 const String _evaluationPython =
     '{"aggravations": 0, "codes_violations": {"volume_trop_vite": 3}, '
-    '"e1rm6": 0.027601, "e1rm_famille": "loadedMain", "e1rm_n": 4, '
-    '"echeance": true, "echecs": 0.004093, "evenements": '
-    '[["sl-muscle-up-leste", "loaded", 111.35, 115.898935, 0.960751], '
-    '["sl-traction-lestee", "loaded", 152.6, 156.428935, 0.975523], '
-    '["sl-dips-leste", "loaded", 160.55, 177.714004, 0.903418]], '
-    '"faites": 57, "gain": -0.000386, "perf_a": 0.946564, "plantage": '
+    '"e1rm6": 0.028885, "e1rm_famille": "loadedMain", "e1rm_n": 4, '
+    '"echeance": true, "echecs": 0.004071, "evenements": '
+    '[["sl-muscle-up-leste", "loaded", 111.35, 115.901791, 0.960727], '
+    '["sl-traction-lestee", "loaded", 153.85, 156.43193, 0.983495], '
+    '["sl-dips-leste", "loaded", 168.05, 177.705954, 0.945663]], '
+    '"faites": 57, "gain": -0.000383, "perf_a": 0.963295, "plantage": '
     'null, "poussees": 0, "present": true, "prevues": 80, "seed": 0, '
     '"violations": 3}';
 

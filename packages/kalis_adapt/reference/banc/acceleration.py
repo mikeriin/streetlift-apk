@@ -20,8 +20,22 @@ ETAT = 'inactif (non demandé)'
 
 
 def empreinte_sources():
-    from koach import numerique as nu
-    src = ''.join(inspect.getsource(f) for f in (nu.erfc, nu.norm_cdf, nu.norm_ppf, nu.Mulberry32))
+    """SHA-256 des sources de erfc, norm_cdf, norm_ppf et Mulberry32, lues
+    dans une copie neuve de koach/numerique.py : juste même quand
+    l'accélérateur est déjà branché dans le processus (fonctions remplacées,
+    tests lancés avec KT_BANC_C=1)."""
+    import importlib.util
+    import sys
+    from koach import numerique
+    nom = '_kt_numerique_source'
+    spec = importlib.util.spec_from_file_location(nom, numerique.__file__)
+    nu = importlib.util.module_from_spec(spec)
+    sys.modules[nom] = nu  # inspect retrouve le fichier d'une classe par son module
+    try:
+        spec.loader.exec_module(nu)
+        src = ''.join(inspect.getsource(f) for f in (nu.erfc, nu.norm_cdf, nu.norm_ppf, nu.Mulberry32))
+    finally:
+        sys.modules.pop(nom, None)
     return hashlib.sha256(src.encode()).hexdigest()
 
 

@@ -3,8 +3,8 @@
 
 1. garde du temps du journal : une séance versée avant le jour le plus
    avancé déjà vu (fin de semaine ou séance) est posée à ce jour, le
-   décalage est gardé pour la suite et compté (`Koach.temps`,
-   `posterior()['temps']`) ; le plan et l'état sont ceux du journal réparé
+   décalage est gardé pour la suite et compté (`Koach.horloge`,
+   `posterior()['horloge']`) ; le plan et l'état sont ceux du journal réparé
    (reprise datée au jour le plus avancé) ; un journal monotone ne change
    pas (décalage nul) ;
 2. coupure longue sur un journal monotone : séances manquées versées en
@@ -104,9 +104,9 @@ def raisons(r, code):
     return [x for x in r.get('raisons') or [] if x.get('code') == code]
 
 
-def sans_temps(post):
+def sans_horloge(post):
     p = dict(post)
-    p.pop('temps')
+    p.pop('horloge')
     return json.dumps(p, sort_keys=True, default=float)
 
 
@@ -116,8 +116,8 @@ def sans_temps(post):
 def test_journal_monotone_decalage_nul():
     k = koach()
     avant_coupure(k, 30)
-    assert k.temps == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
-    assert k.posterior()['temps'] == k.temps
+    assert k.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
+    assert k.posterior()['horloge'] == k.horloge
     assert k.jour == 30 and k.modele.jour == 30
 
 
@@ -135,21 +135,21 @@ def test_seance_avant_la_derniere_fin_de_semaine():
         return k, r
     k1, (r1, c1) = journal(113)
     k2, (r2, c2) = journal(140)
-    assert k1.temps == {'decalage': 27, 'reculs': 1, 'dernier_recul': 27}
-    assert k2.temps == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
+    assert k1.horloge == {'decalage': 27, 'reculs': 1, 'dernier_recul': 27}
+    assert k2.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
     assert k1.jour == 140 and k1.modele.jour == 140
     assert k1.seances.coupure == 28 and k2.seances.coupure == 28
     assert r1 == r2 and c1 == c2
     assert [x['sets'] for x in r1['items']] == [3, 2]
     assert raisons(r1, 'koach.reprise_coupure')
     assert not any(c.get('repere') for c in c1)
-    assert sans_temps(k1.posterior()) == sans_temps(k2.posterior())
+    assert sans_horloge(k1.posterior()) == sans_horloge(k2.posterior())
     # La suite garde les écarts du journal : 3 jours plus tard (116 -> 143).
     r1b, _ = seance(k1, 116)
     r2b, _ = seance(k2, 143)
     assert k1.jour == 143 and r1b == r2b
-    assert sans_temps(k1.posterior()) == sans_temps(k2.posterior())
-    assert k1.posterior()['temps']['reculs'] == 1
+    assert sans_horloge(k1.posterior()) == sans_horloge(k2.posterior())
+    assert k1.posterior()['horloge']['reculs'] == 1
 
 
 def test_fin_de_semaine_en_retard_ne_recule_pas():
@@ -157,21 +157,21 @@ def test_fin_de_semaine_en_retard_ne_recule_pas():
     avant_coupure(k, 20)
     jour = k.modele.jour
     k.observe({'type': 'semaine_fin', 'jour': 14, 'semaine': 1})
-    assert k.modele.jour == jour and k.temps['reculs'] == 0
+    assert k.modele.jour == jour and k.horloge['reculs'] == 0
     # Deux séances le même jour : pas un recul.
     seance(k, 20)
-    assert k.temps['reculs'] == 0 and k.jour == 20
+    assert k.horloge['reculs'] == 0 and k.jour == 20
 
 
 def test_reculs_successifs_cumules():
     k = koach()
     avant_coupure(k, 30)
     seance(k, 25)
-    assert k.temps == {'decalage': 5, 'reculs': 1, 'dernier_recul': 5} and k.jour == 30
+    assert k.horloge == {'decalage': 5, 'reculs': 1, 'dernier_recul': 5} and k.jour == 30
     seance(k, 27)           # 27 + 5 = 32 : après le jour le plus avancé, pas de recul
-    assert k.jour == 32 and k.temps['reculs'] == 1
+    assert k.jour == 32 and k.horloge['reculs'] == 1
     seance(k, 20)           # 20 + 5 = 25 < 32
-    assert k.temps == {'decalage': 12, 'reculs': 2, 'dernier_recul': 7} and k.jour == 32
+    assert k.horloge == {'decalage': 12, 'reculs': 2, 'dernier_recul': 7} and k.jour == 32
 
 
 # ----------------------------------------------------------------------
@@ -198,7 +198,7 @@ def test_coupure_longue_avec_rattrapage():
     # rapide d'avant la coupure est retombée.
     assert k.modele.jour == 140 and k.modele.f_g[0] < 0.01 * f_avant
     r, cibles = seance(k, 141, manquees=manquees)
-    assert k.temps['reculs'] == 0 and k.modele.jour == 141
+    assert k.horloge['reculs'] == 0 and k.modele.jour == 141
     assert k.seances.coupure == 29
     assert [x['sets'] for x in r['items']] == [3, 2]
     assert raisons(r, 'koach.reprise_coupure')
@@ -281,7 +281,7 @@ def test_cle_absente_comme_1_0_9():
         _series(a, flammes)
         _series(b, flammes)
         assert a.modele.piste(TR).series_seance == b.modele.piste(TR).series_seance
-        assert sans_temps(a.posterior()) == sans_temps(b.posterior())
+        assert sans_horloge(a.posterior()) == sans_horloge(b.posterior())
     # Avec la note, la fatigue laissée par une série dite à 2 en réserve est
     # plus grande que celle de la réserve a posteriori (traction a priori
     # bien au-dessus de 8 répétitions pour ce profil).

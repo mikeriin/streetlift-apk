@@ -56,9 +56,9 @@ class Koach(object):
         # versée avant le jour le plus avancé déjà vu (séance ou fin de
         # semaine) est posée à ce jour ; le décalage garde ensuite les
         # écarts du journal. Compté (`reculs`, `dernier_recul`) et dit par
-        # `posterior()['temps']`. Journal monotone : décalage nul, rien ne
+        # `posterior()['horloge']`. Journal monotone : décalage nul, rien ne
         # change.
-        self.temps = {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
+        self.horloge = {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
         self.jour_max = None
         self.extensions = []   # modules branchés (planification, adhérence, rupture, dual)
 
@@ -131,12 +131,12 @@ class Koach(object):
         modèle ne reste pas figé et la règle de coupure voit l'écart réel
         depuis la dernière séance. Une fin de semaine en retard ne recule
         jamais l'horloge (`Modele.avancer` l'ignore)."""
-        j = jour + self.temps['decalage']
+        j = jour + self.horloge['decalage']
         if seance and self.jour_max is not None and j < self.jour_max:
             recul = self.jour_max - j
-            self.temps['decalage'] += recul
-            self.temps['reculs'] += 1
-            self.temps['dernier_recul'] = recul
+            self.horloge['decalage'] += recul
+            self.horloge['reculs'] += 1
+            self.horloge['dernier_recul'] = recul
             j = self.jour_max
         if self.jour_max is None or j > self.jour_max:
             self.jour_max = j
@@ -156,7 +156,7 @@ class Koach(object):
             }
         return {
             'jour': m.jour,
-            'temps': dict(self.temps),
+            'horloge': dict(self.horloge),
             'qualites': [m.m[TH + q] for q in range(NQ)],
             'qualites_sd': [math.sqrt(max(m.P[TH + q, TH + q], 0.0)) for q in range(NQ)],
             'reponse': m.m[RHO], 'reponse_sd': math.sqrt(max(m.P[RHO, RHO], 0.0)),

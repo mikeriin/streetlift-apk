@@ -83,9 +83,12 @@ EXCENTRIQUE_REPS_MAX = 5.0
 
 
 def excentrique(ex_id):
-    """Exercice de descente seule (négatif, excentrique lente), lu sur son
-    identifiant (le catalogue n'a pas d'autre marque)."""
-    return 'negatif' in ex_id or 'excentrique' in ex_id
+    """Exercice de descente seule (négatif ou négative, excentrique lente),
+    lu sur son identifiant : les fiches de qualités n'ont pas le mode de
+    contraction du catalogue, et `item_remplace` ne lit que les fiches. La
+    règle rend les 21 exercices `contractionMode: eccentric` du catalogue
+    sauf le depth drop (réception de saut), et aucun autre (testé)."""
+    return 'negati' in ex_id or 'excentrique' in ex_id
 
 NOMS_MATERIEL_MAX = 3
 
