@@ -130,6 +130,21 @@ class Koach {
   int jour = 0;
   final List<Extension> extensions = [];
 
+  /// 1.0.10 (KM8) : garde du temps du journal. Le moteur garde une horloge
+  /// interne monotone : jour versé + `decalage`. Une séance versée avant le
+  /// jour le plus avancé déjà vu (séance ou fin de semaine) est posée à ce
+  /// jour ; le décalage garde ensuite les écarts du journal. Compté
+  /// (`reculs`, `dernier_recul`) et dit par `posterior()['horloge']`. Journal
+  /// monotone : décalage nul, rien ne change.
+  final Map<String, int> horloge = {
+    'decalage': 0,
+    'reculs': 0,
+    'dernier_recul': 0,
+  };
+
+  /// Jour interne le plus avancé déjà vu (séance ou fin de semaine).
+  int? jourMax;
+
   /// Contexte de la dernière séance ouverte (crochets de la façade).
   ContexteSeance contexteSeance = ContexteSeance();
 
@@ -167,7 +182,7 @@ class Koach {
     final typ = e['type'];
     final m = modele;
     if (typ == 'seance_debut') {
-      jour = ent(e['jour']);
+      jour = _jourMonotone(ent(e['jour']), true);
       garde.avancer(jour);
       final bilan = jmOu(e['bilan']);
       if (bilan != null && bilan['pains'] != null) {
@@ -204,7 +219,7 @@ class Koach {
         x.seanceManquee(this, e);
       }
     } else if (typ == 'semaine_fin') {
-      m.avancer(ent(e['jour']));
+      m.avancer(_jourMonotone(ent(e['jour']), false));
       final ligne = m.finSemaine();
       for (final x in extensions) {
         x.finSemaine(this, ligne, e);
@@ -254,6 +269,28 @@ class Koach {
   }
 
   /// L'a posteriori lisible (§ 3.4).
+  /// Jour interne d'un événement daté (1.0.10, KM8) : [jourVerse] +
+  /// décalage. Une séance ([seance] vrai) antérieure au jour le plus avancé
+  /// déjà vu est posée à ce jour (recul compté, décalage accru d'autant) : le
+  /// modèle ne reste pas figé et la règle de coupure voit l'écart réel depuis
+  /// la dernière séance. Une fin de semaine en retard ne recule jamais
+  /// l'horloge (`Modele.avancer` l'ignore).
+  int _jourMonotone(int jourVerse, bool seance) {
+    var j = jourVerse + horloge['decalage']!;
+    final max0 = jourMax;
+    if (seance && max0 != null && j < max0) {
+      final recul = max0 - j;
+      horloge['decalage'] = horloge['decalage']! + recul;
+      horloge['reculs'] = horloge['reculs']! + 1;
+      horloge['dernier_recul'] = recul;
+      j = max0;
+    }
+    if (jourMax == null || j > jourMax!) {
+      jourMax = j;
+    }
+    return j;
+  }
+
   Json posterior() {
     final m = modele;
     final exercices = <String, Object?>{};
@@ -278,6 +315,7 @@ class Koach {
 
     return <String, Object?>{
       'jour': m.jour,
+      'horloge': Map<String, Object?>.of(horloge),
       'qualites': [for (var q = 0; q < nq; q++) m.m[th + q]],
       'qualites_sd': [for (var q = 0; q < nq; q++) sdDe(th + q)],
       'reponse': m.m[rho],

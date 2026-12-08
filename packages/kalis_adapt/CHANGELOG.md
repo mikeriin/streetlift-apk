@@ -1,5 +1,24 @@
 # Journal des versions de kalis_adapt
 
+## 1.0.9
+
+Lot KM8 (DECISIONS_CP.md C17.57) : **Koach 1.0.10** (référence Python et portage Dart dans le même lot,
+`reference/CHANGEMENTS_1_0_10.md`) — recalage sur la mesure du journal réel (KJ1, critère 10 jugé sur J2). API et
+schéma du journal inchangés ; `posterior()` gagne la clé `horloge`.
+
+- **Fatigue de séance lue sur la note fermée** (`modele.dart`, `_serieForce`) : clé nouvelle
+  `mesure.fatigue_intra_selon_note` (vraie) ; une série notée réussie à note fermée laisse dans la séance la fatigue de
+  sa réserve vraie (`rirVrai(centre)`), au lieu de la réserve a posteriori qui restait près de la prévision quand la
+  note est bruitée (longues séries au poids du corps : fatigue de séance ni vue ni apprise).
+- **Garde du temps du journal** (`moteur.dart`, `horloge`, `jourMax`) : un `seance_debut` antérieur au jour le plus
+  avancé déjà vu est posé à ce jour (recul compté, décalage gardé) ; une `semaine_fin` en retard ne recule jamais
+  l'horloge. Journal monotone : rien ne change.
+- **Excentriques** (`remplacants.dart`, `koachExcentrique`, `koachExcentriqueRepsMax`) : cible de départ a priori
+  d'un exercice de descente seule bornée à 5 répétitions (dips négatifs : 4-5).
+- **Paramètres** : asset `assets/koach/koach_params_1_0_10.json` (`1.0.10-ref.1`, 345 clés, une nouvelle, aucune
+  valeur changée, SHA-256 `4430580d251a1e3b5f55a1d9dc520e8730ca709d3a68dc0e5464eeb9ae2c8175`). Fiches inchangées.
+- **Tests** : `test/koach_km8_test.dart`, fixture `test/fixtures/km8/km8.json` ; fixtures de parité régénérées.
+
 ## 1.0.8
 
 Lot KM7 (DECISIONS_CP.md C17.54) : **Koach 1.0.9** (référence Python et portage Dart dans le même lot,

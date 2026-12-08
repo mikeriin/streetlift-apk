@@ -54,6 +54,21 @@ const int _parEtiquette = 3;
 const int _limite = 8;
 const double _penaliteProfondeur = 0.08;
 const double _partBas = 0.8;
+
+/// 1.0.10 (KM8, C17.56.4) : cible de départ a priori (sans historique) d'un
+/// exercice excentrique (négatif, excentrique lente) : au plus 5
+/// répétitions. Les qualités apprises le disent « facile » (difficulté
+/// basse) et prévoyaient 24 à 30 répétitions de dips négatifs ; une descente
+/// lente se prescrit par séries de 3 à 5 (choix raisonné, C17.57).
+const double koachExcentriqueRepsMax = 5.0;
+
+/// Exercice de descente seule (négatif ou négative, excentrique lente), lu
+/// sur son identifiant : les fiches de qualités n'ont pas le mode de
+/// contraction du catalogue, et l'item remplacé ne lit que les fiches. La
+/// règle rend les 21 exercices `contractionMode: eccentric` du catalogue
+/// sauf le depth drop (réception de saut), et aucun autre (testé).
+bool koachExcentrique(String exId) =>
+    exId.contains('negati') || exId.contains('excentrique');
 const int _nomsMaterielMax = 3;
 
 String _qualiteR(Json i) {
@@ -493,6 +508,9 @@ Json koachDepart(
     var prevu = s.repsPrevues(cId, null, rir)!;
     if (t.mesures == 0) {
       prevu *= math.exp(-0.5 * m.capaciteDuJour(cId)!.$2);
+      if (koachExcentrique(cId) && prevu > koachExcentriqueRepsMax) {
+        prevu = koachExcentriqueRepsMax;
+      }
     }
     final (b, h) = koachPlageConvertie(math.min(math.max(prevu, 1.0), 30.0));
     out['source'] = t.mesures > 0 ? 'historique' : 'a_priori';

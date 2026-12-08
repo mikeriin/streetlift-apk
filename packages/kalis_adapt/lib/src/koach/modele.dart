@@ -1763,7 +1763,23 @@ class Modele {
       }
     }
     final eff = effort(rirC, echec);
-    t.seriesSeance.add((effortIntra(rirC), repos));
+    var rirI = rirC;
+    final fNote = dblOu(flammesO);
+    if (vrai(me['fatigue_intra_selon_note']) && fNote != null && !echec) {
+      // 1.0.10 (KM8) : la fatigue que la série laisse dans la séance se lit
+      // sur sa note fermée (centre de la catégorie, réserve vraie par le
+      // biais appris), pas sur la réserve a posteriori. Celle-ci reste près
+      // de la prévision quand la note est bruitée (longues séries) : une
+      // réserve prévue haute ne laissait alors aucune fatigue, et la fatigue
+      // de séance ne s'apprenait plus (CHANGEMENTS_1_0_10.md).
+      final centre = fNote < 10
+          ? bornesFlammes(fNote, dbl(me['rir_ouvert'])).$3
+          : 0.0;
+      if (centre < dbl(me['rir_ouvert'])) {
+        rirI = rirVrai(centre);
+      }
+    }
+    t.seriesSeance.add((effortIntra(rirI), repos));
     _chargerCompartiments(t, eff);
     _stimulus(t, rirC, lnL, reps > 0);
     t.mesures += 1;

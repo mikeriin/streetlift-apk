@@ -17,8 +17,9 @@ aggravations, poussées, séances, alertes, calibration, sécurité.
 Chaque saison Dart est comparée à la saison Python de même nom, champ par
 champ (récursif) : entiers et textes à l'identique, flottants à 1e-9 près
 (relatif, absolu 1e-12 près de zéro), listes de même longueur, clés
-identiques ; `duree_s` (temps machine) ignoré, `first_under` comparé trié
-(rempli en parcourant un ensemble Python, ordre sans information). Sortie : saisons comparées, identiques, différentes (par champ
+identiques ; `duree_s` (temps machine) ignoré. Depuis KM8, `first_under` est
+comparé dans l'ordre, strictement (rempli par un dictionnaire Python, ordre
+d'insertion comme le `<String>{}` du banc Dart). Sortie : saisons comparées, identiques, différentes (par champ
 de tête, avec les 60 premiers écarts : saison, chemin, Dart, Python),
 saisons Dart sans saison Python et l'inverse.
 """
@@ -36,12 +37,15 @@ EXEMPLES_MAX = 60
 #: Champs qui ne se comparent pas : temps de calcul de la saison (machine),
 #: description du moteur (texte libre des sorties d'adversaires).
 IGNORES = {'duree_s', 'moteur'}
-#: Listes dont l'ordre ne porte aucune information : `first_under` (premier
-#: passage sous 3 % par exercice) est rempli en parcourant un ENSEMBLE Python
-#: (`banc/mesures.py`, `ids`), dont l'ordre dépend du hachage des chaînes
-#: (aléatoire d'un processus à l'autre) ; les critères ne lisent que la
-#: multiplicité des valeurs (moyenne, part sous un seuil). Comparées triées.
-MULTIENSEMBLES = {'first_under'}
+#: Listes comparées triées (multiensembles). Jusqu'à KM7, `first_under` en
+#: était : il était rempli en parcourant un ENSEMBLE Python (`banc/mesures.py`,
+#: `ids`), dont l'ordre dépendait de PYTHONHASHSEED. Depuis KM8, `ids` est un
+#: dictionnaire (ordre d'insertion, comme le `<String>{}` de `campagne.dart`) :
+#: `first_under` est comparé dans l'ordre, strictement. (Les critères ne lisent
+#: que la multiplicité des valeurs : moyenne d'entiers, médiane triée, part
+#: « jamais ».) `--first-under-trie` rend l'ancienne comparaison, pour relire
+#: une campagne Python d'avant KM8.
+MULTIENSEMBLES = set()
 
 
 def _parts(chemins):
@@ -134,7 +138,11 @@ def main(argv):
     ap.add_argument('--dart', nargs='+', required=True)
     ap.add_argument('--sortie', required=True)
     ap.add_argument('--md')
+    ap.add_argument('--first-under-trie', action='store_true',
+                    help="compare `first_under` trié (campagnes Python d'avant KM8)")
     a = ap.parse_args(argv)
+    if a.first_under_trie:
+        MULTIENSEMBLES.add('first_under')
     idx = _index_python(a.python)
     vus = set()
     comparees = identiques = 0
