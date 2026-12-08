@@ -74,6 +74,19 @@ PENALITE_PROFONDEUR = 0.08
 #: du haut (choix raisonné : une plage de 8-10 répétitions).
 PART_BAS = 0.8
 
+#: 1.0.10 (KM8, C17.56.4) : cible de départ a priori (sans historique) d'un
+#: exercice excentrique (négatif, excentrique lente) : au plus 5
+#: répétitions. Les qualités apprises le disent « facile » (difficulté
+#: basse) et prévoyaient 24 à 30 répétitions de dips négatifs ; une descente
+#: lente se prescrit par séries de 3 à 5 (choix raisonné, C17.57).
+EXCENTRIQUE_REPS_MAX = 5.0
+
+
+def excentrique(ex_id):
+    """Exercice de descente seule (négatif, excentrique lente), lu sur son
+    identifiant (le catalogue n'a pas d'autre marque)."""
+    return 'negatif' in ex_id or 'excentrique' in ex_id
+
 NOMS_MATERIEL_MAX = 3
 
 
@@ -338,6 +351,8 @@ def depart(koach, o_id, o_unite, c_id, c_unite, item, grille=None):
         prevu = s.reps_prevues(c_id, None, rir)
         if t.mesures == 0:
             prevu *= math.exp(-0.5 * m.capacite_du_jour(c_id)[1])
+            if excentrique(c_id) and prevu > EXCENTRIQUE_REPS_MAX:
+                prevu = EXCENTRIQUE_REPS_MAX
         b, h = plage_convertie(min(max(prevu, 1.0), 30.0))
         out.update({'source': 'historique' if t.mesures > 0 else 'a_priori', 'repsLow': b, 'repsHigh': h})
         return out

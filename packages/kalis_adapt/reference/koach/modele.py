@@ -1265,7 +1265,19 @@ class Modele(object):
                 rir_c = 0.0
         # Compartiments et stimulus de la semaine.
         eff = self.effort(rir_c, echec)
-        t.series_seance.append((self.effort_intra(rir_c), repos))
+        rir_i = rir_c
+        if me.get('fatigue_intra_selon_note') and flammes is not None and not echec:
+            # 1.0.10 (KM8) : la fatigue que la série laisse dans la séance
+            # se lit sur sa note fermée (centre de la catégorie, réserve
+            # vraie par le biais appris), pas sur la réserve a posteriori.
+            # Celle-ci reste près de la prévision quand la note est bruitée
+            # (longues séries) : une réserve prévue haute ne laissait alors
+            # aucune fatigue, et la fatigue de séance ne s'apprenait plus
+            # (cercle mesuré au rejeu du journal réel, CHANGEMENTS_1_0_10.md).
+            centre = self.bornes_flammes(flammes, me['rir_ouvert'])[2] if flammes < 10 else 0.0
+            if centre < me['rir_ouvert']:
+                rir_i = self.rir_vrai(centre)
+        t.series_seance.append((self.effort_intra(rir_i), repos))
         self._charger_compartiments(t, eff)
         self._stimulus(t, rir_c, lnL, reps > 0)
         t.mesures += 1
