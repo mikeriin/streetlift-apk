@@ -1,4 +1,0 @@
-run=48076380337
-commit=b20016a4d12e094cb149f21d07a6f986c170f0bf
-branche=claude/ci-cp-a
-packages=failure

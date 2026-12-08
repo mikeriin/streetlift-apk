@@ -68,10 +68,10 @@ void main() {
         sha256.convert(_octets(koachFichierFiches)).toString(),
         koachFichesSha256,
       );
-      // En-tête du contrat 1.0.9 (CONTRAT_1_0.md).
+      // En-tête du contrat 1.0.10 (CONTRAT_1_0.md).
       expect(
         koachParametresSha256,
-        '1a59e6756923ce348378ff356a25b0af4adc8e8114ae9ac1ba53b85c46808dc5',
+        '4430580d251a1e3b5f55a1d9dc520e8730ca709d3a68dc0e5464eeb9ae2c8175',
       );
     });
 
@@ -87,11 +87,11 @@ void main() {
   group('lireParametresKoach', () {
     final p = lireParametresKoach(_texte(koachFichierParametres));
 
-    test('version, schéma, nombre de clés (344 : 6 + 338)', () {
+    test('version, schéma, nombre de clés (345 : 6 + 339)', () {
       expect(p['schema'], koachParametresSchema);
       expect(p['version'], koachParametresVersion);
       expect(koachParametresVersion, koachVersion);
-      expect(koachVersion, '1.0.9-ref.1');
+      expect(koachVersion, '1.0.10-ref.1');
       final racine = [
         for (final e in p.entries)
           if (e.value is! Map<String, Object?>) e.key,
@@ -107,9 +107,9 @@ void main() {
         cles += jm(p[s]).length;
       }
       expect(racine.length, 6);
-      expect(cles - racine.length, 338);
+      expect(cles - racine.length, 339);
       expect(cles, koachParametresCles);
-      expect(cles, 344);
+      expect(cles, 345);
     });
 
     test('identique au fichier de référence décodé', () {

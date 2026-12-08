@@ -3,8 +3,8 @@
 
 1. garde du temps du journal : une séance versée avant le jour le plus
    avancé déjà vu (fin de semaine ou séance) est posée à ce jour, le
-   décalage est gardé pour la suite et compté (`Koach.temps`,
-   `posterior()['temps']`) ; le plan et l'état sont ceux du journal réparé
+   décalage est gardé pour la suite et compté (`Koach.horloge`,
+   `posterior()['horloge']`) ; le plan et l'état sont ceux du journal réparé
    (reprise datée au jour le plus avancé) ; un journal monotone ne change
    pas (décalage nul) ;
 2. coupure longue sur un journal monotone : séances manquées versées en
@@ -104,9 +104,9 @@ def raisons(r, code):
     return [x for x in r.get('raisons') or [] if x.get('code') == code]
 
 
-def sans_temps(post):
+def sans_horloge(post):
     p = dict(post)
-    p.pop('temps')
+    p.pop('horloge')
     return json.dumps(p, sort_keys=True, default=float)
 
 
@@ -116,8 +116,8 @@ def sans_temps(post):
 def test_journal_monotone_decalage_nul():
     k = koach()
     avant_coupure(k, 30)
-    assert k.temps == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
-    assert k.posterior()['temps'] == k.temps
+    assert k.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0, 'hors_ordre': 0}
+    assert k.posterior()['horloge'] == k.horloge
     assert k.jour == 30 and k.modele.jour == 30
 
 
@@ -135,21 +135,21 @@ def test_seance_avant_la_derniere_fin_de_semaine():
         return k, r
     k1, (r1, c1) = journal(113)
     k2, (r2, c2) = journal(140)
-    assert k1.temps == {'decalage': 27, 'reculs': 1, 'dernier_recul': 27}
-    assert k2.temps == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
+    assert k1.horloge == {'decalage': 27, 'reculs': 1, 'dernier_recul': 27, 'hors_ordre': 0}
+    assert k2.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0, 'hors_ordre': 0}
     assert k1.jour == 140 and k1.modele.jour == 140
     assert k1.seances.coupure == 28 and k2.seances.coupure == 28
     assert r1 == r2 and c1 == c2
     assert [x['sets'] for x in r1['items']] == [3, 2]
     assert raisons(r1, 'koach.reprise_coupure')
     assert not any(c.get('repere') for c in c1)
-    assert sans_temps(k1.posterior()) == sans_temps(k2.posterior())
+    assert sans_horloge(k1.posterior()) == sans_horloge(k2.posterior())
     # La suite garde les écarts du journal : 3 jours plus tard (116 -> 143).
     r1b, _ = seance(k1, 116)
     r2b, _ = seance(k2, 143)
     assert k1.jour == 143 and r1b == r2b
-    assert sans_temps(k1.posterior()) == sans_temps(k2.posterior())
-    assert k1.posterior()['temps']['reculs'] == 1
+    assert sans_horloge(k1.posterior()) == sans_horloge(k2.posterior())
+    assert k1.posterior()['horloge']['reculs'] == 1
 
 
 def test_fin_de_semaine_en_retard_ne_recule_pas():
@@ -157,21 +157,60 @@ def test_fin_de_semaine_en_retard_ne_recule_pas():
     avant_coupure(k, 20)
     jour = k.modele.jour
     k.observe({'type': 'semaine_fin', 'jour': 14, 'semaine': 1})
-    assert k.modele.jour == jour and k.temps['reculs'] == 0
+    assert k.modele.jour == jour and k.horloge['reculs'] == 0
     # Deux séances le même jour : pas un recul.
     seance(k, 20)
-    assert k.temps['reculs'] == 0 and k.jour == 20
+    assert k.horloge['reculs'] == 0 and k.jour == 20
 
 
 def test_reculs_successifs_cumules():
+    """Fins de semaine versées en avance à deux reprises : chaque séance qui
+    suit la dernière séance mais précède la fin de semaine est posée au jour
+    le plus avancé, les décalages s'ajoutent."""
     k = koach()
     avant_coupure(k, 30)
-    seance(k, 25)
-    assert k.temps == {'decalage': 5, 'reculs': 1, 'dernier_recul': 5} and k.jour == 30
-    seance(k, 27)           # 27 + 5 = 32 : après le jour le plus avancé, pas de recul
-    assert k.jour == 32 and k.temps['reculs'] == 1
-    seance(k, 20)           # 20 + 5 = 25 < 32
-    assert k.temps == {'decalage': 12, 'reculs': 2, 'dernier_recul': 7} and k.jour == 32
+    for s in (5, 6):
+        k.observe({'type': 'semaine_fin', 'jour': 7 * s, 'semaine': s - 1})
+    seance(k, 31)           # 31 < 42
+    assert k.horloge == {'decalage': 11, 'reculs': 1, 'dernier_recul': 11, 'hors_ordre': 0} and k.jour == 42
+    k.observe({'type': 'semaine_fin', 'jour': 49, 'semaine': 6})   # 49 + 11 = 60
+    assert k.modele.jour == 60
+    seance(k, 33)           # 33 + 11 = 44 < 60
+    assert k.horloge == {'decalage': 27, 'reculs': 2, 'dernier_recul': 16, 'hors_ordre': 0} and k.jour == 60
+    seance(k, 36)           # 36 + 27 = 63 : après, pas de recul
+    assert k.jour == 63 and k.horloge['reculs'] == 2
+
+
+def test_seance_saisie_hors_ordre_comme_1_0_9():
+    """Une séance oubliée saisie après coup (jour 88 après la séance du jour
+    108) garde son jour, sans décalage : la suite du journal n'est pas
+    déplacée, le modèle ne recule pas, et la séance suivante (jour 110) ne
+    voit pas de fausse coupure (jours de séance gardés dans l'ordre)."""
+    k = koach()
+    avant_coupure(k, 108)
+    seance(k, 88)
+    assert k.jour == 88 and k.modele.jour == 108
+    assert k.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0, 'hors_ordre': 1}
+    r, _ = seance(k, 110)
+    assert k.jour == 110 and k.modele.jour == 110
+    assert not raisons(r, 'koach.reprise_coupure')
+    # Pas de coupure : séries entières, et la mesure (vrai test) reste permise.
+    assert raisons(r, 'koach.vrai_test')
+    assert k.seances.jours_seances == sorted(k.seances.jours_seances)
+    assert k.horloge['decalage'] == 0
+
+
+def test_meme_jour_que_la_derniere_seance_apres_fin_de_semaine():
+    """Séance recommencée le jour de la dernière séance, une fin de semaine
+    versée entre les deux : jour gardé, ni recul ni hors ordre ; la séance
+    suivante, au-delà de la fin de semaine, ne recule pas non plus."""
+    k = koach()
+    avant_coupure(k, 20)
+    k.observe({'type': 'semaine_fin', 'jour': 21, 'semaine': 2})
+    seance(k, 20)
+    assert k.jour == 20 and k.horloge == {'decalage': 0, 'reculs': 0, 'dernier_recul': 0, 'hors_ordre': 0}
+    seance(k, 24)
+    assert k.jour == 24 and k.horloge['reculs'] == 0
 
 
 # ----------------------------------------------------------------------
@@ -198,7 +237,7 @@ def test_coupure_longue_avec_rattrapage():
     # rapide d'avant la coupure est retombée.
     assert k.modele.jour == 140 and k.modele.f_g[0] < 0.01 * f_avant
     r, cibles = seance(k, 141, manquees=manquees)
-    assert k.temps['reculs'] == 0 and k.modele.jour == 141
+    assert k.horloge['reculs'] == 0 and k.modele.jour == 141
     assert k.seances.coupure == 29
     assert [x['sets'] for x in r['items']] == [3, 2]
     assert raisons(r, 'koach.reprise_coupure')
@@ -281,7 +320,7 @@ def test_cle_absente_comme_1_0_9():
         _series(a, flammes)
         _series(b, flammes)
         assert a.modele.piste(TR).series_seance == b.modele.piste(TR).series_seance
-        assert sans_temps(a.posterior()) == sans_temps(b.posterior())
+        assert sans_horloge(a.posterior()) == sans_horloge(b.posterior())
     # Avec la note, la fatigue laissée par une série dite à 2 en réserve est
     # plus grande que celle de la réserve a posteriori (traction a priori
     # bien au-dessus de 8 répétitions pour ce profil).
@@ -306,3 +345,48 @@ def test_negatifs_au_plus_5_repetitions():
     assert (dep['sw-dips-negatifs']['repsLow'], dep['sw-dips-negatifs']['repsHigh']) == (4, 5)
     # Les autres gardent leur a priori (dips aux barres : plus de 5).
     assert dep['sw-dips-barres-paralleles']['repsHigh'] > 5
+
+
+def test_negatifs_meme_unite_bornes():
+    """Même unité : la plage écrite d'un exercice non excentrique n'est pas
+    reprise telle quelle par un négatif jamais mesuré (proposition et ligne
+    servie) ; un négatif écrit garde sa plage."""
+    k = koach()
+    seance(k, 0)
+    item = {'slotId': 's2', 'exerciseId': TR, 'kind': 'work', 'sets': 3, 'repsLow': 8, 'repsHigh': 10,
+            'targetFlames': 7, 'restSeconds': 120}
+    r = k.remplacants(INFOS, {'exerciseId': TR, 'item': item, 'role': 'accessory', 'niveau': 2,
+                              'raison': {'code': 'trop_dur'}, 'par_etiquette': 40, 'limite': 200})
+    dep = {x['exerciseId']: x['depart'] for x in r['remplacants']}
+    neg = [e for e in dep if rp.excentrique(e)]
+    assert neg
+    for e in neg:
+        assert dep[e]['repsHigh'] is not None and dep[e]['repsHigh'] <= 5, (e, dep[e])
+    servi = rp.item_remplace(k, dict(item, exerciseId='sw-traction-negative',
+                                     remplace={'exerciseId': TR, 'raison': 'trop_dur'}))
+    assert (servi['repsLow'], servi['repsHigh']) == (4, 5)
+    # Négatif écrit remplacé par un autre négatif : plage écrite gardée.
+    ecrit = dict(item, exerciseId='sw-traction-negative', repsLow=6, repsHigh=8)
+    servi = rp.item_remplace(k, dict(ecrit, exerciseId='cd-traction-archer-excentrique-lente',
+                                     remplace={'exerciseId': 'sw-traction-negative', 'raison': 'trop_dur'}))
+    assert (servi['repsLow'], servi['repsHigh']) == (6, 8)
+    # Négatif lesté supramaximal sans historique : défaut 6-8 borné.
+    assert rp.borne_excentrique(DL, 'sl-dips-negatif-leste-supramaximal', 6, 8, False) == (4, 5)
+    assert rp.borne_excentrique(DL, 'sl-dips-negatif-leste-supramaximal', 6, 8, True) == (6, 8)
+    assert rp.borne_excentrique(DL, 'sw-dips-negatifs', 3, 5, False) == (3, 5)
+    # Bas déjà sous 4 : gardé.
+    assert rp.borne_excentrique(TR, 'sw-traction-negative', 3, 8, False) == (3, 5)
+    assert rp.borne_excentrique(TR, 'sw-traction-negative', None, 9, False) == (4, 5)
+
+
+def test_regle_excentrique_egale_au_catalogue():
+    """La règle de l'identifiant rend les exercices `contractionMode:
+    eccentric` du catalogue, sauf le depth drop (réception, pas une descente
+    contrôlée), et aucun autre."""
+    vus = 0
+    for x in INFOS:
+        if x['id'] == 'mu-depth-drop':
+            continue
+        assert rp.excentrique(x['id']) == (x.get('contractionMode') == 'eccentric'), x['id']
+        vus += rp.excentrique(x['id'])
+    assert vus == 21

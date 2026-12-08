@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Lot KM8 (contrôle seulement, jamais sur moteurs) : campagne Python dont
-chaque recul de l'horloge du journal (garde du temps de Koach 1.0.10) fait
-planter la saison. Le banc verse un journal monotone : 0 saison plantée
+chaque recul de l'horloge du journal ou séance hors ordre (garde du temps de
+Koach 1.0.10) fait planter la saison. Le banc verse un journal monotone : 0 saison plantée
 attendue. Lancé depuis packages/kalis_adapt/reference."""
 import os
 import sys
@@ -14,10 +14,10 @@ _origine = moteur.Koach._jour_monotone
 
 
 def _garde(self, jour, seance):
-    avant = self.temps['reculs']
+    avant = (self.horloge['reculs'], self.horloge['hors_ordre'])
     j = _origine(self, jour, seance)
-    if self.temps['reculs'] != avant:
-        raise RuntimeError('KM8 : recul de l\'horloge sur le banc (%r, jour %r)' % (self.temps, jour))
+    if (self.horloge['reculs'], self.horloge['hors_ordre']) != avant:
+        raise RuntimeError('KM8 : journal non monotone sur le banc (%r, jour %r)' % (self.horloge, jour))
     return j
 
 

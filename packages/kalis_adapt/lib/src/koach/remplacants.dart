@@ -54,6 +54,52 @@ const int _parEtiquette = 3;
 const int _limite = 8;
 const double _penaliteProfondeur = 0.08;
 const double _partBas = 0.8;
+
+/// 1.0.10 (KM8, C17.56.4) : cible de départ a priori (sans historique) d'un
+/// exercice excentrique (négatif, excentrique lente) : au plus 5
+/// répétitions. Les qualités apprises le disent « facile » (difficulté
+/// basse) et prévoyaient 24 à 30 répétitions de dips négatifs ; une descente
+/// lente se prescrit par séries de 3 à 5 (choix raisonné, C17.57).
+const double koachExcentriqueRepsMax = 5.0;
+
+/// Exercice de descente seule (négatif ou négative, excentrique lente), lu
+/// sur son identifiant : les fiches de qualités n'ont pas le mode de
+/// contraction du catalogue, et l'item remplacé ne lit que les fiches. La
+/// règle rend les 21 exercices `contractionMode: eccentric` du catalogue
+/// sauf le depth drop (réception de saut), et aucun autre (testé).
+bool koachExcentrique(String exId) =>
+    exId.contains('negati') || exId.contains('excentrique');
+
+/// Plage de répétitions de départ d'un remplaçant excentrique [cId] jamais
+/// mesuré ([mesure] faux) d'un exercice qui ne l'est pas [oId] : au-delà de
+/// [koachExcentriqueRepsMax], la plage convertie de 5 (4-5), quelle que soit
+/// son origine (plage écrite gardée en même unité, défaut 6-8 d'un négatif
+/// lesté, a priori) ; un bas déjà plus petit est gardé (3-8 → 3-5). Sinon
+/// ([lo], [hi]) inchangés (`borne_excentrique`).
+(Object?, Object?) koachBorneExcentrique(
+  String? oId,
+  String cId,
+  Object? lo,
+  Object? hi,
+  bool mesure,
+) {
+  final v = hi ?? lo;
+  if (v == null ||
+      mesure ||
+      !koachExcentrique(cId) ||
+      (oId != null && koachExcentrique(oId))) {
+    return (lo, hi);
+  }
+  if (dbl(v) <= koachExcentriqueRepsMax) {
+    return (lo, hi);
+  }
+  final (bas, haut) = koachPlageConvertie(koachExcentriqueRepsMax);
+  if (hi != null && lo != null && dbl(lo) < dbl(bas)) {
+    return (lo, haut);
+  }
+  return (bas, haut);
+}
+
 const int _nomsMaterielMax = 3;
 
 String _qualiteR(Json i) {
@@ -423,6 +469,7 @@ Json koachDepart(
 
   if (koach == null) {
     if (meme) {
+      (lo, hi) = koachBorneExcentrique(oId, cId, lo, hi, false);
       ecrit();
     }
     return out;
@@ -430,6 +477,13 @@ Json koachDepart(
   final s = koach.seances;
   final m = koach.modele;
   final t = m.piste(cId);
+  (lo, hi) = koachBorneExcentrique(
+    oId,
+    cId,
+    lo,
+    hi,
+    t != null && t.mesures > 0,
+  );
   final f = item['targetFlames'];
   final rir = f == null ? 2.5 : rirDeFlammes(f)!;
   if (t == null) {
@@ -445,6 +499,7 @@ Json koachDepart(
     }
     lo ??= hi;
     hi ??= lo;
+    (lo, hi) = koachBorneExcentrique(oId, cId, lo, hi, t.mesures > 0);
     out['repsLow'] = lo;
     out['repsHigh'] = hi;
     final reps = dbl(hi) == dbl(lo) ? dbl(hi) : (dbl(lo) + dbl(hi)) / 2.0;
@@ -493,6 +548,9 @@ Json koachDepart(
     var prevu = s.repsPrevues(cId, null, rir)!;
     if (t.mesures == 0) {
       prevu *= math.exp(-0.5 * m.capaciteDuJour(cId)!.$2);
+      if (koachExcentrique(cId) && prevu > koachExcentriqueRepsMax) {
+        prevu = koachExcentriqueRepsMax;
+      }
     }
     final (b, h) = koachPlageConvertie(math.min(math.max(prevu, 1.0), 30.0));
     out['source'] = t.mesures > 0 ? 'historique' : 'a_priori';
@@ -721,6 +779,21 @@ Json koachItemRemplace(Koach koach, Json item, [Grille? grille]) {
       out['secondsHigh'] = d['secondsHigh'];
       out['repsLow'] = null;
       out['repsHigh'] = null;
+    }
+  }
+  if (uC != 'secondes') {
+    // 1.0.10 (KM8) : plage écrite gardée d'un remplaçant excentrique jamais
+    // mesuré, bornée comme sa cible de départ (`koachBorneExcentrique`).
+    final (lo, hi) = koachBorneExcentrique(
+      oId,
+      cId,
+      out['repsLow'],
+      out['repsHigh'],
+      d['source'] == 'historique',
+    );
+    if (lo != out['repsLow'] || hi != out['repsHigh']) {
+      out['repsLow'] = lo;
+      out['repsHigh'] = hi;
     }
   }
   return out;

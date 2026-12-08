@@ -51,15 +51,18 @@ class Koach(object):
         self.journal = []
         self.raisons = []
         self.jour = 0
-        # 1.0.10 (KM8) : garde du temps du journal. Le moteur garde une
-        # horloge interne monotone : jour versé + `decalage`. Une séance
-        # versée avant le jour le plus avancé déjà vu (séance ou fin de
-        # semaine) est posée à ce jour ; le décalage garde ensuite les
-        # écarts du journal. Compté (`reculs`, `dernier_recul`) et dit par
-        # `posterior()['temps']`. Journal monotone : décalage nul, rien ne
-        # change.
-        self.temps = {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
+        # 1.0.10 (KM8) : garde du temps du journal. Jour interne = jour
+        # versé + `decalage`. Une séance versée après la dernière séance mais
+        # avant une fin de semaine déjà vue (fins de semaine versées en
+        # avance, cadre du journal décalé) est posée au jour le plus avancé ;
+        # le décalage garde ensuite les écarts du journal (`reculs`,
+        # `dernier_recul`). Une séance antérieure à la dernière séance
+        # (saisie hors ordre) est lue comme en 1.0.9, sans décalage
+        # (`hors_ordre`). Dit par `posterior()['horloge']`. Journal
+        # monotone : rien ne change.
+        self.horloge = {'decalage': 0, 'reculs': 0, 'dernier_recul': 0, 'hors_ordre': 0}
         self.jour_max = None
+        self.jour_seance = None  # jour interne de la dernière séance dans l'ordre
         self.extensions = []   # modules branchés (planification, adhérence, rupture, dual)
 
     # ------------------------------------------------------------------
@@ -126,18 +129,29 @@ class Koach(object):
 
     def _jour_monotone(self, jour, seance):
         """Jour interne d'un événement daté (1.0.10, KM8) : [jour] + décalage.
-        Une séance ([seance] vrai) antérieure au jour le plus avancé déjà vu
-        est posée à ce jour (recul compté, décalage accru d'autant) : le
-        modèle ne reste pas figé et la règle de coupure voit l'écart réel
-        depuis la dernière séance. Une fin de semaine en retard ne recule
-        jamais l'horloge (`Modele.avancer` l'ignore)."""
-        j = jour + self.temps['decalage']
-        if seance and self.jour_max is not None and j < self.jour_max:
+        Une séance ([seance] vrai) postérieure à la dernière séance mais
+        antérieure au jour le plus avancé déjà vu (une fin de semaine versée
+        en avance) est posée à ce jour (recul compté, décalage accru
+        d'autant) : le modèle ne reste pas figé et la règle de coupure voit
+        l'écart réel depuis la dernière séance. Une séance antérieure à la
+        dernière séance (saisie hors ordre) garde son jour, sans décalage
+        nouveau (lecture de 1.0.9, comptée) ; une séance du même jour que la
+        dernière aussi (séance recommencée : pas un changement de cadre, sans
+        compte). Une fin de semaine en retard ne recule jamais l'horloge
+        (`Modele.avancer` l'ignore)."""
+        j = jour + self.horloge['decalage']
+        if seance and self.jour_seance is not None and j < self.jour_seance:
+            self.horloge['hors_ordre'] += 1
+            return j
+        if seance and self.jour_max is not None and j < self.jour_max and (
+                self.jour_seance is None or j > self.jour_seance):
             recul = self.jour_max - j
-            self.temps['decalage'] += recul
-            self.temps['reculs'] += 1
-            self.temps['dernier_recul'] = recul
+            self.horloge['decalage'] += recul
+            self.horloge['reculs'] += 1
+            self.horloge['dernier_recul'] = recul
             j = self.jour_max
+        if seance:
+            self.jour_seance = j
         if self.jour_max is None or j > self.jour_max:
             self.jour_max = j
         return j
@@ -156,7 +170,7 @@ class Koach(object):
             }
         return {
             'jour': m.jour,
-            'temps': dict(self.temps),
+            'horloge': dict(self.horloge),
             'qualites': [m.m[TH + q] for q in range(NQ)],
             'qualites_sd': [math.sqrt(max(m.P[TH + q, TH + q], 0.0)) for q in range(NQ)],
             'reponse': m.m[RHO], 'reponse_sd': math.sqrt(max(m.P[RHO, RHO], 0.0)),
