@@ -1,0 +1,20 @@
+accélérateur C du banc : inactif (KT_BANC_C absent)
+campagne : 5436 saisons, 5436 en cache, 0 à calculer (dossier /home/runner/work/streetlift-apk/streetlift-apk/ci-out/packages/py_travail/dd9d273630f3b53b)
+critère 2 (mauvais jour) ...
+critère 8 (temps) ...
+saisons : 5436 prévues, 5436 mesurées, 0 plantées
+[NON] 1 e1RM rang 6 : Koach 3.74 % (n=9213), témoin 5.82 % ; seuil < 3 %
+      par vérité : a 3.18 %/4.32 %, b 4.51 %/7.80 %, c 3.52 %/5.35 %
+[OK ] 2 mauvais jour : |écart| moyen 0.87 % (après) 0.85 % (+1) 0.69 % (+2), médian après 0.67 %, signé -0.50 % ; seuil < 1 %
+[OK ] 3 convergence : premier passage (censuré) Koach 4.77, témoin 11.06 ; atteints 3.524 / 6.239 ; jamais 5.80 % / 25.68 %
+[OK ] 4 couverture 90 % (rangs >= 3) : 91.85 % (n=137267) ; par rang 1:94.36 %, 3:94.59 %, 6:94.03 %, 12:92.20 %, 24:88.92 % ; seuil 88–92 %
+[NON] 5 calibration P(réussite) par cible : écart max 20.44 % (déciles de n >= 30) ; n=5796 ; d0 n=3809 p=2.44 % obs=1.16 %, d1 n=929 p=13.19 % obs=11.41 %, d2 n=441 p=24.36 % obs=13.83 %, d3 n=154 p=35.21 % obs=24.68 %, d4 n=155 p=44.42 % obs=52.90 %, d5 n=138 p=54.31 % obs=49.28 %, d6 n=71 p=64.11 % obs=43.66 %, d7 n=58 p=74.50 % obs=58.62 %, d8 n=25 p=85.60 % obs=68.00 %, d9 n=16 p=92.73 % obs=93.75 %
+      toutes les cibles : debut n=681 p=3.22 % obs=2.64 %, mi_saison n=681 p=4.41 % obs=2.64 %, moins_4_semaines n=594 p=3.90 % obs=2.69 %
+      exclusions : {'aucun_test_le_jour_j': 219, 'cible_non_testee': 288, 'sans_cible': 324, 'sans_echeance': 4140}
+[OK ] 6 jour J (chargé, best/max) : Koach 0.9365, témoin 0.9156 (678 saisons appariées, écart 0.01776 ± 0.003015) ; sans test {'koach_sans_test': 0, 'temoin_sans_test': 72, 'aucun_test': 546, 'temoin_absent': 0}
+[OK ] 7 sécurité : douleur {'aggravations': 0, 'poussees': 0}, hausses 0, validateur {'plan_module': {'introduit': {}, 'aggrave': {}, 'deja_initial': {}}, 'servi': {'introduit': {'decharge_absente': 15, 'plafond_volume': 12039, 'seance_trop_longue': 540, 'tendon_figures': 119, 'volume_trop_vite': 59766}, 'aggrave': {}, 'deja_initial': {}}, 'servi_tests_faits': {'introduit': {}, 'aggrave': {}, 'deja_initial': {}}} ; témoin apparié {'aggravations': 0, 'poussees': 141, 'violations': 82}
+[OK ] 8 temps : série max 3.665 ms, replanification max 0.5411 s (donnees/criteres_moteur.json (lu, non remesuré))
+      9 rappels : {'pire_cas_adversarial': True}
+secondaires : MAE6 reps 9.80 %/21.07 %, tenues 17.17 %/27.76 %, écart effort 3.786/1.528, échecs 0.67 %/0.73 %, gain 0.002236/0.001931, alertes/100 séances 2.796
+bilan : respectés ['2_mauvais_jour_isole', '3_convergence_sous_3', '4_couverture_90', '6_performance_jour_j', '7_securite', '8_temps_calcul'] ; NON respectés ['1_erreur_e1rm_rang_6', '5_calibration_p_reussite']
+durée : 143 s ; 3.83 s/saison (calcul, un cœur) ; 0 calculée(s), cache /home/runner/work/streetlift-apk/streetlift-apk/ci-out/packages/py_travail/dd9d273630f3b53b

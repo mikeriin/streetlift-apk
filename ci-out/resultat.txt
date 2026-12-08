@@ -1,0 +1,4 @@
+run=48097534851
+commit=5a73e11b994be83a7f5504c937ad9e2998ce6ed3
+branche=claude/ci-cp-a
+packages=success
