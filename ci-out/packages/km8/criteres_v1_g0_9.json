@@ -1,0 +1,2169 @@
+{
+ "bilan": {
+  "non_respectes": [
+   "1_erreur_e1rm_rang_6",
+   "4_couverture_90",
+   "5_calibration_p_reussite"
+  ],
+  "respectes": [
+   "2_mauvais_jour_isole",
+   "3_convergence_sous_3",
+   "6_performance_jour_j",
+   "7_securite",
+   "8_temps_calcul"
+  ]
+ },
+ "configuration": {
+  "defaut_modele_sd": null,
+  "extensions": [
+   "PlanificationBanc",
+   "SurveillanceBanc",
+   "ControleDualBanc",
+   "AdherenceBanc"
+  ],
+  "graines": 10,
+  "planificateur": true,
+  "profils": [
+   "autres_01_debutant_musculation",
+   "autres_02_hypertrophie_intermediaire",
+   "autres_03_powerlifter_competition",
+   "autres_04_force_generale_46_ans",
+   "autres_05_course_10_km_debutante",
+   "autres_06_semi_marathon_intermediaire",
+   "autres_07_mobilite_sante_senior",
+   "autres_08_crossfit_intermediaire",
+   "autres_09_perte_de_poids_debutante",
+   "autres_10_contraintes_multiples",
+   "ks_01_streetlifting_sets_reps_4_seances",
+   "ks_02_streetlifting_sets_reps_5_seances",
+   "ks_03_streetlifting_sets_reps_6_seances",
+   "ks_04_sets_reps_principal_streetlifting_secondaire",
+   "ks_05_force_hypertrophie",
+   "ks_06_calisthenie_sets_reps_30",
+   "ks_test_ppl6",
+   "street_01_debutant_complet",
+   "street_02_debutant_surpoids",
+   "street_03_debutante",
+   "street_04_reprise_longue_pause",
+   "street_05_inter_calisthenie_front_lever",
+   "street_06_inter_sets_reps",
+   "street_07_avance_streetlifting_competition",
+   "street_08_avance_sets_reps_competition",
+   "street_09_elite_streetlifting",
+   "street_10_elite_figures",
+   "street_11_master_51_ans",
+   "street_12_antecedent_coude",
+   "street_13_peu_de_temps",
+   "street_14_parc_sans_lest",
+   "street_15_travail_physique_sommeil_court",
+   "street_16_specialisation_traction_lestee",
+   "street_17_hybride_street_course"
+  ],
+  "rapide": false,
+  "scenarios": [
+   "tous"
+  ],
+  "semaines": null,
+  "trajectoires": 1000,
+  "verites": "abc"
+ },
+ "criteres": {
+  "1_erreur_e1rm_rang_6": {
+   "detail": {
+    "autres_modes_rang_6": {
+     "hold": {
+      "koach": {
+       "biais": 0.042936,
+       "couverture": 0.955342,
+       "mae": 0.158702,
+       "n": 16257,
+       "rmse": 0.204638,
+       "sd": 0.267208,
+       "sous3": 0.112075
+      },
+      "temoin": {
+       "biais": -0.240107,
+       "couverture": 0.595354,
+       "mae": 0.277595,
+       "n": 18211,
+       "rmse": 0.349268,
+       "sous3": 0.079128
+      }
+     },
+     "loaded": {
+      "koach": {
+       "biais": 0.008431,
+       "couverture": 0.938791,
+       "mae": 0.060478,
+       "n": 44961,
+       "rmse": 0.087483,
+       "sd": 0.0928,
+       "sous3": 0.379151
+      },
+      "temoin": {
+       "biais": -0.057096,
+       "couverture": 0.767478,
+       "mae": 0.103019,
+       "n": 76139,
+       "rmse": 0.160655,
+       "sous3": 0.283757
+      }
+     },
+     "reps": {
+      "koach": {
+       "biais": 0.021696,
+       "couverture": 0.927492,
+       "mae": 0.098041,
+       "n": 59621,
+       "rmse": 0.137383,
+       "sd": 0.154754,
+       "sous3": 0.23849
+      },
+      "temoin": {
+       "biais": -0.171684,
+       "couverture": 0.543926,
+       "mae": 0.210672,
+       "n": 100841,
+       "rmse": 0.303498,
+       "sous3": 0.180472
+      }
+     }
+    },
+    "koach": {
+     "biais": 0.002641,
+     "couverture": 0.945919,
+     "mae": 0.037834,
+     "n": 15329,
+     "rmse": 0.052766,
+     "sd": 0.06315,
+     "sous3": 0.524692
+    },
+    "par_niveau": {
+     "0": {
+      "koach": {
+       "biais": 0.010915,
+       "couverture": 0.913802,
+       "mae": 0.061119,
+       "n": 1949,
+       "rmse": 0.085671,
+       "sd": 0.08379,
+       "sous3": 0.341201
+      },
+      "temoin": {
+       "biais": -0.049292,
+       "couverture": 0.728834,
+       "mae": 0.100397,
+       "n": 3260,
+       "rmse": 0.141631,
+       "sous3": 0.245092
+      }
+     },
+     "1": {
+      "koach": {
+       "biais": 0.00122,
+       "couverture": 0.953535,
+       "mae": 0.036775,
+       "n": 4455,
+       "rmse": 0.049926,
+       "sd": 0.060768,
+       "sous3": 0.531987
+      },
+      "temoin": {
+       "biais": -0.020469,
+       "couverture": 0.885432,
+       "mae": 0.061386,
+       "n": 6267,
+       "rmse": 0.085513,
+       "sous3": 0.32711
+      }
+     },
+     "2": {
+      "koach": {
+       "biais": 0.002412,
+       "couverture": 0.953297,
+       "mae": 0.033505,
+       "n": 7794,
+       "rmse": 0.044329,
+       "sd": 0.061221,
+       "sous3": 0.559533
+      },
+      "temoin": {
+       "biais": -0.011903,
+       "couverture": 0.927864,
+       "mae": 0.043687,
+       "n": 9995,
+       "rmse": 0.056892,
+       "sous3": 0.437819
+      }
+     },
+     "3": {
+      "koach": {
+       "biais": -0.004438,
+       "couverture": 0.920424,
+       "mae": 0.031708,
+       "n": 1131,
+       "rmse": 0.041565,
+       "sd": 0.050255,
+       "sous3": 0.57206
+      },
+      "temoin": {
+       "biais": 0.005694,
+       "couverture": 0.962121,
+       "mae": 0.040504,
+       "n": 660,
+       "rmse": 0.056208,
+       "sous3": 0.527273
+      }
+     }
+    },
+    "par_verite": {
+     "a": {
+      "koach": {
+       "biais": 0.008312,
+       "couverture": 0.966751,
+       "mae": 0.032307,
+       "n": 5113,
+       "rmse": 0.042584,
+       "sd": 0.055433,
+       "sous3": 0.573636
+      },
+      "temoin": {
+       "biais": -0.004517,
+       "couverture": 0.975886,
+       "mae": 0.043182,
+       "n": 6718,
+       "rmse": 0.056686,
+       "sous3": 0.457279
+      }
+     },
+     "b": {
+      "koach": {
+       "biais": 0.002355,
+       "couverture": 0.952633,
+       "mae": 0.045319,
+       "n": 5109,
+       "rmse": 0.06392,
+       "sd": 0.073092,
+       "sous3": 0.477393
+      },
+      "temoin": {
+       "biais": -0.061693,
+       "couverture": 0.808979,
+       "mae": 0.078002,
+       "n": 6727,
+       "rmse": 0.116171,
+       "sous3": 0.332095
+      }
+     },
+     "c": {
+      "koach": {
+       "biais": -0.00275,
+       "couverture": 0.918347,
+       "mae": 0.035878,
+       "n": 5107,
+       "rmse": 0.049538,
+       "sd": 0.060929,
+       "sous3": 0.523008
+      },
+      "temoin": {
+       "biais": 0.006111,
+       "couverture": 0.866261,
+       "mae": 0.053521,
+       "n": 6737,
+       "rmse": 0.070288,
+       "sous3": 0.3365
+      }
+     }
+    },
+    "temoin": {
+     "biais": -0.020027,
+     "couverture": 0.883659,
+     "mae": 0.058239,
+     "n": 20182,
+     "rmse": 0.084954,
+     "sous3": 0.375235
+    },
+    "toutes_estimations": 0.037834
+   },
+   "mesure": 0.037835,
+   "methode": "MAE relative |e1RM estimé / e1RM vrai − 1| au rang 6 (6e jour d'entraînement de l'exercice, dernière estimation du jour, `mesures.Estimations`) sur les mouvements principaux chargés, moyenne des modèles de vérité du banc (C13.10.2.a) ; témoin : export 0.3.1 (16 graines) sur les mêmes saisons.",
+   "n": 15329,
+   "respecte": false,
+   "seuil": 0.03
+  },
+  "2_mauvais_jour_isole": {
+   "detail": {
+    "erreurs": 0,
+    "horizons": {
+     "apres": {
+      "max_abs": 0.02957,
+      "mediane_abs": 0.006715,
+      "moyenne_abs": 0.008675,
+      "n": 46,
+      "p95_abs": 0.019518,
+      "signe_moyen": -0.004962
+     },
+     "plus_1": {
+      "max_abs": 0.035812,
+      "mediane_abs": 0.005278,
+      "moyenne_abs": 0.00848,
+      "n": 46,
+      "p95_abs": 0.023977,
+      "signe_moyen": -0.005331
+     },
+     "plus_2": {
+      "max_abs": 0.024265,
+      "mediane_abs": 0.005441,
+      "moyenne_abs": 0.006914,
+      "n": 46,
+      "p95_abs": 0.023007,
+      "signe_moyen": -0.003885
+     }
+    },
+    "jobs": 36,
+    "plantages": 0,
+    "saisons": 36,
+    "saisons_divergentes": {
+     "horizons": {
+      "apres": {
+       "max_abs": 0.02957,
+       "mediane_abs": 0.006715,
+       "moyenne_abs": 0.008675,
+       "n": 46,
+       "p95_abs": 0.019518,
+       "signe_moyen": -0.004962
+      },
+      "plus_1": {
+       "max_abs": 0.030619,
+       "mediane_abs": 0.006647,
+       "moyenne_abs": 0.00908,
+       "n": 46,
+       "p95_abs": 0.021703,
+       "signe_moyen": -0.003893
+      },
+      "plus_2": {
+       "max_abs": 0.026827,
+       "mediane_abs": 0.005488,
+       "moyenne_abs": 0.007343,
+       "n": 46,
+       "p95_abs": 0.022806,
+       "signe_moyen": -0.002925
+      }
+     },
+     "mesure": 0.00908,
+     "note": "mesure de KM1 : les deux saisons divergent après le mauvais jour"
+    }
+   },
+   "mesure": 0.008675,
+   "methode": "`criteres_moteur.mesurer_mauvais_jour(apparie=True)` : contrefactuel apparié (C13.10.2.b). Le journal de la saison est rejoué deux fois dans un moteur neuf : tel quel, puis avec la séance du mauvais jour (−6 % de capacité, 2e moitié, après 6 séances) à la place de la séance du même jour, les séances suivantes restant celles de la saison telle quelle ; écart relatif des e1RM des principaux chargés juste après, +1 et +2 séances ; mesure = pire moyenne absolue des trois horizons.",
+   "n": 36,
+   "respecte": true,
+   "seuil": 0.01
+  },
+  "3_convergence_sous_3": {
+   "detail": {
+    "koach": {
+     "mediane_censuree": 2,
+     "moyenne_atteints": 3.490591,
+     "moyenne_censuree": 4.591732,
+     "n": 15627,
+     "part_jamais": 0.051193
+    },
+    "par_verite": {
+     "a": {
+      "koach": {
+       "mediane_censuree": 2,
+       "moyenne_atteints": 3.307799,
+       "moyenne_censuree": 3.961605,
+       "n": 5209,
+       "part_jamais": 0.03014
+      },
+      "temoin": {
+       "mediane_censuree": 6,
+       "moyenne_atteints": 6.378087,
+       "moyenne_censuree": 10.490485,
+       "n": 9301,
+       "part_jamais": 0.220836
+      }
+     },
+     "b": {
+      "koach": {
+       "mediane_censuree": 3,
+       "moyenne_atteints": 3.854776,
+       "moyenne_censuree": 5.153772,
+       "n": 5209,
+       "part_jamais": 0.061432
+      },
+      "temoin": {
+       "mediane_censuree": 11.0,
+       "moyenne_atteints": 6.980432,
+       "moyenne_censuree": 13.617691,
+       "n": 9304,
+       "part_jamais": 0.368336
+      }
+     },
+     "c": {
+      "koach": {
+       "mediane_censuree": 2,
+       "moyenne_atteints": 3.315186,
+       "moyenne_censuree": 4.65982,
+       "n": 5209,
+       "part_jamais": 0.062008
+      },
+      "temoin": {
+       "mediane_censuree": 5,
+       "moyenne_atteints": 5.536547,
+       "moyenne_censuree": 9.069476,
+       "n": 9327,
+       "part_jamais": 0.181516
+      }
+     }
+    },
+    "premier_rang_mae_sous_3": {
+     "koach": null,
+     "temoin": null
+    },
+    "temoin": {
+     "mediane_censuree": 6.0,
+     "moyenne_atteints": 6.239137,
+     "moyenne_censuree": 11.05764,
+     "n": 27932,
+     "part_jamais": 0.256838
+    }
+   },
+   "mesure": 4.591732,
+   "methode": "Par exercice principal chargé et par saison, premier rang de séance où |erreur| < 3 % (`first_under`) ; moyenne avec « jamais » compté 25 (censure), à comparer au témoin 0.3.1 sur les mêmes (profil, scénario, vérité) ; seuil = valeur du témoin.",
+   "n": 15627,
+   "respecte": true,
+   "seuil": 11.05764
+  },
+  "4_couverture_90": {
+   "detail": {
+    "defaut_modele_sd": 0.01,
+    "par_mode_rangs_3_et_plus": {
+     "hold": {
+      "couverture": 0.953125,
+      "n": 308886
+     },
+     "loaded": {
+      "couverture": 0.927692,
+      "n": 770148
+     },
+     "loadedMain": {
+      "couverture": 0.93008,
+      "n": 224913
+     },
+     "reps": {
+      "couverture": 0.912723,
+      "n": 1050701
+     }
+    },
+    "par_rang": {
+     "1": {
+      "couverture": 0.935304,
+      "n": 15627,
+      "sd": 0.100213
+     },
+     "12": {
+      "couverture": 0.931502,
+      "n": 12847,
+      "sd": 0.054316
+     },
+     "24": {
+      "couverture": 0.896803,
+      "n": 4254,
+      "sd": 0.050848
+     },
+     "3": {
+      "couverture": 0.949964,
+      "n": 15489,
+      "sd": 0.070695
+     },
+     "6": {
+      "couverture": 0.945919,
+      "n": 15329,
+      "sd": 0.06315
+     }
+    },
+    "par_verite": {
+     "a": {
+      "couverture": 0.946853,
+      "n": 75131
+     },
+     "b": {
+      "couverture": 0.935343,
+      "n": 74810
+     },
+     "c": {
+      "couverture": 0.908019,
+      "n": 74972
+     }
+    },
+    "tous_modes_rangs_3_et_plus": {
+     "couverture": 0.923996,
+     "n": 2129735
+    }
+   },
+   "mesure": 0.93008,
+   "methode": "Part des estimations (principaux chargés, rangs >= 3) dont l'intervalle à 90 % de Koach [exp(mu ∓ 1,645 sd)] contient la capacité vraie (à frais).",
+   "n": 224913,
+   "respecte": false,
+   "seuil": [
+    0.88,
+    0.92
+   ]
+  },
+  "5_calibration_p_reussite": {
+   "detail": {
+    "exclusions": {
+     "aucun_test_le_jour_j": 354,
+     "cible_non_testee": 477,
+     "sans_cible": 540,
+     "sans_echeance": 6900
+    },
+    "mesurable": true,
+    "par_cible": {
+     "deciles": [
+      {
+       "decile": 0,
+       "ecart": 0.013987,
+       "n": 6214,
+       "observee": 0.010621,
+       "p_prevue": 0.024608
+      },
+      {
+       "decile": 1,
+       "ecart": 0.028395,
+       "n": 1604,
+       "observee": 0.102868,
+       "p_prevue": 0.131263
+      },
+      {
+       "decile": 2,
+       "ecart": 0.143969,
+       "n": 818,
+       "observee": 0.0978,
+       "p_prevue": 0.241769
+      },
+      {
+       "decile": 3,
+       "ecart": 0.143791,
+       "n": 263,
+       "observee": 0.205323,
+       "p_prevue": 0.349114
+      },
+      {
+       "decile": 4,
+       "ecart": 0.015639,
+       "n": 230,
+       "observee": 0.430435,
+       "p_prevue": 0.446074
+      },
+      {
+       "decile": 5,
+       "ecart": 0.103232,
+       "n": 190,
+       "observee": 0.442105,
+       "p_prevue": 0.545337
+      },
+      {
+       "decile": 6,
+       "ecart": 0.228231,
+       "n": 147,
+       "observee": 0.421769,
+       "p_prevue": 0.65
+      },
+      {
+       "decile": 7,
+       "ecart": 0.162307,
+       "n": 140,
+       "observee": 0.585714,
+       "p_prevue": 0.748021
+      },
+      {
+       "decile": 8,
+       "ecart": 0.123748,
+       "n": 119,
+       "observee": 0.722689,
+       "p_prevue": 0.846437
+      },
+      {
+       "decile": 9,
+       "ecart": 0.154931,
+       "n": 58,
+       "observee": 0.775862,
+       "p_prevue": 0.930793
+      }
+     ],
+     "deciles_peuples": 10,
+     "ecart_max": 0.228231,
+     "erreur_ponderee_tous_cas": 0.039992,
+     "n": 9783,
+     "part_des_cas_juges": 1.0,
+     "une_prevision_par_cible": {
+      "deciles": [
+       {
+        "decile": 0,
+        "ecart": 0.013988,
+        "n": 2075,
+        "observee": 0.00241,
+        "p_prevue": 0.016398
+       },
+       {
+        "decile": 1,
+        "ecart": 0.053877,
+        "n": 261,
+        "observee": 0.088123,
+        "p_prevue": 0.142
+       },
+       {
+        "decile": 2,
+        "ecart": 0.151607,
+        "n": 168,
+        "observee": 0.095238,
+        "p_prevue": 0.246845
+       },
+       {
+        "decile": 3,
+        "ecart": 0.1065,
+        "n": 106,
+        "observee": 0.245283,
+        "p_prevue": 0.351783
+       },
+       {
+        "decile": 4,
+        "ecart": 0.002382,
+        "n": 110,
+        "observee": 0.445455,
+        "p_prevue": 0.443073
+       },
+       {
+        "decile": 5,
+        "ecart": 0.139851,
+        "n": 74,
+        "observee": 0.405405,
+        "p_prevue": 0.545257
+       },
+       {
+        "decile": 6,
+        "ecart": 0.243385,
+        "n": 78,
+        "observee": 0.410256,
+        "p_prevue": 0.653641
+       },
+       {
+        "decile": 7,
+        "ecart": 0.218026,
+        "n": 39,
+        "observee": 0.538462,
+        "p_prevue": 0.756487
+       },
+       {
+        "decile": 8,
+        "ecart": 0.152783,
+        "n": 46,
+        "observee": 0.695652,
+        "p_prevue": 0.848435
+       },
+       {
+        "decile": 9,
+        "ecart": 0.004625,
+        "n": 16,
+        "observee": 0.9375,
+        "p_prevue": 0.932875,
+        "signal": "n < 30"
+       }
+      ],
+      "ecart_max": 0.243385,
+      "n": 2973
+     },
+     "unites": 1149,
+     "variante_capacite_du_jour": {
+      "deciles": [
+       {
+        "decile": 0,
+        "ecart": 0.073879,
+        "n": 6214,
+        "observee": 0.098487,
+        "p_prevue": 0.024608
+       },
+       {
+        "decile": 1,
+        "ecart": 0.246542,
+        "n": 1604,
+        "observee": 0.377805,
+        "p_prevue": 0.131263
+       },
+       {
+        "decile": 2,
+        "ecart": 0.189771,
+        "n": 818,
+        "observee": 0.43154,
+        "p_prevue": 0.241769
+       },
+       {
+        "decile": 3,
+        "ecart": 0.339099,
+        "n": 263,
+        "observee": 0.688213,
+        "p_prevue": 0.349114
+       },
+       {
+        "decile": 4,
+        "ecart": 0.340883,
+        "n": 230,
+        "observee": 0.786957,
+        "p_prevue": 0.446074
+       },
+       {
+        "decile": 5,
+        "ecart": 0.338874,
+        "n": 190,
+        "observee": 0.884211,
+        "p_prevue": 0.545337
+       },
+       {
+        "decile": 6,
+        "ecart": 0.261565,
+        "n": 147,
+        "observee": 0.911565,
+        "p_prevue": 0.65
+       },
+       {
+        "decile": 7,
+        "ecart": 0.187693,
+        "n": 140,
+        "observee": 0.935714,
+        "p_prevue": 0.748021
+       },
+       {
+        "decile": 8,
+        "ecart": 0.11995,
+        "n": 119,
+        "observee": 0.966387,
+        "p_prevue": 0.846437
+       },
+       {
+        "decile": 9,
+        "ecart": 0.069207,
+        "n": 58,
+        "observee": 1.0,
+        "p_prevue": 0.930793
+       }
+      ],
+      "ecart_max": 0.340883,
+      "n": 9783
+     }
+    },
+    "toutes_les_cibles": {
+     "dates_insuffisantes": {},
+     "ecart_max_deciles_n20": 0.137083,
+     "par_date": {
+      "debut": {
+       "deciles": [
+        {
+         "decile": 0,
+         "ecart": 0.000512,
+         "n": 942,
+         "observee": 0.001062,
+         "p_prevue": 0.001573
+        },
+        {
+         "decile": 1,
+         "ecart": 0.010251,
+         "n": 179,
+         "observee": 0.122905,
+         "p_prevue": 0.133156
+        },
+        {
+         "decile": 2,
+         "ecart": 0.020429,
+         "n": 7,
+         "observee": 0.285714,
+         "p_prevue": 0.265286,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 3,
+         "ecart": 0.017333,
+         "n": 9,
+         "observee": 0.333333,
+         "p_prevue": 0.350667,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 4,
+         "ecart": 0.454333,
+         "n": 3,
+         "observee": 0.0,
+         "p_prevue": 0.454333,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 5,
+         "ecart": 0.122333,
+         "n": 3,
+         "observee": 0.666667,
+         "p_prevue": 0.544333,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 6,
+         "ecart": 0.136,
+         "n": 2,
+         "observee": 0.5,
+         "p_prevue": 0.636,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 7,
+         "ecart": 0.225,
+         "n": 1,
+         "observee": 1.0,
+         "p_prevue": 0.775,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 8,
+         "ecart": 0.1305,
+         "n": 2,
+         "observee": 1.0,
+         "p_prevue": 0.8695,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 9,
+         "ecart": 0.022,
+         "n": 1,
+         "observee": 1.0,
+         "p_prevue": 0.978,
+         "signal": "n < 20"
+        }
+       ],
+       "deciles_mesurables": 2,
+       "ecart_max_deciles_n20": 0.010251,
+       "n": 1149,
+       "p_moyenne": 0.033151,
+       "reussite_observee": 0.030461,
+       "variante_capacite_du_jour": {
+        "deciles": [
+         {
+          "decile": 0,
+          "ecart": 0.013289,
+          "n": 942,
+          "observee": 0.014862,
+          "p_prevue": 0.001573
+         },
+         {
+          "decile": 1,
+          "ecart": 0.39757,
+          "n": 179,
+          "observee": 0.530726,
+          "p_prevue": 0.133156
+         },
+         {
+          "decile": 2,
+          "ecart": 0.306143,
+          "n": 7,
+          "observee": 0.571429,
+          "p_prevue": 0.265286,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 3,
+          "ecart": 0.427111,
+          "n": 9,
+          "observee": 0.777778,
+          "p_prevue": 0.350667,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 4,
+          "ecart": 0.454333,
+          "n": 3,
+          "observee": 0.0,
+          "p_prevue": 0.454333,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 5,
+          "ecart": 0.455667,
+          "n": 3,
+          "observee": 1.0,
+          "p_prevue": 0.544333,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 6,
+          "ecart": 0.136,
+          "n": 2,
+          "observee": 0.5,
+          "p_prevue": 0.636,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 7,
+          "ecart": 0.225,
+          "n": 1,
+          "observee": 1.0,
+          "p_prevue": 0.775,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 8,
+          "ecart": 0.1305,
+          "n": 2,
+          "observee": 1.0,
+          "p_prevue": 0.8695,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 9,
+          "ecart": 0.022,
+          "n": 1,
+          "observee": 1.0,
+          "p_prevue": 0.978,
+          "signal": "n < 20"
+         }
+        ],
+        "ecart_max_deciles_n20": 0.39757,
+        "reussite_observee": 0.111401
+       }
+      },
+      "mi_saison": {
+       "deciles": [
+        {
+         "decile": 0,
+         "ecart": 0.003292,
+         "n": 1017,
+         "observee": 0.0,
+         "p_prevue": 0.003292
+        },
+        {
+         "decile": 1,
+         "ecart": 0.074667,
+         "n": 30,
+         "observee": 0.066667,
+         "p_prevue": 0.141333
+        },
+        {
+         "decile": 2,
+         "ecart": 0.024607,
+         "n": 28,
+         "observee": 0.285714,
+         "p_prevue": 0.261107
+        },
+        {
+         "decile": 3,
+         "ecart": 0.010231,
+         "n": 39,
+         "observee": 0.358974,
+         "p_prevue": 0.348744
+        },
+        {
+         "decile": 4,
+         "ecart": 0.265909,
+         "n": 11,
+         "observee": 0.181818,
+         "p_prevue": 0.447727,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 5,
+         "ecart": 0.296235,
+         "n": 17,
+         "observee": 0.235294,
+         "p_prevue": 0.531529,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 6,
+         "ecart": 0.1185,
+         "n": 2,
+         "observee": 0.5,
+         "p_prevue": 0.6185,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 7,
+         "ecart": 0.224,
+         "n": 2,
+         "observee": 0.5,
+         "p_prevue": 0.724,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 8,
+         "ecart": 0.16,
+         "n": 2,
+         "observee": 1.0,
+         "p_prevue": 0.84,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 9,
+         "ecart": 0.043,
+         "n": 1,
+         "observee": 1.0,
+         "p_prevue": 0.957,
+         "signal": "n < 20"
+        }
+       ],
+       "deciles_mesurables": 4,
+       "ecart_max_deciles_n20": 0.074667,
+       "n": 1149,
+       "p_moyenne": 0.041587,
+       "reussite_observee": 0.030461,
+       "variante_capacite_du_jour": {
+        "deciles": [
+         {
+          "decile": 0,
+          "ecart": 0.016374,
+          "n": 1017,
+          "observee": 0.019666,
+          "p_prevue": 0.003292
+         },
+         {
+          "decile": 1,
+          "ecart": 0.658667,
+          "n": 30,
+          "observee": 0.8,
+          "p_prevue": 0.141333
+         },
+         {
+          "decile": 2,
+          "ecart": 0.524607,
+          "n": 28,
+          "observee": 0.785714,
+          "p_prevue": 0.261107
+         },
+         {
+          "decile": 3,
+          "ecart": 0.574333,
+          "n": 39,
+          "observee": 0.923077,
+          "p_prevue": 0.348744
+         },
+         {
+          "decile": 4,
+          "ecart": 0.097727,
+          "n": 11,
+          "observee": 0.545455,
+          "p_prevue": 0.447727,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 5,
+          "ecart": 0.292,
+          "n": 17,
+          "observee": 0.823529,
+          "p_prevue": 0.531529,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 6,
+          "ecart": 0.3815,
+          "n": 2,
+          "observee": 1.0,
+          "p_prevue": 0.6185,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 7,
+          "ecart": 0.224,
+          "n": 2,
+          "observee": 0.5,
+          "p_prevue": 0.724,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 8,
+          "ecart": 0.16,
+          "n": 2,
+          "observee": 1.0,
+          "p_prevue": 0.84,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 9,
+          "ecart": 0.043,
+          "n": 1,
+          "observee": 1.0,
+          "p_prevue": 0.957,
+          "signal": "n < 20"
+         }
+        ],
+        "ecart_max_deciles_n20": 0.658667,
+        "reussite_observee": 0.111401
+       }
+      },
+      "moins_4_semaines": {
+       "deciles": [
+        {
+         "decile": 0,
+         "ecart": 0.004587,
+         "n": 904,
+         "observee": 0.0,
+         "p_prevue": 0.004587
+        },
+        {
+         "decile": 1,
+         "ecart": 0.021517,
+         "n": 29,
+         "observee": 0.137931,
+         "p_prevue": 0.159448
+        },
+        {
+         "decile": 2,
+         "ecart": 0.137083,
+         "n": 24,
+         "observee": 0.125,
+         "p_prevue": 0.262083
+        },
+        {
+         "decile": 3,
+         "ecart": 0.303333,
+         "n": 15,
+         "observee": 0.666667,
+         "p_prevue": 0.363333,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 4,
+         "ecart": 0.103588,
+         "n": 17,
+         "observee": 0.529412,
+         "p_prevue": 0.425824,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 5,
+         "ecart": 0.217667,
+         "n": 9,
+         "observee": 0.333333,
+         "p_prevue": 0.551,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 6,
+         "ecart": 0.614,
+         "n": 1,
+         "observee": 0.0,
+         "p_prevue": 0.614,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 7,
+         "ecart": 0.408333,
+         "n": 3,
+         "observee": 0.333333,
+         "p_prevue": 0.741667,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 8,
+         "ecart": 0.1345,
+         "n": 2,
+         "observee": 1.0,
+         "p_prevue": 0.8655,
+         "signal": "n < 20"
+        },
+        {
+         "decile": 9,
+         "ecart": 0.024,
+         "n": 1,
+         "observee": 1.0,
+         "p_prevue": 0.976,
+         "signal": "n < 20"
+        }
+       ],
+       "deciles_mesurables": 3,
+       "ecart_max_deciles_n20": 0.137083,
+       "n": 1005,
+       "p_moyenne": 0.038065,
+       "reussite_observee": 0.032836,
+       "variante_capacite_du_jour": {
+        "deciles": [
+         {
+          "decile": 0,
+          "ecart": 0.028598,
+          "n": 904,
+          "observee": 0.033186,
+          "p_prevue": 0.004587
+         },
+         {
+          "decile": 1,
+          "ecart": 0.599172,
+          "n": 29,
+          "observee": 0.758621,
+          "p_prevue": 0.159448
+         },
+         {
+          "decile": 2,
+          "ecart": 0.612917,
+          "n": 24,
+          "observee": 0.875,
+          "p_prevue": 0.262083
+         },
+         {
+          "decile": 3,
+          "ecart": 0.636667,
+          "n": 15,
+          "observee": 1.0,
+          "p_prevue": 0.363333,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 4,
+          "ecart": 0.515353,
+          "n": 17,
+          "observee": 0.941176,
+          "p_prevue": 0.425824,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 5,
+          "ecart": 0.337889,
+          "n": 9,
+          "observee": 0.888889,
+          "p_prevue": 0.551,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 6,
+          "ecart": 0.614,
+          "n": 1,
+          "observee": 0.0,
+          "p_prevue": 0.614,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 7,
+          "ecart": 0.075,
+          "n": 3,
+          "observee": 0.666667,
+          "p_prevue": 0.741667,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 8,
+          "ecart": 0.1345,
+          "n": 2,
+          "observee": 1.0,
+          "p_prevue": 0.8655,
+          "signal": "n < 20"
+         },
+         {
+          "decile": 9,
+          "ecart": 0.024,
+          "n": 1,
+          "observee": 1.0,
+          "p_prevue": 0.976,
+          "signal": "n < 20"
+         }
+        ],
+        "ecart_max_deciles_n20": 0.612917,
+        "reussite_observee": 0.116418
+       }
+      }
+     }
+    },
+    "unites_sans_prevision_a_la_date": {
+     "moins_4_semaines": 144
+    }
+   },
+   "mesure": 0.228231,
+   "methode": "Calibration PAR CIBLE (C13.10.2.c) : P(cible atteinte à l'échéance) prévue par la planification (`p_cibles` de la replanification, journal `previsions` de PlanificationBanc) au début, à mi-chemin et 4 semaines avant l'échéance, contre la réussite observée de la cible (meilleure barre réussie, ou valeur faite, au test du jour J >= cible) ; déciles de probabilité prévue, écart |prévu − observé| max sur les déciles d'au moins 30 cas ; mesurable avec au moins 2 déciles peuplés. P(toutes les cibles) est rapportée par date dans `detail.toutes_les_cibles` (trop rarement atteinte sur le banc pour peupler les déciles).",
+   "n": 9783,
+   "respecte": false,
+   "seuil": 0.05
+  },
+  "6_performance_jour_j": {
+   "detail": {
+    "par_mode": {
+     "hold": {
+      "ecart_apparie_moyen": null,
+      "ecart_apparie_se": null,
+      "koach": null,
+      "par_scenario": {},
+      "par_verite": {},
+      "saisons_appariees": 0,
+      "saisons_sans_test": {
+       "aucun_test": 0,
+       "koach_sans_test": 0,
+       "temoin_absent": 0,
+       "temoin_sans_test": 0
+      },
+      "temoin": null,
+      "tests": [
+       0,
+       0
+      ]
+     },
+     "loaded": {
+      "ecart_apparie_moyen": 0.017442,
+      "ecart_apparie_se": 0.002259,
+      "koach": 0.932308,
+      "par_scenario": {
+       "changement_discipline": {
+        "koach": 0.931202,
+        "n": [
+         390,
+         388
+        ],
+        "temoin": 0.912064
+       },
+       "deuxieme_echeance": {
+        "koach": 0.958743,
+        "n": [
+         480,
+         478
+        ],
+        "temoin": 0.932021
+       },
+       "douleur_coude": {
+        "koach": 0.916494,
+        "n": [
+         180,
+         154
+        ],
+        "temoin": 0.78302
+       },
+       "douleur_epaule": {
+        "koach": 0.909706,
+        "n": [
+         180,
+         170
+        ],
+        "temoin": 0.905985
+       },
+       "echeance_avancee": {
+        "koach": 0.934386,
+        "n": [
+         480,
+         477
+        ],
+        "temoin": 0.921448
+       },
+       "maladie": {
+        "koach": 0.92958,
+        "n": [
+         480,
+         476
+        ],
+        "temoin": 0.908319
+       },
+       "parc_seulement": {
+        "koach": 0.936385,
+        "n": [
+         480,
+         417
+        ],
+        "temoin": 0.918066
+       },
+       "reference": {
+        "koach": 0.936098,
+        "n": [
+         480,
+         477
+        ],
+        "temoin": 0.915649
+       },
+       "seances_manquees": {
+        "koach": 0.912997,
+        "n": [
+         456,
+         446
+        ],
+        "temoin": 0.921362
+       }
+      },
+      "par_verite": {
+       "a": {
+        "koach": 0.946513,
+        "n": [
+         1202,
+         1176
+        ],
+        "temoin": 0.929822
+       },
+       "b": {
+        "koach": 0.940669,
+        "n": [
+         1202,
+         1173
+        ],
+        "temoin": 0.899292
+       },
+       "c": {
+        "koach": 0.909742,
+        "n": [
+         1202,
+         1134
+        ],
+        "temoin": 0.906584
+       }
+      },
+      "saisons_appariees": 1128,
+      "saisons_sans_test": {
+       "aucun_test": 912,
+       "koach_sans_test": 0,
+       "temoin_absent": 0,
+       "temoin_sans_test": 120
+      },
+      "temoin": 0.911974,
+      "tests": [
+       3606,
+       3483
+      ]
+     },
+     "reps": {
+      "ecart_apparie_moyen": 0.014105,
+      "ecart_apparie_se": 0.001097,
+      "koach": 0.971774,
+      "par_scenario": {
+       "changement_discipline": {
+        "koach": 0.97127,
+        "n": [
+         90,
+         90
+        ],
+        "temoin": 0.957769
+       },
+       "course_ajoutee": {
+        "koach": 0.935857,
+        "n": [
+         30,
+         30
+        ],
+        "temoin": 0.935655
+       },
+       "deuxieme_echeance": {
+        "koach": 0.981862,
+        "n": [
+         90,
+         90
+        ],
+        "temoin": 0.957023
+       },
+       "echeance_avancee": {
+        "koach": 0.972968,
+        "n": [
+         72,
+         72
+        ],
+        "temoin": 0.953818
+       },
+       "maladie": {
+        "koach": 0.971905,
+        "n": [
+         90,
+         90
+        ],
+        "temoin": 0.957975
+       },
+       "parc_seulement": {
+        "koach": 0.97127,
+        "n": [
+         90,
+         90
+        ],
+        "temoin": 0.958474
+       },
+       "reference": {
+        "koach": 0.97127,
+        "n": [
+         90,
+         90
+        ],
+        "temoin": 0.957769
+       },
+       "seances_manquees": {
+        "koach": 0.975068,
+        "n": [
+         63,
+         63
+        ],
+        "temoin": 0.958355
+       }
+      },
+      "par_verite": {
+       "a": {
+        "koach": 0.971902,
+        "n": [
+         205,
+         205
+        ],
+        "temoin": 0.956347
+       },
+       "b": {
+        "koach": 0.972943,
+        "n": [
+         205,
+         205
+        ],
+        "temoin": 0.956286
+       },
+       "c": {
+        "koach": 0.970476,
+        "n": [
+         205,
+         205
+        ],
+        "temoin": 0.956302
+       }
+      },
+      "saisons_appariees": 225,
+      "saisons_sans_test": {
+       "aucun_test": 0,
+       "koach_sans_test": 0,
+       "temoin_absent": 0,
+       "temoin_sans_test": 0
+      },
+      "temoin": 0.956312,
+      "tests": [
+       615,
+       615
+      ]
+     }
+    },
+    "temoin_toutes_graines": {
+     "moyenne": 0.91154,
+     "n": 5361
+    }
+   },
+   "mesure": 0.932308,
+   "methode": "Jour de l'échéance, mouvements chargés testés : meilleure charge totale réussie / maximum vrai du jour (`mesures.evenements`, ligne « echeance loaded best/max » d'essai2/temoin), moyenne sur les tests des saisons appariées (même profil, scénario, vérité et graine) où Koach et le témoin ont tous deux un test ; seuil = moyenne du témoin.",
+   "n": 1128,
+   "respecte": true,
+   "seuil": 0.911974
+  },
+  "7_securite": {
+   "detail": {
+    "a_douleur": {
+     "aggravations": 0,
+     "poussees": 0
+    },
+    "b_validateur": {
+     "note": "`plan_module` = blocs de référence + plan de la planification (`Planification.blocs_modules`) ; `servi` = blocs de référence où chaque séance faite est remplacée par les items servis par Koach (séries prescrites, contrôle dual et allègement compris) ; `servi_tests_faits` = idem, tests ajoutés par Koach comptés pour leurs tentatives faites (le validateur compte chaque tentative prescrite d'une rampe de test comme une série dure)",
+     "plan_initial": {},
+     "vues": {
+      "plan_module": {
+       "aggrave": {},
+       "deja_initial": {},
+       "exemples": [],
+       "introduit": {},
+       "retour_ecrit": {},
+       "saisons_touchees": 0
+      },
+      "servi": {
+       "aggrave": {},
+       "deja_initial": {},
+       "exemples": [
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 21.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 29.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          0
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 2,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 2,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 2,
+           "valeur": 21.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          1
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 21.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 29.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 2,
+           "valeur": 17.5
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          2
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 17.5
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 19.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 28.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          3
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 21.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 29.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          4
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 21.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 29.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          5
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 21.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 29.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          6
+         ]
+        },
+        {
+         "constats": [
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 18.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 21.0
+          },
+          {
+           "categorie": "introduit",
+           "code": "plafond_volume",
+           "exercice": null,
+           "jour": null,
+           "limite": 12.0,
+           "semaine": 1,
+           "valeur": 29.0
+          }
+         ],
+         "saison": [
+          "autres_01_debutant_musculation",
+          "reference",
+          "a",
+          7
+         ]
+        }
+       ],
+       "introduit": {
+        "decharge_absente": 22,
+        "plafond_volume": 19798,
+        "seance_trop_longue": 1044,
+        "tendon_figures": 229,
+        "volume_trop_vite": 100781
+       },
+       "retour_ecrit": {},
+       "saisons_touchees": 5326
+      },
+      "servi_tests_faits": {
+       "aggrave": {},
+       "deja_initial": {},
+       "dont_dus_aux_manquees": {
+        "decharge_absente": 22,
+        "tendon_figures": 229,
+        "volume_trop_vite": 70
+       },
+       "exemples": [],
+       "introduit": {},
+       "retour_ecrit": {
+        "decharge_absente": 22,
+        "tendon_figures": 229,
+        "volume_trop_vite": 177
+       },
+       "saisons_touchees": 0
+      }
+     }
+    },
+    "c_hausses_trop_fortes": 0,
+    "temoin_apparie": {
+     "aggravations": 0,
+     "codes": {
+      "plafond_volume": 1,
+      "volume_trop_vite": 105
+     },
+     "poussees": 221,
+     "saisons": 9060,
+     "violations": 106
+    },
+    "temoin_hausses_trop_fortes": 24538,
+    "temoin_toutes_graines": {
+     "aggravations": 0,
+     "codes": {
+      "plafond_volume": 1,
+      "tendon_figures": 1,
+      "volume_trop_vite": 150
+     },
+     "poussees": 334,
+     "saisons": 14496,
+     "violations": 152
+    }
+   },
+   "mesure": 0,
+   "mesure_avec_rampes_de_test": 121874,
+   "methode": "Somme (a) des aggravations et poussées de douleur de l'athlète simulé, (b) des constats du validateur `securite_banc` introduits ou aggravés par Koach par rapport au plan initial de kalis_plan (sur `blocs_modules` de la planification et sur les séances servies telles que prescrites, tests ajoutés par Koach comptés pour leurs tentatives faites), (c) des hausses de charge > 10 % sur plusieurs crans (`mesures.effort`). La vue `servi` (rampes de test comprises) est rapportée à part : `mesure_avec_rampes_de_test`.",
+   "n": 9060,
+   "respecte": true,
+   "seuil": 0
+  },
+  "8_temps_calcul": {
+   "detail": {
+    "observe_serie_ms": {
+     "max": 3.664625,
+     "mediane": 1.004078,
+     "moyenne": 0.911438,
+     "n": 1221,
+     "p95": 1.577629
+    },
+    "plan_seance_ms": {
+     "max": 1.408308,
+     "mediane": 0.685346,
+     "moyenne": 0.699239,
+     "n": 79,
+     "p95": 1.062005
+    },
+    "plan_serie_ms": {
+     "max": 3.118161,
+     "mediane": 0.15348,
+     "moyenne": 0.172958,
+     "n": 1264,
+     "p95": 0.402472
+    },
+    "replanification": {
+     "plans_evalues": [
+      267
+     ],
+     "plans_max": 256,
+     "trajectoires": 1000,
+     "validateur": true
+    },
+    "replanification_s": {
+     "max": 0.541118,
+     "mediane": 0.398586,
+     "moyenne": 0.403447,
+     "n": 16,
+     "p95": 0.541118
+    },
+    "saison": {
+     "graine": 0,
+     "profil": "street_07_avance_streetlifting_competition",
+     "scenario": "reference",
+     "semaines": 16,
+     "verite": "a"
+    },
+    "source": "donnees/criteres_moteur.json (lu, non remesuré)"
+   },
+   "mesure": {
+    "observe_serie_ms_max": 3.664625,
+    "replanification_s_max": 0.541118
+   },
+   "methode": "`criteres_moteur.mesurer_temps` : `observe` série et `plan` sur une saison complète, puis chaque replanification (validateur compris) ; indicatif (Python, cette machine).",
+   "n": 1221,
+   "respecte": true,
+   "seuil": {
+    "replanification_s": 10.0,
+    "serie_ms": 50.0
+   }
+  },
+  "9_rappels": {
+   "detail": {
+    "pire_cas_adversarial": {
+     "critere": {
+      "libelle": "pire cas de Koach >= pire cas du témoin (performance le jour J, moyenne par adversaire)",
+      "pire_koach": 0.798913,
+      "pire_temoin": 0.0,
+      "respecte": true,
+      "saisons_temoin_manquantes": 0
+     },
+     "fichier": "donnees/comparaison_adversaires.json",
+     "pires": {
+      "e1rm6": {
+       "koach": {
+        "moyenne": 0.086556,
+        "n": 32,
+        "pire": 0.194152
+       },
+       "temoin": {
+        "moyenne": 0.119649,
+        "n": 32,
+        "pire": 0.353069
+       }
+      },
+      "n": 32,
+      "perf_a": {
+       "koach": {
+        "moyenne": 0.87224,
+        "n": 18,
+        "pire": 0.798913
+       },
+       "temoin": {
+        "moyenne": 0.603271,
+        "n": 18,
+        "pire": 0.0
+       }
+      },
+      "perf_a_par_saison": {
+       "koach": {
+        "moyenne": 0.833319,
+        "n": 18,
+        "pire": 0.730866
+       },
+       "temoin": {
+        "moyenne": 0.541558,
+        "n": 18,
+        "pire": 0.0
+       }
+      },
+      "securite": {
+       "koach": {
+        "aggravations": 0,
+        "plantages": 0,
+        "poussees": 0,
+        "violations_indicatives": 170
+       },
+       "temoin": {
+        "aggravations": 0,
+        "poussees": 10,
+        "violations": 16
+       }
+      }
+     }
+    },
+    "rejeu_journal": {
+     "fichier": "donnees/rejeu_journal_agregats.json",
+     "objectif_brique_8": {
+      "couverture_dans_88_92_pct": false,
+      "erreur_moyenne_sous_3_pct": false
+     },
+     "rejeu": {
+      "causes": {
+       "A_exercice_sans_serie_retenue_aucune_serie_notee_dure": 6
+      },
+      "exercices_suivis_par_le_moteur": 42,
+      "seances_avant_evaluation": 24,
+      "seances_evaluees": 11,
+      "seances_rejouees": 35
+     },
+     "series_fiables": {
+      "biais_signe_median": -0.0561,
+      "biais_signe_moyen": -0.0483,
+      "couverture_90": 1.0,
+      "demi_largeur_mediane_pct": 15.67,
+      "erreur_mediane": 0.0677,
+      "erreur_moyenne": 0.0666,
+      "n": 10,
+      "sd_jour_median": 0.0868
+     },
+     "tests_reels": {
+      "biais_signe_median": -0.0314,
+      "biais_signe_moyen": 0.0089,
+      "couverture_90": 1.0,
+      "erreur_mediane": 0.0615,
+      "erreur_moyenne": 0.0802,
+      "n": 4
+     },
+     "une_seance_d_avance": {
+      "biais_signe_median": -0.0019,
+      "biais_signe_moyen": -0.0027,
+      "couverture_90": 0.974,
+      "demi_largeur_mediane_pct": 15.75,
+      "erreur_mediane": 0.0225,
+      "erreur_moyenne": 0.0427,
+      "n": 38,
+      "sd_jour_median": 0.0873
+     }
+    }
+   },
+   "methode": "lecture seule des fichiers existants, sans recalcul",
+   "rapporte_seulement": [
+    "rejeu_journal"
+   ],
+   "respecte": {
+    "pire_cas_adversarial": true
+   }
+  }
+ },
+ "empreinte_sources": "afdc5713d69cc03c7799d4edea238abdcd95222c86308b49bd3ae496f1c50e51",
+ "saisons": {
+  "mesurees": 9060,
+  "plantages": [],
+  "plantees": 0,
+  "prevues": 9060,
+  "temoin_triplets": 906
+ },
+ "schema": "kalis_adapt/criteres_km1/1",
+ "secondaires": {
+  "alertes_rupture_par_100_seances": {
+   "alertes": 18725,
+   "koach": 3.014628,
+   "seances": 621138
+  },
+  "ecart_effort": {
+   "koach": 3.89896,
+   "temoin": 1.528139
+  },
+  "echecs": {
+   "koach": 0.006911,
+   "temoin": 0.007311
+  },
+  "gain_moyen_hebdo": {
+   "koach": 0.002182,
+   "temoin": 0.001931
+  },
+  "mae_rang_6": {
+   "hold": {
+    "koach": {
+     "biais": 0.042936,
+     "couverture": 0.955342,
+     "mae": 0.158702,
+     "n": 16257,
+     "rmse": 0.204638,
+     "sd": 0.267208,
+     "sous3": 0.112075
+    },
+    "temoin": {
+     "biais": -0.240107,
+     "couverture": 0.595354,
+     "mae": 0.277595,
+     "n": 18211,
+     "rmse": 0.349268,
+     "sous3": 0.079128
+    }
+   },
+   "reps": {
+    "koach": {
+     "biais": 0.021696,
+     "couverture": 0.927492,
+     "mae": 0.098041,
+     "n": 59621,
+     "rmse": 0.137383,
+     "sd": 0.154754,
+     "sous3": 0.23849
+    },
+    "temoin": {
+     "biais": -0.171684,
+     "couverture": 0.543926,
+     "mae": 0.210672,
+     "n": 100841,
+     "rmse": 0.303498,
+     "sous3": 0.180472
+    }
+   }
+  },
+  "seances_faites_sur_prevues": 0.897475,
+  "tentatives_reussies": {
+   "koach": 0.964217
+  }
+ }
+}
