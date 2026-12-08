@@ -31,7 +31,14 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
    (b) ; séries à 1,5 en réserve ou moins 9,9 % → 7,3 % (a), couverture 80,6 % → 87,1 %. Notes au poids du corps :
    écart des notes fermées −6,1 → −5,2 répétitions ; notes ouvertes des séries chargées prévues 32 % → 26 %
    (observées 7 %).
-5. **Mesure, banc** : (à compléter : run a, graines 0-9 ; campagne complète).
+5. **Mesure, banc** (run 48076380337, graines 0-9, 9 060 saisons appariées, même code avec les paramètres de 1.0.9
+   puis de 1.0.10 ; bruit des critères mesuré en KR1 entre parenthèses) : e1RM rang 6 3,78 % → 3,78 % (0,15 pt) ;
+   mauvais jour 0,86 % → 0,87 % ; convergence 4,580 → 4,592 (0,30) ; couverture 92,94 % → 93,01 % (0,8 pt) ;
+   calibration (indicateur) 21,1 → 22,8 pts ; jour J 0,9313 → 0,9323 (0,005) ; sécurité 0 → 0 ; 0 saison
+   plantée. Secondaires : erreur des répétitions à six séances 9,49 % → 9,80 %, écart d'effort 3,955 → 3,899,
+   alertes de rupture 2,96 → 3,02 pour 100 séances. Briques 6-7 (`banc.validation_koach`, 34 profils × 3 vérités ×
+   graines 0-2) : saisons « maladie » où l'alerte mène à la semaine allégée 152 → 157 sur 306 ; fausses alertes sur
+   la référence 1,14 → 1,19 pour 100 séances. Campagne complète : `docs/CRITERES_KM8.md`.
 6. **Écartés (mesurés sur J2, sans gain ou pire)** : biais proportionnel et bruit des notes appris des seules séries
    chargées (5,7 %, et l'écart au poids du corps s'aggrave) ; projection du biais proportionnel dans ses bornes
    (7,1 % : l'information des notes passe dans la capacité) ; écart-type a priori de l'échelle de courbe par
@@ -79,7 +86,13 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
 
 ## E. Tests
 
-14. `tests/test_km8.py` (10 tests), `test/koach_km8_test.dart` (parité une à une avec `test/fixtures/km8/km8.json`,
+14. `tests/test_briques_6_7_banc.py` : `test_maladie_alerte_et_semaine_allegee` passe sur la graine 0 (vérité a)
+   au lieu de 1 : sur les 12 saisons « maladie » du profil (vérités a-c, graines 0-3), la chaîne alerte → « fatigue »
+   → semaine allégée passe dans 11 avec 1.0.10, 10 avec la lecture de 1.0.9 ; la graine 1 a désormais une alerte
+   avant la maladie (« rien de spécial », élargissement) et plus d'alerte pendant. `banc/acceleration.py` :
+   empreinte lue dans une copie neuve de `koach/numerique.py` (juste quand l'accélérateur est déjà branché).
+   `kalis_bench` `test/km2_adversaire_test.dart` : sortie Python de la saison adverse recalculée (Koach 1.0.10).
+15. `tests/test_km8.py` (11 tests), `test/koach_km8_test.dart` (parité une à une avec `test/fixtures/km8/km8.json`,
    produite par `fixtures/generer_km8.py` : 11 scénarios ; rejeu du journal ; journal réparé ; règle des
    excentriques sur tout le catalogue). Fixtures de parité régénérées (`generer.py`, `generer_km7.py`,
    `test/fixtures/km2c2/generer_km2c2.py`).

@@ -47,7 +47,14 @@ def test_maladie_alerte_et_semaine_allegee():
     # Saison où la détection de rupture (BOCPD) se lève pendant la maladie
     # (le seuil de secours « résidu d'e1RM > 5 % deux semaines de suite » ne
     # se lève pas pour une maladie d'une semaine : mesuré, voir LIVRAISON).
-    s, pol, tour = _conduire('autres_02_hypertrophie_intermediaire', 'maladie', 'a', 1,
+    # 1.0.10 (KM8) : graine 0 au lieu de 1. Sur les 12 saisons de ce profil
+    # (vérités a-c, graines 0-3), la chaîne complète du test passe dans 11
+    # avec 1.0.10 et 10 avec la lecture de 1.0.9 ; la graine 1 (vérité a) a
+    # désormais une alerte au jour 31, avant la maladie (« rien de spécial »,
+    # élargissement), et plus d'alerte pendant. Sur 306 saisons « maladie »
+    # (34 profils, graines 0-2), action attendue dans 157 saisons contre 152
+    # (CHANGEMENTS_1_0_10.md § A).
+    s, pol, tour = _conduire('autres_02_hypertrophie_intermediaire', 'maladie', 'a', 0,
                              briques=('surveillance',))
     j = ek.journaux(pol)['SurveillanceBanc']
     diag = [e for e in j if e['type'] == 'diagnostic']

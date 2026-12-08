@@ -306,3 +306,16 @@ def test_negatifs_au_plus_5_repetitions():
     assert (dep['sw-dips-negatifs']['repsLow'], dep['sw-dips-negatifs']['repsHigh']) == (4, 5)
     # Les autres gardent leur a priori (dips aux barres : plus de 5).
     assert dep['sw-dips-barres-paralleles']['repsHigh'] > 5
+
+
+def test_regle_excentrique_egale_au_catalogue():
+    """La règle de l'identifiant rend les exercices `contractionMode:
+    eccentric` du catalogue, sauf le depth drop (réception, pas une descente
+    contrôlée), et aucun autre."""
+    vus = 0
+    for x in INFOS:
+        if x['id'] == 'mu-depth-drop':
+            continue
+        assert rp.excentrique(x['id']) == (x.get('contractionMode') == 'eccentric'), x['id']
+        vus += rp.excentrique(x['id'])
+    assert vus == 21

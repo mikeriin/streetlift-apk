@@ -37,20 +37,27 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
 - `kalis_bench` : `test/km2_adversaire_test.dart` constante `_evaluationPython` recalculée (Koach 1.0.10 Python).
 - Agrégats publiables du critère 10 : `~/Kalis/travail/km8_publier.py` -> `critere10_km8_2026-12-08.json`.
 
+- Run a **48076380337 fini** (ne pas relancer) : 9 060 saisons par variante, 0 plantée (aucun recul d'horloge sur le
+  banc) ; base -> 1.0.10 : e1RM 3,78 -> 3,78 % ; mauvais jour 0,86 -> 0,87 ; convergence 4,580 -> 4,592 ;
+  couverture 92,94 -> 93,01 ; calibration 21,1 -> 22,8 ; jour J 0,9313 -> 0,9323 ; sécurité 0. Accélérateur actif.
+  **Décision : 1.0.10 retenu tel quel** (écarts dans le bruit de KR1).
+- Briques 6-7 (local, 306 saisons par scénario) : maladie -> semaine allégée 152 -> 157 ; fausses alertes 1,14 -> 1,19.
+  Test maladie passé à la graine 0 (11/12 saisons du profil en 1.0.10, 10/12 en 1.0.9). Test Python des excentriques.
+- Run de régénération **48082334430** (claude/ci-cp-b, vert) : 30 fixtures reprises dans l'arbre de travail ;
+  pytest fixtures 56 verts sur la CI ; Dart kalis_adapt 439 et kalis_bench 296 verts en local.
+
 ## En cours
 
-- Run CI a = **48076380337** (claude/ci-cp-a, commit b20016a4, lancé 14:00 UTC ; ne pas relancer s'il tourne ou a
-  fini) : base (paramètres 1.0.9, code du lot) contre 1.0.10, graines 0-9, Python accéléré ; recul d'horloge =
-  saison plantée. Part 61 (pytest) rouge attendu (fixtures et documents pas à jour dans b20016a4).
-- Mesure locale des briques 6-7 (scratchpad `km8_rupture.py`, 3 graines, avec et sans la clé) pour juger
-  `test_maladie_alerte_et_semaine_allegee` sur des agrégats.
+- Relecture indépendante (sous-agent) du diff du lot, avant de commiter et de lancer la campagne complète.
 
 ## Reste à faire
 
-1. Lire le run a et la mesure des briques 6-7 ; décider ; finir `CHANGEMENTS_1_0_10.md` ; test maladie.
-2. Régénérer les fixtures sur la CI (Python 3.11, libm) et les reprendre dans l'arbre.
-3. Campagne complète (scripts prêts : scratchpad `ci_final/`, DEV_PARTS 1-34, 41-46, 61-64, 101-150, 151-158).
-4. Relecture indépendante, publication (`moteurs`, `etiquettes/kalis_adapt-v1.0.9`), livraison.
+1. Corriger les points bloquants de la relecture ; commit du lot sur `moteurs` (local).
+2. Campagne complète sur claude/ci-cp-a (scripts `SAUVEGARDE_CI/ci_final/`, `ci_arbre.sh a "<msg>" ci_final`) et
+   contrôle complet (workflow de `moteurs`, arbre exact du commit) sur claude/ci-cp-b, en même temps.
+3. `docs/CRITERES_KM8.md` + `docs/data/km8/` ; critère 10 publié (`km8_publier.py` ->
+   `pipeline/cp/donnees/critere10_km8_2026-12-08.json`) ; LIVRAISON_KM8, ETAT « livré », DECISIONS C17.57.
+4. Publication : push `moteurs`, étiquette `etiquettes/kalis_adapt-v1.0.9`.
 
 ## Décisions prises
 
