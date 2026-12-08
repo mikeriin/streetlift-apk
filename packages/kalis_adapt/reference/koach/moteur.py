@@ -129,19 +129,22 @@ class Koach(object):
 
     def _jour_monotone(self, jour, seance):
         """Jour interne d'un événement daté (1.0.10, KM8) : [jour] + décalage.
-        Une séance ([seance] vrai) postérieure ou égale à la dernière séance
-        mais antérieure au jour le plus avancé déjà vu (une fin de semaine
-        versée en avance) est posée à ce jour (recul compté, décalage accru
+        Une séance ([seance] vrai) postérieure à la dernière séance mais
+        antérieure au jour le plus avancé déjà vu (une fin de semaine versée
+        en avance) est posée à ce jour (recul compté, décalage accru
         d'autant) : le modèle ne reste pas figé et la règle de coupure voit
         l'écart réel depuis la dernière séance. Une séance antérieure à la
         dernière séance (saisie hors ordre) garde son jour, sans décalage
-        nouveau (lecture de 1.0.9, comptée). Une fin de semaine en retard ne
-        recule jamais l'horloge (`Modele.avancer` l'ignore)."""
+        nouveau (lecture de 1.0.9, comptée) ; une séance du même jour que la
+        dernière aussi (séance recommencée : pas un changement de cadre, sans
+        compte). Une fin de semaine en retard ne recule jamais l'horloge
+        (`Modele.avancer` l'ignore)."""
         j = jour + self.horloge['decalage']
         if seance and self.jour_seance is not None and j < self.jour_seance:
             self.horloge['hors_ordre'] += 1
             return j
-        if seance and self.jour_max is not None and j < self.jour_max:
+        if seance and self.jour_max is not None and j < self.jour_max and (
+                self.jour_seance is None or j > self.jour_seance):
             recul = self.jour_max - j
             self.horloge['decalage'] += recul
             self.horloge['reculs'] += 1

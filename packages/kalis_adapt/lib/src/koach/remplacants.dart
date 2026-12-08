@@ -74,7 +74,8 @@ bool koachExcentrique(String exId) =>
 /// mesuré ([mesure] faux) d'un exercice qui ne l'est pas [oId] : au-delà de
 /// [koachExcentriqueRepsMax], la plage convertie de 5 (4-5), quelle que soit
 /// son origine (plage écrite gardée en même unité, défaut 6-8 d'un négatif
-/// lesté, a priori). Sinon ([lo], [hi]) inchangés (`borne_excentrique`).
+/// lesté, a priori) ; un bas déjà plus petit est gardé (3-8 → 3-5). Sinon
+/// ([lo], [hi]) inchangés (`borne_excentrique`).
 (Object?, Object?) koachBorneExcentrique(
   String? oId,
   String cId,
@@ -92,7 +93,11 @@ bool koachExcentrique(String exId) =>
   if (dbl(v) <= koachExcentriqueRepsMax) {
     return (lo, hi);
   }
-  return koachPlageConvertie(koachExcentriqueRepsMax);
+  final (bas, haut) = koachPlageConvertie(koachExcentriqueRepsMax);
+  if (hi != null && lo != null && dbl(lo) < dbl(bas)) {
+    return (lo, haut);
+  }
+  return (bas, haut);
 }
 
 const int _nomsMaterielMax = 3;

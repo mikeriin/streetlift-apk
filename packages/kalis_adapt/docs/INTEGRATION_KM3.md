@@ -844,7 +844,9 @@ Koach n'en a pas (contrat § 10.2) : c'est un état de l'application, hors du jo
 - **Garde du temps du journal** : le moteur ne recule plus son horloge. Un `seance_debut` daté après la dernière
   séance mais avant une fin de semaine déjà versée (fins de semaine versées en avance pendant une coupure, puis
   reprise au jour civil) est posé au jour le plus avancé ; le décalage est gardé pour la suite. Une séance saisie hors
-  ordre (avant la dernière séance) garde son jour, comme en 1.0.9, et ne crée plus de fausse coupure.
+  ordre (avant la dernière séance) garde son jour, comme en 1.0.9, et ne crée plus de fausse coupure ; une séance du
+  même jour que la dernière aussi. Si les fins de semaine restent versées en avance après la reprise, chaque reprise
+  recule de nouveau (`reculs > 1`) : la réparation du journal est nécessaire.
   `posterior()['horloge']` : `{decalage, reculs, dernier_recul, hors_ordre}`. La réparation du journal reste à faire
   par l'application (jours civils pour `seance_debut`, `semaine_fin` et `seance_manquee`, KJ1 constats 1-2) : avec un
   journal monotone, `horloge` reste à zéro ; `reculs > 0` signale un journal à réparer (utile en mode développeur).
