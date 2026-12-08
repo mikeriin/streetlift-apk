@@ -1,0 +1,31 @@
+numerique.json               85694 octets
+moteur_1.json               748647 octets
+moteur_2.json               274398 octets
+moteur_3.json               384109 octets
+moteur_4.json               364093 octets
+moteur_5.json               303891 octets
+moteur_6.json               591293 octets
+moteur_7.json               338740 octets
+moteur_8.json               307507 octets
+moteur_9.json              1415151 octets
+moteur_10.json              226022 octets
+moteur_11.json             1444363 octets
+moteur_12.json             1734098 octets
+planification_1.json        473227 octets
+planification_2.json        442046 octets
+total                      9133279 octets
+écrit /home/runner/work/streetlift-apk/streetlift-apk/packages/kalis_adapt/reference/fixtures/../../test/fixtures/km7/km7.json
+écrit /home/runner/work/streetlift-apk/streetlift-apk/packages/kalis_adapt/reference/fixtures/../../test/fixtures/km8/km8.json
+/home/runner/work/streetlift-apk/streetlift-apk/packages/kalis_adapt/test/fixtures/km2c2/moteur_12_echec.json
+/home/runner/work/streetlift-apk/streetlift-apk/packages/kalis_adapt/test/fixtures/km2c2/moteur_12_echec_competition.json
+/home/runner/work/streetlift-apk/streetlift-apk/packages/kalis_adapt/test/fixtures/km2c2/planification_kappa.json
+../../kalis_bench/test/fixtures/km2/street_07_avance_streetlifting_competition__reference__a__0.json.gz (1246 séries, 514 estimations)
+../../kalis_bench/test/fixtures/km2/street_01_debutant_complet__maladie__b__1.json.gz (745 séries, 371 estimations)
+../../kalis_bench/test/fixtures/km2/autres_06_semi_marathon_intermediaire__reference__c__0.json (83 séries, 53 estimations)
+../../kalis_bench/test/fixtures/km2/street_16_specialisation_traction_lestee__reference__a__1.json.gz (816 séries, 371 estimations)
+../../kalis_bench/test/fixtures/km2/street_07_avance_streetlifting_competition__changement_discipline__c__1.json.gz (1201 séries, 515 estimations)
+../../kalis_bench/test/fixtures/km2/ks_test_ppl6__seances_manquees__a__1.json.gz (3875 séries, 1758 estimations)
+../../kalis_bench/test/fixtures/km2/autres_08_crossfit_intermediaire__changement_discipline__a__87.json.gz (332 séries, 226 estimations)
+../../kalis_bench/test/fixtures/km2/autres_08_crossfit_intermediaire__reference__b__47.json.gz (417 séries, 252 estimations)
+../../kalis_bench/test/fixtures/km2/ks_01_streetlifting_sets_reps_4_seances__douleur_epaule__b__38.json.gz (676 séries, 335 estimations)
+../../kalis_bench/test/fixtures/km2/street_03_debutante__seances_manquees__b__57.json.gz (483 séries, 248 estimations)

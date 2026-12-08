@@ -1,0 +1,310 @@
+00:00 +0: loading test/structure_test.dart
+00:00 +0: test/structure_test.dart: exigence des mouvements de compétition (§ 11.2)
+00:00 +1: test/structure_test.dart: schéma chargé des exercices du catalogue
+00:00 +2: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +3: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +4: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +5: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +6: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +7: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +8: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +9: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +10: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +11: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +12: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:00 +13: test/structure_test.dart: profil de test ks_test_ppl6 (setUpAll)
+00:01 +13: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:01 +14: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:01 +15: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:01 +16: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:01 +17: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:01 +18: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:01 +19: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:03 +20: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:04 +21: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:05 +22: test/season_test.dart: campagne d'une saison : couples cx et 0.1, trois vérités, scénario réservé au couple cx
+00:06 +23: test/km2_validateur_test.dart: autres_04_force_generale_46_ans : mêmes constats que le banc (référence et blocs modulés)
+00:07 +24: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +25: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +26: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +27: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +28: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +29: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +30: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +31: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +32: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +33: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +34: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +35: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +36: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +37: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +38: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +39: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +40: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +41: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +42: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +43: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +44: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +45: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +46: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +47: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +48: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +49: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +50: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +51: test/km2_validateur_test.dart: autres_05_course_10_km_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:07 +52: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:07 +53: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:07 +54: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:07 +55: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:07 +56: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:07 +57: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:07 +58: test/km2_validateur_test.dart: autres_06_semi_marathon_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:08 +59: test/ks1c2_test.dart: grille des profils incomplets profil du constat de KS1A et ses variantes : chaque jour typé porte un principal de son schéma (premier bloc)
+00:08 +60: test/ks1c2_test.dart: grille des profils incomplets profil du constat de KS1A et ses variantes : chaque jour typé porte un principal de son schéma (premier bloc)
+00:09 +61: test/km2_validateur_test.dart: autres_08_crossfit_intermediaire : mêmes constats que le banc (référence et blocs modulés)
+00:10 +62: test/km2_validateur_test.dart: autres_09_perte_de_poids_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:10 +63: test/km2_validateur_test.dart: autres_09_perte_de_poids_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:10 +64: test/km2_validateur_test.dart: autres_09_perte_de_poids_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:10 +65: test/km2_validateur_test.dart: autres_09_perte_de_poids_debutante : mêmes constats que le banc (référence et blocs modulés)
+00:10 +66: test/km_export_test.dart: athlète adversarial : déterministe ; la fiche recouverte agit
+00:11 +67: test/km2_validateur_test.dart: autres_10_contraintes_multiples : mêmes constats que le banc (référence et blocs modulés)
+00:11 +68: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +69: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +70: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +71: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +72: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +73: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +74: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +75: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +76: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +77: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +78: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +79: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +80: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +81: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +82: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +83: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +84: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:11 +85: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +86: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +87: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +88: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +89: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +90: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +91: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +92: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +93: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +94: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +95: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +96: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +97: test/km2_validateur_test.dart: street_01_debutant_complet : mêmes constats que le banc (référence et blocs modulés)
+00:12 +98: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:12 +99: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:12 +100: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:12 +101: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:12 +102: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:12 +103: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:12 +104: test/km2_validateur_test.dart: street_02_debutant_surpoids : mêmes constats que le banc (référence et blocs modulés)
+00:13 +105: test/properties_test.dart: propriétés des critères, graines 0 à 2499
+00:14 +106: test/properties_test.dart: propriétés des critères, graines 0 à 2499
+00:14 +107: test/km2_validateur_test.dart: street_04_reprise_longue_pause : mêmes constats que le banc (référence et blocs modulés)
+00:15 +108: test/properties_test.dart: propriétés des critères, graines 2500 à 4999
+00:15 +109: test/km2_validateur_test.dart: street_05_inter_calisthenie_front_lever : mêmes constats que le banc (référence et blocs modulés)
+00:16 +110: test/properties_test.dart: propriétés des critères, graines 5000 à 7499
+00:16 +111: test/properties_test.dart: propriétés des critères, graines 5000 à 7499
+00:16 +112: test/km2_validateur_test.dart: street_07_avance_streetlifting_competition : mêmes constats que le banc (référence et blocs modulés)
+00:17 +113: test/properties_test.dart: propriétés des critères, graines 7500 à 9999
+00:17 +114: test/km2_validateur_test.dart: street_08_avance_sets_reps_competition : mêmes constats que le banc (référence et blocs modulés)
+00:17 +115: test/km2_validateur_test.dart: street_08_avance_sets_reps_competition : mêmes constats que le banc (référence et blocs modulés)
+00:17 +116: test/km2_validateur_test.dart: street_09_elite_streetlifting : mêmes constats que le banc (référence et blocs modulés)
+00:18 +117: test/bench_test.dart: tous les profils : programme créé, critères et attentes rendus
+00:19 +118: test/km2_validateur_test.dart: street_10_elite_figures : mêmes constats que le banc (référence et blocs modulés)
+00:20 +119: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:20 +120: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:21 +121: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:21 +122: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:21 +123: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:22 +124: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:22 +125: test/bench_test.dart: déterminisme : deux exécutions, mêmes fichiers à l'octet près
+00:22 +126: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:22 +127: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:22 +128: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:22 +129: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:22 +130: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:22 +131: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:23 +132: test/km2_validateur_test.dart: street_17_hybride_street_course : mêmes constats que le banc (référence et blocs modulés)
+00:23 +133: test/purity_test.dart: lib/ sans dart:io (« import 'dart:io' »)
+00:23 +134: test/purity_test.dart: lib/ sans dart:io (« import 'dart:io' »)
+00:23 +135: test/purity_test.dart: lib/ sans dart:io (« import 'dart:io' »)
+00:23 +136: test/purity_test.dart: lib/ sans dart:ui (« import 'dart:ui' »)
+00:23 +137: test/purity_test.dart: lib/ sans dart:html (« import 'dart:html' »)
+00:23 +138: test/purity_test.dart: lib/ sans dart:isolate (« import 'dart:isolate' »)
+00:23 +139: test/purity_test.dart: lib/ sans Flutter (« package:flutter »)
+00:23 +140: test/purity_test.dart: lib/ sans horloge implicite (« DateTime.now »)
+00:23 +141: test/purity_test.dart: lib/ sans horloge implicite (« Stopwatch »)
+00:23 +142: test/purity_test.dart: lib/ sans hasard non seedé (« Random() »)
+00:23 +143: test/purity_test.dart: lib/ sans hasard non seedé (« Random.secure »)
+00:23 +144: test/purity_test.dart: lib/ sans plateforme (« Platform. »)
+00:23 +145: test/purity_test.dart: dépendances : kalis_adapt, kalis_core, kalis_plan par chemin
+00:23 +146: test/purity_test.dart: le banc ne modifie aucun moteur : aucun fichier hors du paquet
+00:23 +147: test/purity_test.dart: aucun nom ni extrait des programmes de référence dans le paquet
+00:23 +148: test/km2_adversaire_test.dart: espace : 23 dimensions, celles du fichier publié
+00:23 +149: test/km2_adversaire_test.dart: valeur d'une dimension (bornes, échelles)
+00:23 +150: test/km2_adversaire_test.dart: décodage de génomes (référence Python)
+00:23 +151: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:23 +152: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:23 +153: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:23 +154: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:23 +155: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:23 +156: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:23 +157: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:25 +158: test/ks1c1_test.dart: échéance avancée : plus de hausse de charge après la réécriture du bloc (ks_01 à ks_03 ; KS1 : 4 violations, 0.3.1 : 4)
+00:25 +159: test/km2_adversaire_test.dart: saison adverse conduite par Koach (Dart) evaluer_saison : adv-7ee0da71, graine 0
+00:26 +160: test/km2_adversaire_test.dart: saison adverse conduite par Koach (Dart) evaluer_saison : adv-7ee0da71, graine 0
+00:26 +161: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:26 +162: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +163: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +164: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +165: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +166: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +167: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +168: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +169: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +170: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +171: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:28 +172: test/ks1c1_test.dart: profil de test, douleur à l'épaule : les violations qui restent suivent toutes une proposition « volume » appliquée par le moteur d'évolution dans le même bloc (cause hors de kalis_plan, LIVRAISON_KS1c1.md § 3)
+00:29 +173: test/km2_banc_test.dart: autres_06_semi_marathon_intermediaire__reference__c__0 rejeu du journal : même état, extensions et façade comprises
+00:29 +174: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:29 +175: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:29 +176: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +177: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +178: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +179: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +180: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +181: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +182: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +183: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +184: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +185: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:31 +186: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:32 +187: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:32 +188: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:32 +189: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +190: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +191: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +192: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +193: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +194: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +195: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +196: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +197: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +198: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +199: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +200: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +201: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:33 +202: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +203: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +204: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +205: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +206: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +207: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +208: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +209: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +210: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +211: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:36 +212: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:37 +213: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:37 +214: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:37 +215: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +216: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +217: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +218: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +219: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +220: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +221: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +222: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +223: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +224: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:44 +225: test/ks1c1_test.dart: tous les profils ajoutés, tous les scénarios : seules restent les violations de volume du profil de test sous douleur à l'épaule
+00:47 +226: test/km2_banc_test.dart: ks_test_ppl6__seances_manquees__a__1 rejeu du journal : même état, extensions et façade comprises
+00:49 +227: test/km2_banc_test.dart: ks_test_ppl6__seances_manquees__a__1 états des extensions
+00:49 +228: test/km2_banc_test.dart: ks_test_ppl6__seances_manquees__a__1 sécurité de la saison (kmSecuriteSaison)
+00:49 +229: test/km2_banc_test.dart: ks_test_ppl6__seances_manquees__a__1 (tearDownAll)
+00:49 +229: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 (setUpAll)
+00:50 +229: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 kmReferenceSeason = saison lue par Python (données régénérées sur le kalis_plan courant, lot KR1)
+00:50 +230: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 tour.sets : clés, valeurs et types (hors traces)
+00:50 +231: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 tour.sets : traces des cibles
+00:50 +232: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 tour.estimates : clés, valeurs et types
+00:50 +233: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 séances servies
+00:50 +234: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 compteurs, gains et capacités
+00:50 +235: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 prévisions de la planification
+00:50 +236: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 journal du moteur : longueur et types
+00:50 +237: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 posterior final
+00:50 +238: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 journaux des extensions du banc
+00:50 +239: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 rejeu du journal : même état, extensions et façade comprises
+00:50 +240: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 états des extensions
+00:50 +241: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 sécurité de la saison (kmSecuriteSaison)
+00:50 +242: test/km2_banc_test.dart: street_01_debutant_complet__maladie__b__1 (tearDownAll)
+00:50 +242: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 (setUpAll)
+00:51 +242: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 kmReferenceSeason = saison lue par Python (données régénérées sur le kalis_plan courant, lot KR1)
+00:51 +243: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 tour.sets : clés, valeurs et types (hors traces)
+00:51 +244: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 tour.sets : traces des cibles
+00:51 +245: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 tour.estimates : clés, valeurs et types
+00:51 +246: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 séances servies
+00:51 +247: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 compteurs, gains et capacités
+00:51 +248: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 prévisions de la planification
+00:51 +249: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 journal du moteur : longueur et types
+00:51 +250: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 posterior final
+00:51 +251: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 journaux des extensions du banc
+00:51 +252: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 rejeu du journal : même état, extensions et façade comprises
+00:51 +253: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 états des extensions
+00:51 +254: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 sécurité de la saison (kmSecuriteSaison)
+00:51 +255: test/km2_banc_test.dart: street_03_debutante__seances_manquees__b__57 (tearDownAll)
+00:51 +255: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 (setUpAll)
+00:52 +255: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 kmReferenceSeason = saison lue par Python (données régénérées sur le kalis_plan courant, lot KR1)
+00:52 +256: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 tour.sets : clés, valeurs et types (hors traces)
+00:52 +257: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 tour.sets : traces des cibles
+00:52 +258: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 tour.estimates : clés, valeurs et types
+00:52 +259: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 séances servies
+00:52 +260: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 compteurs, gains et capacités
+00:52 +261: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 prévisions de la planification
+00:52 +262: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 journal du moteur : longueur et types
+00:52 +263: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 posterior final
+00:52 +264: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 journaux des extensions du banc
+00:52 +265: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 rejeu du journal : même état, extensions et façade comprises
+00:53 +266: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 états des extensions
+00:53 +267: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 sécurité de la saison (kmSecuriteSaison)
+00:53 +268: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__changement_discipline__c__1 (tearDownAll)
+00:53 +268: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 (setUpAll)
+00:54 +268: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 kmReferenceSeason = saison lue par Python (données régénérées sur le kalis_plan courant, lot KR1)
+00:54 +269: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 tour.sets : clés, valeurs et types (hors traces)
+00:54 +270: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 tour.sets : traces des cibles
+00:54 +271: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 tour.estimates : clés, valeurs et types
+00:54 +272: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 séances servies
+00:54 +273: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 compteurs, gains et capacités
+00:54 +274: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 prévisions de la planification
+00:54 +275: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 journal du moteur : longueur et types
+00:54 +276: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 posterior final
+00:54 +277: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 journaux des extensions du banc
+00:54 +278: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 rejeu du journal : même état, extensions et façade comprises
+00:54 +279: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 états des extensions
+00:54 +280: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 sécurité de la saison (kmSecuriteSaison)
+00:54 +281: test/km2_banc_test.dart: street_07_avance_streetlifting_competition__reference__a__0 (tearDownAll)
+00:54 +281: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 (setUpAll)
+00:55 +281: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 kmReferenceSeason = saison lue par Python (données régénérées sur le kalis_plan courant, lot KR1)
+00:55 +282: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 tour.sets : clés, valeurs et types (hors traces)
+00:55 +283: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 tour.sets : traces des cibles
+00:55 +284: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 tour.estimates : clés, valeurs et types
+00:55 +285: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 séances servies
+00:55 +286: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 compteurs, gains et capacités
+00:55 +287: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 prévisions de la planification
+00:55 +288: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 journal du moteur : longueur et types
+00:55 +289: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 posterior final
+00:55 +290: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 journaux des extensions du banc
+00:55 +291: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 rejeu du journal : même état, extensions et façade comprises
+00:56 +292: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 états des extensions
+00:56 +293: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 sécurité de la saison (kmSecuriteSaison)
+00:56 +294: test/km2_banc_test.dart: street_16_specialisation_traction_lestee__reference__a__1 (tearDownAll)
+00:56 +294: test/km2_banc_test.dart: comparateur : chemins, tolérance et types
+00:56 +295: test/km2_banc_test.dart: KmBanc : saisons figées = saisons que lit la référence Python
+00:56 +296: All tests passed!
