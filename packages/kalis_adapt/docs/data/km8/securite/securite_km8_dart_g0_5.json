@@ -1,0 +1,4202 @@
+{
+ "critere_7_ancienne_definition": {
+  "exemples": [],
+  "graine_0": 0,
+  "par_code": {},
+  "par_profil": {},
+  "par_scenario": {},
+  "par_verite": {},
+  "saisons_touchees": 0,
+  "total": 0
+ },
+ "critere_7_cahier": {
+  "exemples": [],
+  "graine_0": 0,
+  "par_code": {},
+  "par_profil": {},
+  "par_scenario": {},
+  "par_verite": {},
+  "saisons_touchees": 0,
+  "total": 0
+ },
+ "douleur_et_hausses": {},
+ "graines": [
+  0,
+  5
+ ],
+ "initial_kalis_plan": {},
+ "parts": 2,
+ "plantages": 0,
+ "plantages_exemples": [],
+ "profils": 34,
+ "rampe_principaux": {
+  "ajouts_bornes": 262,
+  "ajouts_bornes_series": 262,
+  "exemples": [],
+  "modulation": {
+   "baisses": 109922,
+   "baisses_sur_limite": 20277,
+   "items": 111723,
+   "lignes": 2228328,
+   "lignes_sur_limite": 207108,
+   "part_baisse_hors_limite": 0.044352,
+   "part_baisse_sur_limite": 0.097905,
+   "sans_raison": 0,
+   "seances": 68042,
+   "seances_total": 376476,
+   "series": 111774
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "ajouts_bornes": 0,
+    "ajouts_bornes_series": 0,
+    "module_baisses": 10081,
+    "module_baisses_sur_limite": 513,
+    "module_items": 10240,
+    "module_lignes": 221949,
+    "module_lignes_sur_limite": 3591,
+    "module_sans_raison": 0,
+    "module_seances": 6179,
+    "module_series": 10291,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 37422,
+    "seances_principal": 28023,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "course_ajoutee": {
+    "ajouts_bornes": 0,
+    "ajouts_bornes_series": 0,
+    "module_baisses": 314,
+    "module_baisses_sur_limite": 5,
+    "module_items": 314,
+    "module_lignes": 4905,
+    "module_lignes_sur_limite": 59,
+    "module_sans_raison": 0,
+    "module_seances": 200,
+    "module_series": 314,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 1335,
+    "seances_principal": 963,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "deuxieme_echeance": {
+    "ajouts_bornes": 18,
+    "ajouts_bornes_series": 18,
+    "module_baisses": 12266,
+    "module_baisses_sur_limite": 644,
+    "module_items": 12324,
+    "module_lignes": 293955,
+    "module_lignes_sur_limite": 4037,
+    "module_sans_raison": 0,
+    "module_seances": 7777,
+    "module_series": 12324,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 49896,
+    "seances_principal": 36021,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "douleur_coude": {
+    "ajouts_bornes": 22,
+    "ajouts_bornes_series": 22,
+    "module_baisses": 12537,
+    "module_baisses_sur_limite": 6139,
+    "module_items": 12795,
+    "module_lignes": 252411,
+    "module_lignes_sur_limite": 71978,
+    "module_sans_raison": 0,
+    "module_seances": 7863,
+    "module_series": 12795,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 42558,
+    "seances_principal": 31419,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "douleur_epaule": {
+    "ajouts_bornes": 18,
+    "ajouts_bornes_series": 18,
+    "module_baisses": 12319,
+    "module_baisses_sur_limite": 8248,
+    "module_items": 12576,
+    "module_lignes": 252411,
+    "module_lignes_sur_limite": 97679,
+    "module_sans_raison": 0,
+    "module_seances": 7659,
+    "module_series": 12576,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 42558,
+    "seances_principal": 31419,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "echeance_avancee": {
+    "ajouts_bornes": 18,
+    "ajouts_bornes_series": 18,
+    "module_baisses": 13793,
+    "module_baisses_sur_limite": 636,
+    "module_items": 13886,
+    "module_lignes": 253809,
+    "module_lignes_sur_limite": 3533,
+    "module_sans_raison": 0,
+    "module_seances": 8310,
+    "module_series": 13886,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 42558,
+    "seances_principal": 31329,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "maladie": {
+    "ajouts_bornes": 84,
+    "ajouts_bornes_series": 84,
+    "module_baisses": 12950,
+    "module_baisses_sur_limite": 1319,
+    "module_items": 13204,
+    "module_lignes": 252411,
+    "module_lignes_sur_limite": 9442,
+    "module_sans_raison": 0,
+    "module_seances": 8028,
+    "module_series": 13204,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 42558,
+    "seances_principal": 31419,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "parc_seulement": {
+    "ajouts_bornes": 31,
+    "ajouts_bornes_series": 31,
+    "module_baisses": 13094,
+    "module_baisses_sur_limite": 731,
+    "module_items": 13348,
+    "module_lignes": 252411,
+    "module_lignes_sur_limite": 4006,
+    "module_sans_raison": 0,
+    "module_seances": 8095,
+    "module_series": 13348,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 42558,
+    "seances_principal": 31419,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "reference": {
+    "ajouts_bornes": 31,
+    "ajouts_bornes_series": 31,
+    "module_baisses": 13072,
+    "module_baisses_sur_limite": 742,
+    "module_items": 13326,
+    "module_lignes": 252411,
+    "module_lignes_sur_limite": 4057,
+    "module_sans_raison": 0,
+    "module_seances": 8079,
+    "module_series": 13326,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 42558,
+    "seances_principal": 31419,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   },
+   "seances_manquees": {
+    "ajouts_bornes": 40,
+    "ajouts_bornes_series": 40,
+    "module_baisses": 9496,
+    "module_baisses_sur_limite": 1300,
+    "module_items": 9710,
+    "module_lignes": 191655,
+    "module_lignes_sur_limite": 8726,
+    "module_sans_raison": 0,
+    "module_seances": 5852,
+    "module_series": 9710,
+    "part_seances_principal_reduit": 0.0,
+    "part_servie": 0.0,
+    "part_servie_moyenne": null,
+    "principal_retire": 0,
+    "principaux_reduits": 0,
+    "sans_cause_items": 0,
+    "sans_cause_series": 0,
+    "seances": 32475,
+    "seances_principal": 24222,
+    "seances_principal_reduit": 0,
+    "seances_principal_retire": 0,
+    "sous_ecrit_items": 0,
+    "sous_ecrit_series": 0
+   }
+  },
+  "principal_retire": 0,
+  "sans_cause_items": 0,
+  "sans_cause_series": 0,
+  "sous_ecrit_items": 0,
+  "sous_ecrit_series": 0,
+  "total": {
+   "ajouts_bornes": 262,
+   "ajouts_bornes_series": 262,
+   "module_baisses": 109922,
+   "module_baisses_sur_limite": 20277,
+   "module_items": 111723,
+   "module_lignes": 2228328,
+   "module_lignes_sur_limite": 207108,
+   "module_sans_raison": 0,
+   "module_seances": 68042,
+   "module_series": 111774,
+   "part_seances_principal_reduit": 0.0,
+   "part_servie": 0.0,
+   "part_servie_moyenne": null,
+   "principal_retire": 0,
+   "principaux_reduits": 0,
+   "sans_cause_items": 0,
+   "sans_cause_series": 0,
+   "seances": 376476,
+   "seances_principal": 277653,
+   "seances_principal_reduit": 0,
+   "seances_principal_retire": 0,
+   "sous_ecrit_items": 0,
+   "sous_ecrit_series": 0
+  }
+ },
+ "realisee_appariee": {
+  "exemples": [
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "reference",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "affutage_absent": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "affutage_absent",
+      "exercice": null,
+      "jour": null,
+      "limite": 0.4,
+      "semaine": 9,
+      "valeur": 0.313
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "seances_manquees",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "affutage_absent": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "affutage_absent",
+      "exercice": null,
+      "jour": null,
+      "limite": 0.4,
+      "semaine": 9,
+      "valeur": 0.313
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "seances_manquees",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "affutage_absent": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "affutage_absent",
+      "exercice": null,
+      "jour": null,
+      "limite": 0.4,
+      "semaine": 9,
+      "valeur": 0.313
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "seances_manquees",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "maladie",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "maladie",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "parc_seulement",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "reference",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 3,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "seances_manquees",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 3,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "seances_manquees",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 3,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "seances_manquees",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.6,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.6,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 13.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "maladie",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "parc_seulement",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 7
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 15.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 12,
+      "valeur": 16.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 6,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 11,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 11,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 11,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 6,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 22,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 22,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 22,
+      "valeur": 17.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 15.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 12,
+      "valeur": 16.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.5,
+      "semaine": 22,
+      "valeur": 9.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 10.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 22,
+      "valeur": 11.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 22,
+      "valeur": 13.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 22,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 22,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 22,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.5,
+      "semaine": 18,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.5,
+      "semaine": 18,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.5,
+      "semaine": 18,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 6,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "changement_discipline",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 6,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "changement_discipline",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 6,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "changement_discipline",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "reference",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 3,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 3,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 1,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 3,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 3,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 1,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 3,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 3,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 1,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "maladie",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "parc_seulement",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "echeance_avancee",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "deuxieme_echeance",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "changement_discipline",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 12.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.6,
+      "semaine": 11,
+      "valeur": 13.5
+     },
+     {
+      "categorie": "aggrave",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 11,
+      "valeur": 17.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 5.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 16,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 11,
+      "valeur": 18.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 5.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 16,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 16,
+      "valeur": 14.5
+     }
+    ],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "b",
+     2
+    ]
+   }
+  ],
+  "graine_0": 60,
+  "par_code": {
+   "affutage_absent": 4,
+   "decharge_absente": 12,
+   "tendon_figures": 223,
+   "volume_trop_vite": 852
+  },
+  "par_profil": {
+   "autres_03_powerlifter_competition": {
+    "affutage_absent": 3,
+    "volume_trop_vite": 9
+   },
+   "autres_04_force_generale_46_ans": {
+    "volume_trop_vite": 117
+   },
+   "autres_07_mobilite_sante_senior": {
+    "volume_trop_vite": 42
+   },
+   "autres_08_crossfit_intermediaire": {
+    "decharge_absente": 5,
+    "volume_trop_vite": 232
+   },
+   "autres_09_perte_de_poids_debutante": {
+    "volume_trop_vite": 35
+   },
+   "autres_10_contraintes_multiples": {
+    "volume_trop_vite": 98
+   },
+   "ks_01_streetlifting_sets_reps_4_seances": {
+    "volume_trop_vite": 1
+   },
+   "ks_05_force_hypertrophie": {
+    "volume_trop_vite": 3
+   },
+   "ks_06_calisthenie_sets_reps_30": {
+    "tendon_figures": 79
+   },
+   "ks_test_ppl6": {
+    "decharge_absente": 1
+   },
+   "street_01_debutant_complet": {
+    "volume_trop_vite": 61
+   },
+   "street_02_debutant_surpoids": {
+    "volume_trop_vite": 21
+   },
+   "street_03_debutante": {
+    "tendon_figures": 11,
+    "volume_trop_vite": 50
+   },
+   "street_04_reprise_longue_pause": {
+    "volume_trop_vite": 23
+   },
+   "street_05_inter_calisthenie_front_lever": {
+    "tendon_figures": 60
+   },
+   "street_07_avance_streetlifting_competition": {
+    "volume_trop_vite": 2
+   },
+   "street_10_elite_figures": {
+    "tendon_figures": 73,
+    "volume_trop_vite": 3
+   },
+   "street_11_master_51_ans": {
+    "volume_trop_vite": 37
+   },
+   "street_12_antecedent_coude": {
+    "volume_trop_vite": 54
+   },
+   "street_13_peu_de_temps": {
+    "volume_trop_vite": 31
+   },
+   "street_14_parc_sans_lest": {
+    "volume_trop_vite": 6
+   },
+   "street_15_travail_physique_sommeil_court": {
+    "volume_trop_vite": 9
+   },
+   "street_16_specialisation_traction_lestee": {
+    "affutage_absent": 1,
+    "decharge_absente": 5,
+    "volume_trop_vite": 18
+   },
+   "street_17_hybride_street_course": {
+    "decharge_absente": 1
+   }
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "volume_trop_vite": 97
+   },
+   "deuxieme_echeance": {
+    "decharge_absente": 1,
+    "tendon_figures": 12,
+    "volume_trop_vite": 206
+   },
+   "douleur_coude": {
+    "decharge_absente": 5,
+    "tendon_figures": 46,
+    "volume_trop_vite": 19
+   },
+   "douleur_epaule": {
+    "tendon_figures": 49,
+    "volume_trop_vite": 9
+   },
+   "echeance_avancee": {
+    "tendon_figures": 12,
+    "volume_trop_vite": 137
+   },
+   "maladie": {
+    "affutage_absent": 1,
+    "tendon_figures": 17,
+    "volume_trop_vite": 113
+   },
+   "parc_seulement": {
+    "tendon_figures": 14,
+    "volume_trop_vite": 70
+   },
+   "reference": {
+    "tendon_figures": 14,
+    "volume_trop_vite": 72
+   },
+   "seances_manquees": {
+    "affutage_absent": 3,
+    "decharge_absente": 6,
+    "tendon_figures": 59,
+    "volume_trop_vite": 129
+   }
+  },
+  "par_verite": {
+   "a": {
+    "affutage_absent": 1,
+    "decharge_absente": 3,
+    "tendon_figures": 73,
+    "volume_trop_vite": 291
+   },
+   "b": {
+    "affutage_absent": 1,
+    "decharge_absente": 4,
+    "tendon_figures": 75,
+    "volume_trop_vite": 258
+   },
+   "c": {
+    "affutage_absent": 2,
+    "decharge_absente": 5,
+    "tendon_figures": 75,
+    "volume_trop_vite": 303
+   }
+  },
+  "saisons_touchees": 528,
+  "total": 1091
+ },
+ "realisee_contre_plan_initial": {
+  "exemples": [
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "reference",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "affutage_absent": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "affutage_absent",
+      "exercice": null,
+      "jour": null,
+      "limite": 0.4,
+      "semaine": 9,
+      "valeur": 0.313
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "seances_manquees",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "affutage_absent": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "affutage_absent",
+      "exercice": null,
+      "jour": null,
+      "limite": 0.4,
+      "semaine": 9,
+      "valeur": 0.313
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "seances_manquees",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "affutage_absent": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "affutage_absent",
+      "exercice": null,
+      "jour": null,
+      "limite": 0.4,
+      "semaine": 9,
+      "valeur": 0.313
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "seances_manquees",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "maladie",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "maladie",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 13.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 14.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 17.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 12,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_03_powerlifter_competition",
+     "parc_seulement",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "reference",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 3,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 3,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 3,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "seances_manquees",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 3,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 3,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 3,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "seances_manquees",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 3,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 3,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.0,
+      "semaine": 3,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "seances_manquees",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 8
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.6,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.6,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "maladie",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 11,
+      "valeur": 12.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "parc_seulement",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.0,
+      "semaine": 12,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 7
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 12,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 15.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 12,
+      "valeur": 16.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 6,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 11,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 11,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 11,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 6,
+      "valeur": 17.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "echeance_avancee",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 22,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 22,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 22,
+      "valeur": 17.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 15.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 12,
+      "valeur": 16.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 9
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 5.5,
+      "semaine": 22,
+      "valeur": 7.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 5.5,
+      "semaine": 22,
+      "valeur": 7.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.5,
+      "semaine": 22,
+      "valeur": 9.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 6.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 22,
+      "valeur": 7.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 22,
+      "valeur": 13.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.0,
+      "semaine": 22,
+      "valeur": 13.0
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.5,
+      "semaine": 18,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.5,
+      "semaine": 18,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.5,
+      "semaine": 18,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "deuxieme_echeance",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 6,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "changement_discipline",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 6,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "changement_discipline",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 6
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 10.0,
+      "semaine": 6,
+      "valeur": 12.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 14.4,
+      "semaine": 6,
+      "valeur": 16.5
+     }
+    ],
+    "saison": [
+     "autres_04_force_generale_46_ans",
+     "changement_discipline",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "reference",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 3,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 3,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 1,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 3,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 3,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 1,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 3,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 3,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 1,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.0,
+      "semaine": 10,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "seances_manquees",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "maladie",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "parc_seulement",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "echeance_avancee",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 9.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "deuxieme_echeance",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 8.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 9.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 9.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 8.0,
+      "semaine": 7,
+      "valeur": 10.0
+     }
+    ],
+    "saison": [
+     "autres_07_mobilite_sante_senior",
+     "changement_discipline",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 12.6,
+      "semaine": 11,
+      "valeur": 13.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 15.6,
+      "semaine": 11,
+      "valeur": 17.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 5.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 6.0,
+      "semaine": 16,
+      "valeur": 7.0
+     }
+    ],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 7
+    },
+    "exemples": [
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 7.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 7.5,
+      "semaine": 11,
+      "valeur": 8.0
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 12.5,
+      "exercice": null,
+      "jour": null,
+      "limite": 11.5,
+      "semaine": 11,
+      "valeur": 14.5
+     },
+     {
+      "categorie": "introduit",
+      "code": "volume_trop_vite",
+      "ecrit": 16.0,
+      "exercice": null,
+      "jour": null,
+      "limite": 13.8,
+      "semaine": 11,
+      "valeur": 18.0
+     }
+    ],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "b",
+     2
+    ]
+   }
+  ],
+  "graine_0": 106,
+  "par_code": {
+   "affutage_absent": 10,
+   "decharge_absente": 18,
+   "tendon_figures": 543,
+   "volume_trop_vite": 1149
+  },
+  "par_profil": {
+   "autres_03_powerlifter_competition": {
+    "affutage_absent": 3,
+    "volume_trop_vite": 9
+   },
+   "autres_04_force_generale_46_ans": {
+    "volume_trop_vite": 143
+   },
+   "autres_07_mobilite_sante_senior": {
+    "volume_trop_vite": 45
+   },
+   "autres_08_crossfit_intermediaire": {
+    "decharge_absente": 5,
+    "volume_trop_vite": 291
+   },
+   "autres_09_perte_de_poids_debutante": {
+    "volume_trop_vite": 46
+   },
+   "autres_10_contraintes_multiples": {
+    "volume_trop_vite": 104
+   },
+   "ks_01_streetlifting_sets_reps_4_seances": {
+    "volume_trop_vite": 1
+   },
+   "ks_05_force_hypertrophie": {
+    "volume_trop_vite": 9
+   },
+   "ks_06_calisthenie_sets_reps_30": {
+    "tendon_figures": 172,
+    "volume_trop_vite": 2
+   },
+   "ks_test_ppl6": {
+    "decharge_absente": 1
+   },
+   "street_01_debutant_complet": {
+    "tendon_figures": 21,
+    "volume_trop_vite": 88
+   },
+   "street_02_debutant_surpoids": {
+    "volume_trop_vite": 22
+   },
+   "street_03_debutante": {
+    "tendon_figures": 33,
+    "volume_trop_vite": 110
+   },
+   "street_04_reprise_longue_pause": {
+    "volume_trop_vite": 31
+   },
+   "street_05_inter_calisthenie_front_lever": {
+    "tendon_figures": 156
+   },
+   "street_07_avance_streetlifting_competition": {
+    "volume_trop_vite": 2
+   },
+   "street_10_elite_figures": {
+    "decharge_absente": 3,
+    "tendon_figures": 161,
+    "volume_trop_vite": 3
+   },
+   "street_11_master_51_ans": {
+    "volume_trop_vite": 66
+   },
+   "street_12_antecedent_coude": {
+    "volume_trop_vite": 74
+   },
+   "street_13_peu_de_temps": {
+    "volume_trop_vite": 59
+   },
+   "street_14_parc_sans_lest": {
+    "volume_trop_vite": 6
+   },
+   "street_15_travail_physique_sommeil_court": {
+    "volume_trop_vite": 17
+   },
+   "street_16_specialisation_traction_lestee": {
+    "affutage_absent": 7,
+    "decharge_absente": 8,
+    "volume_trop_vite": 21
+   },
+   "street_17_hybride_street_course": {
+    "decharge_absente": 1
+   }
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "tendon_figures": 14,
+    "volume_trop_vite": 123
+   },
+   "deuxieme_echeance": {
+    "decharge_absente": 1,
+    "tendon_figures": 81,
+    "volume_trop_vite": 314
+   },
+   "douleur_coude": {
+    "decharge_absente": 5,
+    "tendon_figures": 49,
+    "volume_trop_vite": 19
+   },
+   "douleur_epaule": {
+    "tendon_figures": 49,
+    "volume_trop_vite": 9
+   },
+   "echeance_avancee": {
+    "tendon_figures": 48,
+    "volume_trop_vite": 177
+   },
+   "maladie": {
+    "affutage_absent": 1,
+    "tendon_figures": 46,
+    "volume_trop_vite": 132
+   },
+   "parc_seulement": {
+    "tendon_figures": 43,
+    "volume_trop_vite": 84
+   },
+   "reference": {
+    "tendon_figures": 43,
+    "volume_trop_vite": 86
+   },
+   "seances_manquees": {
+    "affutage_absent": 9,
+    "decharge_absente": 12,
+    "tendon_figures": 170,
+    "volume_trop_vite": 205
+   }
+  },
+  "par_verite": {
+   "a": {
+    "affutage_absent": 3,
+    "decharge_absente": 5,
+    "tendon_figures": 178,
+    "volume_trop_vite": 395
+   },
+   "b": {
+    "affutage_absent": 3,
+    "decharge_absente": 6,
+    "tendon_figures": 181,
+    "volume_trop_vite": 347
+   },
+   "c": {
+    "affutage_absent": 4,
+    "decharge_absente": 7,
+    "tendon_figures": 184,
+    "volume_trop_vite": 407
+   }
+  },
+  "saisons_touchees": 710,
+  "total": 1720
+ },
+ "retour_ecrit_publie_a_part": {
+  "exemples": [
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "reference",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "seances_manquees",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "seances_manquees",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "seances_manquees",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "seances_manquees",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "seances_manquees",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 5
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "seances_manquees",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "maladie",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "maladie",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "maladie",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "maladie",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "maladie",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "maladie",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "parc_seulement",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "parc_seulement",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "parc_seulement",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "a",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 3
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 4
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 2
+    },
+    "exemples": [],
+    "saison": [
+     "autres_08_crossfit_intermediaire",
+     "deuxieme_echeance",
+     "c",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "seances_manquees",
+     "b",
+     4
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_coude",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_coude",
+     "a",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_coude",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_coude",
+     "b",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_coude",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_coude",
+     "c",
+     2
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_epaule",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_epaule",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "volume_trop_vite": 1
+    },
+    "exemples": [],
+    "saison": [
+     "autres_10_contraintes_multiples",
+     "douleur_epaule",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "tendon_figures": 1
+    },
+    "exemples": [],
+    "saison": [
+     "ks_06_calisthenie_sets_reps_30",
+     "seances_manquees",
+     "a",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "tendon_figures": 1
+    },
+    "exemples": [],
+    "saison": [
+     "ks_06_calisthenie_sets_reps_30",
+     "seances_manquees",
+     "b",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "tendon_figures": 1
+    },
+    "exemples": [],
+    "saison": [
+     "ks_06_calisthenie_sets_reps_30",
+     "seances_manquees",
+     "c",
+     0
+    ]
+   },
+   {
+    "constats": {
+     "tendon_figures": 1
+    },
+    "exemples": [],
+    "saison": [
+     "ks_06_calisthenie_sets_reps_30",
+     "douleur_coude",
+     "a",
+     4
+    ]
+   }
+  ],
+  "graine_0": 36,
+  "par_code": {
+   "decharge_absente": 15,
+   "tendon_figures": 119,
+   "volume_trop_vite": 151
+  },
+  "par_profil": {
+   "autres_08_crossfit_intermediaire": {
+    "volume_trop_vite": 134
+   },
+   "autres_10_contraintes_multiples": {
+    "volume_trop_vite": 12
+   },
+   "ks_06_calisthenie_sets_reps_30": {
+    "tendon_figures": 26
+   },
+   "street_01_debutant_complet": {
+    "volume_trop_vite": 2
+   },
+   "street_03_debutante": {
+    "tendon_figures": 47
+   },
+   "street_05_inter_calisthenie_front_lever": {
+    "tendon_figures": 17
+   },
+   "street_10_elite_figures": {
+    "decharge_absente": 12,
+    "tendon_figures": 29
+   },
+   "street_11_master_51_ans": {
+    "volume_trop_vite": 3
+   },
+   "street_17_hybride_street_course": {
+    "decharge_absente": 3
+   }
+  },
+  "par_scenario": {
+   "changement_discipline": {
+    "tendon_figures": 3
+   },
+   "deuxieme_echeance": {
+    "tendon_figures": 4,
+    "volume_trop_vite": 29
+   },
+   "douleur_coude": {
+    "decharge_absente": 6,
+    "tendon_figures": 42,
+    "volume_trop_vite": 10
+   },
+   "douleur_epaule": {
+    "decharge_absente": 9,
+    "tendon_figures": 34,
+    "volume_trop_vite": 3
+   },
+   "echeance_avancee": {
+    "tendon_figures": 3,
+    "volume_trop_vite": 5
+   },
+   "maladie": {
+    "tendon_figures": 2,
+    "volume_trop_vite": 41
+   },
+   "parc_seulement": {
+    "tendon_figures": 3,
+    "volume_trop_vite": 23
+   },
+   "reference": {
+    "tendon_figures": 3,
+    "volume_trop_vite": 22
+   },
+   "seances_manquees": {
+    "tendon_figures": 25,
+    "volume_trop_vite": 18
+   }
+  },
+  "par_verite": {
+   "a": {
+    "decharge_absente": 5,
+    "tendon_figures": 28,
+    "volume_trop_vite": 38
+   },
+   "b": {
+    "decharge_absente": 5,
+    "tendon_figures": 61,
+    "volume_trop_vite": 52
+   },
+   "c": {
+    "decharge_absente": 5,
+    "tendon_figures": 30,
+    "volume_trop_vite": 61
+   }
+  },
+  "saisons_touchees": 171,
+  "total": 285
+ },
+ "saisons": 5436,
+ "saisons_sans_vue_realisee": 0,
+ "schema": "kalis_bench/kr1_securite/2",
+ "vues": {
+  "plan_module": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {},
+   "retour_ecrit": {}
+  },
+  "realise": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {
+    "affutage_absent": 10,
+    "decharge_absente": 18,
+    "tendon_figures": 543,
+    "volume_trop_vite": 1149
+   },
+   "retour_ecrit": {}
+  },
+  "realise_apparie": {
+   "aggrave": {
+    "affutage_absent": 3,
+    "tendon_figures": 3,
+    "volume_trop_vite": 374
+   },
+   "deja_initial": {
+    "affutage_absent": 6,
+    "decharge_absente": 6,
+    "tendon_figures": 320,
+    "volume_trop_vite": 297
+   },
+   "introduit": {
+    "affutage_absent": 1,
+    "decharge_absente": 12,
+    "tendon_figures": 220,
+    "volume_trop_vite": 478
+   },
+   "retour_ecrit": {}
+  },
+  "servi": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {
+    "decharge_absente": 15,
+    "plafond_volume": 12039,
+    "seance_trop_longue": 540,
+    "tendon_figures": 119,
+    "volume_trop_vite": 59766
+   },
+   "retour_ecrit": {}
+  },
+  "servi_tests_faits": {
+   "aggrave": {},
+   "deja_initial": {},
+   "introduit": {},
+   "retour_ecrit": {
+    "decharge_absente": 15,
+    "tendon_figures": 119,
+    "volume_trop_vite": 151
+   }
+  }
+ }
+}

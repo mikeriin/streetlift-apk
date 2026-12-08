@@ -38,7 +38,13 @@ agrégats de J2 ont guidé le diagnostic, et chaque changement est vérifié sur
    plantée. Secondaires : erreur des répétitions à six séances 9,49 % → 9,80 %, écart d'effort 3,955 → 3,899,
    alertes de rupture 2,96 → 3,02 pour 100 séances. Briques 6-7 (`banc.validation_koach`, 34 profils × 3 vérités ×
    graines 0-2) : saisons « maladie » où l'alerte mène à la semaine allégée 152 → 157 sur 306 ; fausses alertes sur
-   la référence 1,14 → 1,19 pour 100 séances. Campagne complète : `docs/CRITERES_KM8.md`.
+   la référence 1,14 → 1,19 pour 100 séances. **Campagne complète** (run 48097534851, 90 600 saisons en Dart et
+   en Python, identiques une à une ; `docs/CRITERES_KM8.md`) : 0 saison plantée, critère 7 à 0 ; graines 0-5,
+   par rapport à 1.0.9 (KM7) : e1RM 3,74 → 3,74 %, mauvais jour 0,90 → 0,87 %, convergence 4,809 → 4,770,
+   couverture 91,90 → 91,85 %, jour J 0,9362 → 0,9365, calibration C13.11.2 11,95 → 11,18 pts. Deux reculs
+   chiffrés, admis par la règle du lot (gain du critère 10) : calibration de KM1 12,72 → 20,44 pts sur les graines
+   0-5, non confirmée sur 100 graines (9,78 → 8,60 pts ; déciles 4 à 7 plus optimistes de 2 à 3,6 pts) ; critère
+   7 bis 131 → 130 adversaires tenus sur 144, mêmes jeux respectés.
 6. **Écartés (mesurés sur J2, sans gain ou pire)** : biais proportionnel et bruit des notes appris des seules séries
    chargées (5,7 %, et l'écart au poids du corps s'aggrave) ; projection du biais proportionnel dans ses bornes
    (7,1 % : l'information des notes passe dans la capacité) ; écart-type a priori de l'échelle de courbe par

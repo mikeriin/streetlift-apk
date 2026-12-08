@@ -46,30 +46,13 @@ Données personnelles : `~/Kalis/donnees/` (sauvegarde), `~/Kalis/travail/` (scr
 - Run de régénération **48082334430** (claude/ci-cp-b, vert) : 30 fixtures reprises dans l'arbre de travail ;
   pytest fixtures 56 verts sur la CI ; Dart kalis_adapt 439 et kalis_bench 296 verts en local.
 
-## En cours
+## Livré (08/12/2026 20:45 UTC)
 
-- Lot commité en local sur `moteurs` : 8432baa9 (accélérateur) + **ad89b426** (Koach 1.0.10), NON poussés.
-  Contre-relecture : 0 bloquant ; ses 5 non bloquants traités (même jour = jour gardé, bas de plage < 4 gardé,
-  § 11 corrigé, cascade N2 en limite § F 17 bis, autotest sur copie neuve). Fixtures CI 48094001674 inchangées
-  (0 écart réel à 1e-9 sur 30 fichiers après les derniers correctifs). Local : Python 334, Dart 443 + 296 verts.
-  Critère 10 (J2) identique au bit près ; J1 : horloge {decalage 27, reculs 1, hors_ordre 0}.
-- **Campagne complète : run 48097534851** sur claude/ci-cp-a (commit 5a73e11b, arbre ad89b426 + ci_final/),
-  lancée 16:46 Paris, fin estimée ~20:45 Paris. NE RIEN POUSSER sur claude/ci-cp-a pendant ce run.
-- **Contrôle complet : run 48097572862** sur claude/ci-cp-b (commit 49f8e4ab = arbre exact ad89b426, workflow de
-  moteurs).
-- Brouillon de livraison rempli (écarts, critère 10, relecture, KB7, limites) : `SAUVEGARDE_CI/LIVRAISON_KM8.md` ;
-  restent @@FIN@@, @@COMMIT@@, runs, @@BANC@@, @@ACCEL@@. Corrections de comptes dans CHANGEMENTS (14 tests,
-  12 scénarios, phrase J1) faites dans l'arbre, non commitées (documents seulement).
-- Reprise : si les runs sont finis, récupérer `ci-out/` (git fetch des branches), ne pas relancer.
-
-## Reste à faire
-
-1. Corriger les points bloquants de la relecture ; commit du lot sur `moteurs` (local).
-2. Campagne complète sur claude/ci-cp-a (scripts `SAUVEGARDE_CI/ci_final/`, `ci_arbre.sh a "<msg>" ci_final`) et
-   contrôle complet (workflow de `moteurs`, arbre exact du commit) sur claude/ci-cp-b, en même temps.
-3. `docs/CRITERES_KM8.md` + `docs/data/km8/` ; critère 10 publié (`km8_publier.py` ->
-   `pipeline/cp/donnees/critere10_km8_2026-12-08.json`) ; LIVRAISON_KM8, ETAT « livré », DECISIONS C17.57.
-4. Publication : push `moteurs`, étiquette `etiquettes/kalis_adapt-v1.0.9`.
+- Campagne 48097534851 et contrôle 48097572862 verts (non relancés). Critère 5 (KM1, g0-5) 12,72 -> 20,44 analysé sur
+  100 graines (parts Dart KM7 et KM8) : 9,78 -> 8,60 ; 7 bis 131 -> 130/144 ; reculs admis (règle du § 3).
+- `moteurs` c24ff411 poussé (avance rapide) ; `etiquettes/kalis_adapt-v1.0.9` = c24ff411.
+- `pipeline` a7fb8823 : LIVRAISON_KM8.md, critere10_km8_2026-12-08.json (cellules < 3 cas réduites), ETAT « livré »,
+  DECISIONS C17.57.
 
 ## Décisions prises
 
