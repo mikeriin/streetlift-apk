@@ -1,5 +1,5 @@
-# Contrôle de MISE AU POINT du lot KM7 (branche claude/ci-cp-a seulement,
-# jamais sur moteurs) : commandes de DEV_KM7.sh réparties en parts
+# Contrôle de MISE AU POINT du lot KM8 (branches claude/ci-cp-a et -b seulement,
+# jamais sur moteurs) : commandes de DEV_KM8.sh réparties en parts
 # parallèles (DEV_PARTS), assemblage par DEV_ASSEMBLER.sh. Même méthode que
 # les lots KR1 et KM1c4 (commits « <lot> contrôle (dev) ») ; publication
 # sautée quand le run est annulé (incident de KM1c4).
@@ -7,7 +7,7 @@ name: CI paquets (pistes GP)
 
 on:
   push:
-    branches: ["claude/ci-cp-a"]
+    branches: ["claude/ci-cp-a", "claude/ci-cp-b"]
     paths-ignore:
       - "ci-out/**"
 
@@ -16,7 +16,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: ci-km7-${{ github.sha }}
+  group: ci-km8-${{ github.sha }}
   cancel-in-progress: true
 
 env:
@@ -34,7 +34,7 @@ jobs:
       - id: p
         run: echo "liste=$(cat DEV_PARTS)" >> "$GITHUB_OUTPUT"
   packages:
-    name: Lot KM7 (${{ matrix.part }})
+    name: Lot KM8 (${{ matrix.part }})
     needs: [parts]
     strategy:
       fail-fast: false
@@ -62,7 +62,7 @@ jobs:
         run: |
           mkdir -p out-packages
           pip install --quiet numpy pytest
-          PART=${{ matrix.part }} bash DEV_KM7.sh 2>&1 | tee out-packages/dev_${{ matrix.part }}.log
+          PART=${{ matrix.part }} bash DEV_KM8.sh 2>&1 | tee out-packages/dev_${{ matrix.part }}.log
           exit ${PIPESTATUS[0]}
       - uses: actions/upload-artifact@v4
         if: always()

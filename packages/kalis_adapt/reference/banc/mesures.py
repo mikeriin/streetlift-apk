@@ -16,7 +16,10 @@ class Estimations(object):
 
     def add(self, tour, keep):
         seen = {}
-        ids = set()
+        # KM8 : dictionnaire (ordre d'insertion), comme le `<String>{}` de
+        # `kalis_bench` (campagne.dart) : l'ordre de `first_under` ne dépend
+        # plus de PYTHONHASHSEED et suit celui du banc Dart.
+        ids = {}
         # Rang de séance = rang du jour d'entraînement de l'exercice (un test
         # et le travail du même jour comptent pour une séance ; dernière
         # estimation du jour).
@@ -33,7 +36,7 @@ class Estimations(object):
         for cle in ordre:
             e = par_jour[cle]
             rang[e['exerciseId']] = rang.get(e['exerciseId'], 0) + 1
-            ids.add(e['exerciseId'])
+            ids[e['exerciseId']] = None
             k = rang[e['exerciseId']]
             err = e['capacity'] / e['truth'] - 1
             a = abs(err)

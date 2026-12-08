@@ -51,6 +51,15 @@ class Koach(object):
         self.journal = []
         self.raisons = []
         self.jour = 0
+        # 1.0.10 (KM8) : garde du temps du journal. Le moteur garde une
+        # horloge interne monotone : jour versé + `decalage`. Une séance
+        # versée avant le jour le plus avancé déjà vu (séance ou fin de
+        # semaine) est posée à ce jour ; le décalage garde ensuite les
+        # écarts du journal. Compté (`reculs`, `dernier_recul`) et dit par
+        # `posterior()['temps']`. Journal monotone : décalage nul, rien ne
+        # change.
+        self.temps = {'decalage': 0, 'reculs': 0, 'dernier_recul': 0}
+        self.jour_max = None
         self.extensions = []   # modules branchés (planification, adhérence, rupture, dual)
 
     # ------------------------------------------------------------------
@@ -62,7 +71,7 @@ class Koach(object):
         typ = e['type']
         m = self.modele
         if typ == 'seance_debut':
-            self.jour = e['jour']
+            self.jour = self._jour_monotone(e['jour'], True)
             self.garde.avancer(self.jour)
             bilan = e.get('bilan')
             if bilan is not None and bilan.get('pains') is not None:
@@ -91,7 +100,7 @@ class Koach(object):
             for x in self.extensions:
                 x.seance_manquee(self, e)
         elif typ == 'semaine_fin':
-            m.avancer(e['jour'])
+            m.avancer(self._jour_monotone(e['jour'], False))
             ligne = m.fin_semaine()
             for x in self.extensions:
                 x.fin_semaine(self, ligne, e)
@@ -115,6 +124,24 @@ class Koach(object):
             self._plan(e['contraintes'])
         return None
 
+    def _jour_monotone(self, jour, seance):
+        """Jour interne d'un événement daté (1.0.10, KM8) : [jour] + décalage.
+        Une séance ([seance] vrai) antérieure au jour le plus avancé déjà vu
+        est posée à ce jour (recul compté, décalage accru d'autant) : le
+        modèle ne reste pas figé et la règle de coupure voit l'écart réel
+        depuis la dernière séance. Une fin de semaine en retard ne recule
+        jamais l'horloge (`Modele.avancer` l'ignore)."""
+        j = jour + self.temps['decalage']
+        if seance and self.jour_max is not None and j < self.jour_max:
+            recul = self.jour_max - j
+            self.temps['decalage'] += recul
+            self.temps['reculs'] += 1
+            self.temps['dernier_recul'] = recul
+            j = self.jour_max
+        if self.jour_max is None or j > self.jour_max:
+            self.jour_max = j
+        return j
+
     # ------------------------------------------------------------------
     def posterior(self):
         m = self.modele
@@ -129,6 +156,7 @@ class Koach(object):
             }
         return {
             'jour': m.jour,
+            'temps': dict(self.temps),
             'qualites': [m.m[TH + q] for q in range(NQ)],
             'qualites_sd': [math.sqrt(max(m.P[TH + q, TH + q], 0.0)) for q in range(NQ)],
             'reponse': m.m[RHO], 'reponse_sd': math.sqrt(max(m.P[RHO, RHO], 0.0)),
